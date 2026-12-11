@@ -1,0 +1,1739 @@
+# jpgconverter.app: full content
+
+# Convert any image to JPG, free and private
+
+> Free JPG converter that runs in your browser. Convert HEIC, PNG, WebP, AVIF, GIF and BMP images to JPG, PNG or PDF. No upload, no sign-up, no watermark.
+
+Canonical page: https://jpgconverter.app/
+
+Drop HEIC, PNG, WebP, AVIF, GIF or BMP images and get JPGs in seconds. The conversion happens on your own device, so nothing is uploaded.
+
+**Use it:** open https://jpgconverter.app/ in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## A JPG converter that never sees your photos
+
+Most online converters upload your files to a server, convert them there, and send them back. This one doesn't. When you drop an image on the box above, your own browser decodes it and saves it as a new JPG, PNG, WebP or PDF. The page doesn't upload anything, so there's nothing to wait for and nothing stored anywhere.
+
+That also means there's no daily limit, no account and no watermark. The only limit is 30 images per batch, so your browser doesn't run out of memory. When a batch is done, add the next one.
+
+## Which formats can I convert?
+
+| From | To | Good for |
+|---|---|---|
+| **HEIC / HEIF** (iPhone photos) | JPG, PNG, WebP, PDF | Opening iPhone photos on Windows, Android, websites and forms |
+| **PNG** | JPG, WebP, PDF | Making screenshots and graphics smaller |
+| **WebP** | JPG, PNG | Images saved from websites that other apps won't open |
+| **AVIF** | JPG, PNG | Newer web images that older software can't read |
+| **JPG** | PNG, WebP, PDF | Transparency workflows, smaller web images, documents |
+| **GIF, BMP** | JPG, PNG | Old formats; the first frame of a GIF is used |
+
+Pick the output format with the **JPG / PNG / WebP / PDF** switch above the list. JPG is the safest choice: it opens on every phone, computer, website and printer.
+
+## Popular converters
+
+Each page below has the same converter, set up for that format, plus tips for that conversion:
+
+- [HEIC to JPG](https://jpgconverter.app/heic-to-jpg): iPhone photos to JPG
+- [PNG to JPG](https://jpgconverter.app/png-to-jpg): smaller files from screenshots and graphics
+- [WebP to JPG](https://jpgconverter.app/webp-to-jpg): images saved from websites
+- [JPG to PNG](https://jpgconverter.app/jpg-to-png)
+- [AVIF to JPG](https://jpgconverter.app/avif-to-jpg)
+- [HEIC to PNG](https://jpgconverter.app/heic-to-png)
+- [HEIC to PDF](https://jpgconverter.app/heic-to-pdf): put iPhone photos in one PDF
+- [JPG to PDF](https://jpgconverter.app/jpg-to-pdf)
+
+## Quality: will my images look worse?
+
+At the default **High** setting (92% JPEG quality), the difference from the original is very hard to see, even when you zoom in. Choose **Smaller file** (80%) for email and websites, or **Maximum** if you'll edit the image later. The **Size** option can shrink the longest side to 2560, 1920 or 1280 pixels, which is often enough for sharing and makes files much smaller.
+
+Converting a PNG with a transparent background to JPG fills the transparent areas with white, because JPG can't store transparency. Choose PNG or WebP output if you need to keep it.
+
+## What happens to photo details like date and location?
+
+The converted file contains only the picture. Hidden details stored in the original are left out, including the GPS location, the date taken and the camera model. That's handy before posting a photo online. If you need to **keep** the date taken, for example so your gallery stays in order, use the free Windows app below. It copies those details into the new JPG and can remove just the location.
+
+## Frequently asked questions
+
+### Is this JPG converter really free?
+
+Yes. There's no fee, no account, no watermark and no daily limit. You can convert up to 30 images per batch and as many batches as you like.
+
+### Are my images uploaded to a server?
+
+No. The page loads once, and after that your browser does all of the work. You can even disconnect from the internet after the page has loaded and it keeps working.
+
+### Which image formats can I convert to JPG?
+
+HEIC and HEIF (iPhone photos), PNG, WebP, AVIF, GIF, BMP and JPG itself. You can also save as PNG, WebP or a PDF.
+
+### Does it work on iPhone, Android and Mac?
+
+Yes. It works in current versions of Chrome, Edge, Safari and Firefox on Windows, Mac, Linux, Android and iPhone.
+
+### Why is my JPG bigger than the HEIC or WebP file?
+
+HEIC, WebP and AVIF compress better than JPG, so the same photo usually takes more space as a JPG. Choose Smaller file or a smaller Size if the file needs to be small.
+
+### Can I convert a whole folder of photos?
+
+In this browser tool, up to 30 at a time. Dragging a folder works. For hundreds or thousands of photos, the free Offline Photo Converter app for Windows converts whole folders, including subfolders, in one go.
+
+### Is there a limit on file size?
+
+There's no set limit. Very large images (over about 50 megapixels) may be slow on phones with little memory.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# HEIC to JPG converter
+
+> Convert iPhone HEIC photos to JPG in your browser. Free, unlimited, no sign-up and nothing is uploaded. Batch convert up to 30 photos at once and download a ZIP.
+
+Canonical page: https://jpgconverter.app/heic-to-jpg
+
+Turn iPhone HEIC photos into JPGs that open everywhere. Free, no sign-up, and your photos never leave your device.
+
+**Use it:** open https://jpgconverter.app/heic-to-jpg in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert HEIC to JPG
+
+1. **Add your photos.** Drop .HEIC files (or a folder) on the box above, or click **Choose files**. On an iPhone, tap the box and pick photos from your library.
+2. **Keep JPG selected** and choose a quality. **High** is right for almost everyone.
+3. **Download.** Save each JPG, or click **Download all (ZIP)** to get the whole batch in one file.
+
+The first HEIC photo takes a moment longer, because your browser loads the HEIC decoder (about 3 MB, only once). After that, each photo takes a second or two.
+
+## Why iPhone photos are HEIC
+
+Since iOS 11 in 2017, iPhones save photos as **HEIC** (High Efficiency Image Container) by default. HEIC uses HEVC compression, the same technology as modern 4K video, so a photo takes roughly half the space of a JPG with the same quality. That's great for your iPhone's storage.
+
+The catch is compatibility. Windows needs extra Microsoft Store extensions to open HEIC. Many websites, online forms, older photo editors and printing kiosks don't accept HEIC at all. JPG has worked everywhere for more than 30 years, so converting is the simplest fix. See [What is a HEIC file?](https://jpgconverter.app/what-is-heic) for the details.
+
+## HEIC to JPG, three ways compared
+
+| Method | Best for | Uploads photos? | Keeps date taken? |
+|---|---|---|---|
+| **This page** | A few to 30 photos at a time, on any device | No | No (removed for privacy) |
+| **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (Windows app) | Whole folders, hundreds of photos, right-click in File Explorer | No | Yes |
+| Typical online converters | One-off files | Yes, to their servers | Varies |
+
+Want to stop the problem at the source? Your iPhone can save new photos as JPG, or convert them automatically when you copy them to a computer. Our guide [How to make your iPhone save photos as JPG](https://jpgconverter.app/iphone-save-photos-as-jpg) shows both settings.
+
+## Tips for the best results
+
+- **Live Photos:** the still photo is converted. The short video part is a separate .MOV file and isn't affected.
+- **Rotation:** photos are turned the right way up automatically, so portrait shots stay portrait.
+- **Colours:** iPhone photos use the wide "Display P3" colour range. Your browser converts them to standard sRGB colours, which is what JPG viewers expect.
+- **File size:** a 12-megapixel iPhone photo usually becomes a 2–4 MB JPG at High quality. Pick **1920 px** to get files under 1 MB for email.
+
+## Frequently asked questions
+
+### How do I convert HEIC to JPG for free?
+
+Drop your HEIC photos on this page, keep JPG selected and click Download all. It's free with no daily limit, and the photos are converted in your browser rather than uploaded.
+
+### Is it safe to convert HEIC photos online here?
+
+Yes. Unlike most online converters, this page never uploads your photos. The HEIC decoder runs inside your browser, so your photos stay on your device.
+
+### Does converting HEIC to JPG lose quality?
+
+Very little. At the default High setting (92% quality), the JPG looks the same as the original to the eye. The JPG file is usually larger than the HEIC because JPG compresses less efficiently.
+
+### Can I convert HEIC to JPG on Windows 10 or 11 without the HEVC extension?
+
+Yes. This page has its own HEIC decoder, so it works even if Windows can't open the photos. The Offline Photo Converter app for Windows also includes its own decoder.
+
+### How many HEIC files can I convert at once?
+
+Up to 30 per batch, with no daily limit. For larger batches, convert in several rounds or use the Windows app, which handles whole folders.
+
+### Why does my converted JPG not show the date taken?
+
+This browser tool saves only the picture and leaves out hidden details such as the date, camera and GPS location. If you need the date taken kept, use Offline Photo Converter for Windows, which copies it to the JPG.
+
+### Can I convert HEIC to JPG on iPhone?
+
+Yes. Open this page in Safari, tap the box, choose photos and download the JPGs. They're saved to Downloads in the Files app. You can also change Settings → Camera → Formats → Most Compatible so new photos are JPG.
+
+### What is the difference between HEIC and HEIF?
+
+HEIF is the file format standard; HEIC is HEIF with HEVC-compressed images, which is what iPhones produce. Both .heic and .heif files work here.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# PNG to JPG converter
+
+> Convert PNG to JPG free in your browser. Make screenshots and images up to 10x smaller. Transparent areas become white. No upload, no sign-up, batch up to 30 files.
+
+Canonical page: https://jpgconverter.app/png-to-jpg
+
+Shrink PNG screenshots and images into small JPGs that every site accepts. Free, private, nothing uploaded.
+
+**Use it:** open https://jpgconverter.app/png-to-jpg in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert PNG to JPG
+
+1. **Drop your PNG files** on the box above, or click **Choose files**. You can add up to 30 at once.
+2. **Keep JPG selected.** Use **Smaller file** if the images are for email or a website.
+3. **Download** each JPG, or click **Download all (ZIP)**.
+
+## Why convert PNG to JPG?
+
+PNG is a *lossless* format: it stores every pixel exactly. That's perfect for logos, icons and screenshots with sharp text, but it makes **photos** huge. A photo saved as PNG is often 5 to 10 times bigger than the same photo as a JPG that looks identical.
+
+Convert PNG to JPG when:
+
+- A website or form says the file is **too large** or only accepts JPG.
+- You're emailing or messaging photos and want them to send quickly.
+- A camera, phone or app saved photos as PNG and they're filling up your storage.
+
+Keep PNG when the image has a **transparent background** (like a logo you'll place on a coloured background) or when it's mostly flat colours and text and must stay perfectly sharp.
+
+## What happens to transparency?
+
+JPG has no transparency. Transparent and semi-transparent areas are filled with **white**, which looks right on most documents and web pages. If you need to keep transparency but still want a smaller file, choose **WebP** instead: it supports transparency and is usually smaller than PNG.
+
+## PNG vs JPG at a glance
+
+| | PNG | JPG |
+|---|---|---|
+| Compression | Lossless | Lossy (adjustable) |
+| Typical photo size (12 MP) | 15–25 MB | 2–4 MB |
+| Transparency | Yes | No |
+| Best for | Logos, icons, screenshots with text | Photos, social media, email |
+| Opens everywhere | Yes | Yes |
+
+## Frequently asked questions
+
+### How do I convert PNG to JPG without losing quality?
+
+Choose Maximum quality. Some loss is unavoidable because JPG is a lossy format, but at Maximum or High it can't be seen by eye. For screenshots with small text, High or Maximum keeps the text crisp.
+
+### Why is my PNG so large?
+
+PNG stores every pixel without lossy compression. That's ideal for graphics but very inefficient for photos. The same photo as a JPG is usually 5 to 10 times smaller.
+
+### What happens to the transparent background?
+
+JPG can't be transparent, so transparent areas become white. Choose PNG or WebP output if you need to keep transparency.
+
+### Is this PNG to JPG converter free and safe?
+
+Yes. It's free with no sign-up or watermark, and the conversion happens in your browser, so your images are never uploaded.
+
+### Can I convert many PNG files at once?
+
+Yes, up to 30 per batch, downloaded together as a ZIP. Add another batch whenever you like.
+
+### How do I convert PNG to JPG on Windows without a website?
+
+Open the PNG in Paint, then choose File → Save as → JPEG picture. For many files at once, Offline Photo Converter for Windows converts whole folders.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# WebP to JPG converter
+
+> Convert WebP images to JPG in your browser so they open in any app or upload form. Free, unlimited, no sign-up, nothing uploaded. Batch convert and download as ZIP.
+
+Canonical page: https://jpgconverter.app/webp-to-jpg
+
+Saved an image from a website and got a .webp file? Turn it into a JPG that opens everywhere, free and without uploading.
+
+**Use it:** open https://jpgconverter.app/webp-to-jpg in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert WebP to JPG
+
+1. **Drop the .webp files** on the box above, or click **Choose files** (up to 30 at a time).
+2. **Keep JPG selected**, or pick PNG if the image has a transparent background.
+3. **Download** the JPGs one by one or all together as a ZIP.
+
+## Why do images save as WebP?
+
+WebP is an image format made by Google in 2010. Websites love it because WebP images are around 25–35% smaller than JPGs of the same quality, so pages load faster. Most big sites now serve WebP to any browser that supports it. That's why **Save image as…** often gives you a .webp file even when the picture looked like a normal photo.
+
+The problem starts when you try to use that file elsewhere. Some older photo editors, many online upload forms, printing services and some messaging apps still don't accept WebP. Converting to JPG fixes that in one step.
+
+## WebP to JPG or WebP to PNG?
+
+- **JPG** for photos. Smaller files, and accepted everywhere.
+- **PNG** for logos, icons, stickers and anything with a **transparent background**. JPG would fill transparent areas with white.
+
+Animated WebP files are converted using their first frame.
+
+## Avoid getting WebP in the first place
+
+If you only need one image, many browsers let you copy it (**right-click → Copy image**) and paste it straight into Word, Paint or an email, which avoids the .webp file entirely. For images you've already saved, or a whole folder of them, use the converter above.
+
+## Frequently asked questions
+
+### How do I convert WebP to JPG for free?
+
+Drop the WebP files on this page and download the JPGs. It's free, with no sign-up and no daily limit, and the conversion happens in your browser.
+
+### Why can't I open WebP files?
+
+Some programs, especially older photo editors and some upload forms, don't support WebP. Windows 10 and 11 can usually show WebP in Photos and Paint, but other apps may not. Converting to JPG makes the image open everywhere.
+
+### Does converting WebP to JPG reduce quality?
+
+Very slightly, because both are lossy formats. At High quality the difference isn't visible. The JPG will usually be a bit larger than the WebP.
+
+### What happens to transparent WebP images?
+
+Converted to JPG, transparent areas become white. Choose PNG output to keep the transparency.
+
+### Can I convert animated WebP to JPG?
+
+Yes, but only the first frame is kept, because JPG can't animate.
+
+### Are my WebP files uploaded?
+
+No. Everything happens inside your browser, so the images stay on your device.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# JPG to PNG converter
+
+> Convert JPG to PNG free in your browser. Lossless PNG output for editing, design and apps that need PNG. No upload, no sign-up, batch convert up to 30 images.
+
+Canonical page: https://jpgconverter.app/jpg-to-png
+
+Save JPG images as lossless PNG files for editing, design tools and apps that require PNG. Free and private: nothing is uploaded.
+
+**Use it:** open https://jpgconverter.app/jpg-to-png in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert JPG to PNG
+
+1. **Drop your JPG or JPEG files** on the box above, or click **Choose files**.
+2. **PNG is already selected.** PNG is lossless, so there's no quality setting.
+3. **Download** the PNG files, or click **Download all (ZIP)**.
+
+## When should you convert JPG to PNG?
+
+- **You'll edit the image several times.** Every time a JPG is saved, it's compressed again and loses a little detail. PNG doesn't, so it's a better working format for repeated edits.
+- **An app, template or website asks for PNG.** Some design tools, print-on-demand sites and app stores require PNG.
+- **You'll add transparency later.** PNG supports transparent backgrounds. Converting doesn't remove the background on its own, but it gives you a file that can hold transparency once you erase the background in an editor.
+
+## Will PNG make my image better?
+
+No. Converting a JPG to PNG keeps the image exactly as it is now. Any JPG compression already in the picture stays. What PNG adds is that **no further quality is lost** from here on.
+
+Expect the PNG to be **larger**, often 3 to 8 times larger for photos, because PNG doesn't throw away any data. If you only need a smaller file, [PNG to JPG](https://jpgconverter.app/png-to-jpg) is the conversion you want instead.
+
+## JPG vs PNG
+
+| | JPG | PNG |
+|---|---|---|
+| Quality loss when saving | Yes, a little each time | None |
+| File size for photos | Small | Large |
+| Transparency | No | Yes |
+| Best for | Sharing photos | Editing, graphics, screenshots |
+
+## Frequently asked questions
+
+### How do I convert JPG to PNG for free?
+
+Drop the JPG files on this page and download the PNGs. It's free, with no sign-up, no watermark and no upload.
+
+### Does converting JPG to PNG improve quality?
+
+No. The PNG looks exactly like the JPG. It just stops any further loss, because PNG is lossless.
+
+### Why is the PNG so much bigger than the JPG?
+
+PNG keeps every pixel without lossy compression, so photos take much more space. That's normal.
+
+### Does JPG to PNG make the background transparent?
+
+Not by itself. The PNG can hold transparency, but the background stays as it is until you remove it in an image editor.
+
+### Is JPEG the same as JPG?
+
+Yes. .jpg and .jpeg are the same format; the shorter extension dates from old Windows versions that allowed only three letters.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# AVIF to JPG converter
+
+> Convert AVIF images to JPG or PNG free, right in your browser. No upload, no sign-up. Fix AVIF files that won't open in Windows, Photoshop or upload forms.
+
+Canonical page: https://jpgconverter.app/avif-to-jpg
+
+Turn .avif images into JPGs that open in every app and upload form. Free, private, nothing uploaded.
+
+**Use it:** open https://jpgconverter.app/avif-to-jpg in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert AVIF to JPG
+
+1. **Drop the .avif files** on the box above, or click **Choose files**.
+2. **Keep JPG**, or choose PNG for images with transparency.
+3. **Download** the converted files or a ZIP of all of them.
+
+AVIF decoding uses your browser's built-in support, available in current Chrome, Edge, Firefox and Safari (version 16 and later). If your browser is older, the page tells you.
+
+## What is AVIF?
+
+AVIF (AV1 Image File Format) is a newer image format based on the AV1 video codec, published in 2019. It compresses even better than WebP and HEIC: an AVIF photo can be about half the size of a similar-looking JPG. Large websites and image CDNs serve AVIF to browsers that support it, which is why you may end up with .avif files when saving images from the web. Some Android phones and cameras can also save AVIF.
+
+Support outside browsers is still patchy. Windows Photos and Paint need the AV1 Video Extension, older Photoshop versions can't open AVIF, and many upload forms reject it. Converting to JPG solves all of these.
+
+## Will the JPG be larger?
+
+Usually, yes. AVIF is one of the most efficient formats there is, so the same picture as a JPG takes more space. Use **Smaller file** or a smaller **Size** if you need to keep files light.
+
+## Frequently asked questions
+
+### How do I open an AVIF file?
+
+Any current browser can open AVIF: drag the file into a Chrome, Edge, Firefox or Safari window. To use it in other apps, convert it to JPG on this page.
+
+### Why won't my AVIF file open in Windows?
+
+Windows' Photos and Paint need Microsoft's free AV1 Video Extension to read AVIF. Converting to JPG avoids the need for any extension.
+
+### Is AVIF better than JPG?
+
+For file size, yes: AVIF is often about half the size at similar quality. For compatibility, JPG is far better, which is why people convert.
+
+### Can I convert AVIF to PNG?
+
+Yes. Choose PNG above the file list. PNG keeps transparency if the AVIF has any.
+
+### Is the AVIF converter free and private?
+
+Yes. It's free, with no sign-up, and the conversion runs inside your browser, so files aren't uploaded.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# HEIC to PNG converter
+
+> Convert iPhone HEIC photos to lossless PNG in your browser. Free, no sign-up, nothing uploaded. Batch convert up to 30 photos and download as a ZIP.
+
+Canonical page: https://jpgconverter.app/heic-to-png
+
+Convert iPhone HEIC photos to lossless PNG files for editing and design. Free, and your photos never leave your device.
+
+**Use it:** open https://jpgconverter.app/heic-to-png in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert HEIC to PNG
+
+1. **Drop your HEIC photos** on the box above (up to 30 at a time), or click **Choose files**.
+2. **PNG is already selected.**
+3. **Download** each PNG, or all of them as a ZIP.
+
+## HEIC to PNG or HEIC to JPG?
+
+Most people should choose **[HEIC to JPG](https://jpgconverter.app/heic-to-jpg)**. JPGs are a fraction of the size and open everywhere.
+
+Choose **PNG** when:
+
+- You'll **edit** the photo many times and don't want each save to lose detail.
+- A design tool, template or print service **requires PNG**.
+- You're cutting out the subject and need a file that **can hold transparency** later.
+
+Be aware that PNG files of photos are big. A 12-megapixel iPhone photo is typically **15–25 MB** as PNG, compared with 2–4 MB as a JPG. Use the **Size** option to scale down if you don't need full resolution.
+
+## Does HEIC to PNG keep the original quality?
+
+Yes, as closely as possible. PNG is lossless, so the decoded HEIC image is saved without any further compression. Colours are converted from the iPhone's Display P3 range to standard sRGB, which is what nearly every app and screen expects.
+
+## Frequently asked questions
+
+### Is HEIC to PNG lossless?
+
+The PNG step is lossless: the photo is saved exactly as decoded from the HEIC, with no new compression.
+
+### Why are my PNG files so big?
+
+PNG doesn't use lossy compression, so photos take a lot of space. Choose JPG output or a smaller Size if you need smaller files.
+
+### Can I convert HEIC to PNG with a transparent background?
+
+HEIC photos from a camera don't have transparency, so the PNG won't either. But the PNG can hold transparency once you remove the background in an editor.
+
+### Is this HEIC to PNG converter free?
+
+Yes, with no sign-up, no watermark and no daily limit. Up to 30 photos per batch.
+
+### Are my photos uploaded?
+
+No. The HEIC decoder runs in your browser, so the photos stay on your device.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# HEIC to PDF converter
+
+> Convert HEIC photos to PDF in your browser: one page per photo, combined into a single PDF. Free, no sign-up, nothing uploaded. Ideal for documents and forms.
+
+Canonical page: https://jpgconverter.app/heic-to-pdf
+
+Put iPhone HEIC photos into one PDF, one photo per page. Great for receipts, documents and forms. Free and private.
+
+**Use it:** open https://jpgconverter.app/heic-to-pdf in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert HEIC to PDF
+
+1. **Drop your HEIC photos** on the box above, in the order you want the pages. You can add up to 30.
+2. **PDF is already selected.** Each photo becomes one A4 page, turned to landscape for wide photos.
+3. Click **Download PDF**. You get a single PDF with every photo in it.
+
+By default, photos are scaled to 2560 pixels on the longest side at 85% quality. That's sharp enough to print on A4 or Letter paper while keeping the PDF a sensible size. Pick **Original** size if you need full resolution.
+
+## When HEIC to PDF is useful
+
+- **Documents photographed on an iPhone:** receipts, ID copies, signed forms, homework, whiteboards.
+- **Upload forms that only accept PDF**, such as insurance claims, visa applications and job portals.
+- **Sending several photos as one file** by email instead of a pile of attachments.
+
+## Tips
+
+- **Page order** follows the order you add the photos. Add them one at a time, or name them so they sort correctly.
+- **File too big for an upload form?** Change **Size** to 1920 or 1280 px, then click **Download PDF** again.
+- **Need separate JPGs as well?** Switch to JPG above the list and download them too. The photos are converted again in a second or two.
+
+## Frequently asked questions
+
+### How do I convert HEIC to PDF for free?
+
+Drop the HEIC photos on this page and click Download PDF. You get one PDF with a page for each photo. It's free, and nothing is uploaded.
+
+### Can I combine several HEIC photos into one PDF?
+
+Yes. That's what this page does: all the photos you add go into a single PDF, one per page.
+
+### What page size does the PDF use?
+
+A4. Each photo is fitted to the page with a small margin, and wide photos get a landscape page.
+
+### How do I make the PDF smaller?
+
+Choose a smaller Size (1920 or 1280 px) or Smaller file quality, then download again.
+
+### Can I convert HEIC to PDF on iPhone?
+
+Yes. Open this page in Safari, choose photos and tap Download PDF. The file goes to Downloads in the Files app. On the iPhone itself you can also select the photos, tap Share → Print, then tap the Share button on the print screen and choose Save to Files.
+
+### Are my photos uploaded to make the PDF?
+
+No. The PDF is built in your browser, so your photos stay on your device.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# JPG to PDF converter
+
+> Combine JPG, PNG, HEIC and WebP images into one PDF in your browser. One image per A4 page. Free, no sign-up, no watermark, nothing uploaded.
+
+Canonical page: https://jpgconverter.app/jpg-to-pdf
+
+Combine JPGs, and any other images, into a single PDF, one image per page. Free, no watermark, nothing uploaded.
+
+**Use it:** open https://jpgconverter.app/jpg-to-pdf in any browser and drop your files on the box. Conversion runs locally in the browser; files are never uploaded. Free, no sign-up, no watermark, no daily limit, up to 30 files per batch.
+
+## How to convert JPG to PDF
+
+1. **Drop your images** on the box above in the order you want the pages: JPG, PNG, HEIC, WebP and AVIF all work. Up to 30 images.
+2. **PDF is already selected.** Each image gets its own A4 page, in portrait or landscape to match the image.
+3. Click **Download PDF**.
+
+## Why do it in your browser?
+
+Images you turn into PDFs are often personal: ID cards, bank documents, contracts, medical forms. Most JPG to PDF websites upload them to a server to build the PDF. This one builds the PDF **on your device**, so those documents never leave it. There's also no watermark, no sign-up and no daily limit.
+
+## Getting the size right
+
+Upload forms often cap PDFs at 2, 5 or 10 MB. The defaults (2560 px, 85% quality) give about 0.5–1 MB per page for phone photos. If the PDF is still too large, set **Size** to 1920 or 1280 px and download again. For text documents, 1920 px is usually still perfectly readable.
+
+## Other ways to make a PDF from JPGs
+
+- **Windows:** select the images in File Explorer, right-click and choose **Print** (on Windows 11 it's under **Show more options**), then pick **Microsoft Print to PDF** as the printer.
+- **Mac:** select the images in Finder, right-click and choose **Quick Actions → Create PDF**.
+- **iPhone:** select photos in Photos, tap **Share → Print**, then tap the **Share** button on the print screen and choose **Save to Files**.
+
+These are fine for a few images. The converter above is quicker when you want control over size and page order, or need the same result on any device.
+
+## Frequently asked questions
+
+### How do I combine multiple JPGs into one PDF?
+
+Drop all the images on this page in the order you want them and click Download PDF. Each image becomes one page of a single PDF.
+
+### Is this JPG to PDF converter free?
+
+Yes. There's no fee, watermark, sign-up or daily limit.
+
+### Is it safe for ID cards and documents?
+
+Yes. The PDF is created inside your browser, so the images are never uploaded to a server.
+
+### Can I add PNG, HEIC or WebP images too?
+
+Yes. You can mix formats; every image is converted and placed on its own page.
+
+### How do I reduce the PDF file size?
+
+Choose a smaller Size, such as 1920 or 1280 px, or Smaller file quality, and download again.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# How to convert HEIC to JPG (Windows, Mac, iPhone, Android)
+
+> Every free way to convert HEIC to JPG: in your browser, on Windows 11 and 10, on a Mac, on iPhone and Android. Step by step, plus how to stop getting HEIC files.
+
+Canonical page: https://jpgconverter.app/how-to-convert-heic-to-jpg
+
+HEIC photos look great and save space on your iPhone, but they won't open in lots of places. Here's every free way to turn them into JPGs, from a single photo to a whole photo library, on any device.
+
+**Quick answer:** **Fastest:** drop the photos on our free [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg). It runs in your browser and uploads nothing. **On Windows:** open the HEIC in Paint and use *Save as → JPEG picture*, or use [Offline Photo Converter](https://jpgconverter.app/windows-app) for whole folders. **On a Mac:** right-click → *Quick Actions → Convert Image*. **On iPhone:** set *Settings → Camera → Formats → Most Compatible* so new photos are JPG.
+
+## Method 1: In your browser (any device)
+
+This works the same on Windows, Mac, Chromebook, Android and iPhone, with nothing to install.
+
+1. Open the [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg).
+2. Drop your .HEIC photos on the box, or click **Choose files**. Up to 30 at a time.
+3. Click **Download all (ZIP)**, or download the JPGs one by one.
+
+Your photos aren't uploaded: the HEIC decoder runs inside your browser. The converted JPGs leave out hidden details such as GPS location and date taken, which is good for privacy but not if you're archiving a photo library (see Method 2).
+
+## Method 2: On Windows 11 or 10
+
+**For one or two photos, use Paint.** Windows can open HEIC once two Microsoft Store extensions are installed: **HEIF Image Extensions** (free) and **HEVC Video Extensions** ($0.99 in the US; some PC makers include a free version). Then:
+
+1. Right-click the photo and choose **Open with → Paint**.
+2. Click **File → Save as → JPEG picture**, and save.
+
+**For many photos or whole folders, use a batch converter.** Paint does one photo at a time. [Offline Photo Converter](https://jpgconverter.app/windows-app), our Windows app, converts a whole folder, subfolders included, in one go. It has its own HEIC decoder, so you don't need the $0.99 extension. It keeps the date taken and camera details, and it adds **Convert to JPG** to the right-click menu in File Explorer. It's free for 10 photos a day, and unlimited costs $4.99 once.
+
+More detail: [How to open HEIC files on Windows](https://jpgconverter.app/open-heic-files-on-windows).
+
+## Method 3: On a Mac
+
+Macs open HEIC natively, so conversion is built in:
+
+- **Finder (fastest for many files):** select the photos, right-click, choose **Quick Actions → Convert Image**, set the format to **JPEG** and click **Convert to JPEG**. This needs macOS Monterey (12) or later.
+- **Preview:** open the photo, choose **File → Export**, set **Format** to **JPEG** and save. For several photos, open them all in Preview, select them in the sidebar and use **File → Export Selected Images**.
+- **Photos app:** select photos, choose **File → Export → Export Photos**, and set **Photo Kind** to **JPEG**.
+
+## Method 4: On iPhone or iPad
+
+- **Stop new photos being HEIC:** **Settings → Camera → Formats → Most Compatible**. New photos are taken as JPG. They take more space, and some features such as 4K at 60 fps need High Efficiency.
+- **Convert when copying to a computer:** **Settings → Photos → Transfer to Mac or PC → Automatic**. Photos copied over a USB cable arrive as JPG, while the originals on the phone stay HEIC.
+- **Convert photos already on the phone:** open our [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) in Safari, tap the box, choose photos and download the JPGs. They're saved in **Files → Downloads**.
+
+Step-by-step with both settings: [How to make your iPhone save photos as JPG](https://jpgconverter.app/iphone-save-photos-as-jpg).
+
+## Method 5: On Android
+
+Most recent Android phones can show HEIC photos in Google Photos or the gallery app, but many apps and websites still can't use them. Open the [converter](https://jpgconverter.app/heic-to-jpg) in Chrome, tap the box, pick the photos and download the JPGs. Samsung phones can also *take* HEIC photos: if you'd rather they didn't, turn off **High efficiency pictures** in the Camera app's settings.
+
+## Which method should you use?
+
+| Your situation | Best method |
+|---|---|
+| A few photos, any device | [Browser converter](https://jpgconverter.app/heic-to-jpg) |
+| One photo on Windows, extensions installed | Paint → Save as JPEG |
+| Hundreds of photos or whole folders on Windows | [Offline Photo Converter](https://jpgconverter.app/windows-app) |
+| Photos on a Mac | Finder → Quick Actions → Convert Image |
+| You never want HEIC again | iPhone: Camera → Formats → Most Compatible |
+| Copying from iPhone to PC by cable | iPhone: Transfer to Mac or PC → Automatic |
+
+## Frequently asked questions
+
+### What is the easiest way to convert HEIC to JPG?
+
+Drop the photos on a browser converter such as jpgconverter.app/heic-to-jpg and download the JPGs. Nothing to install, and with this one your photos aren't uploaded.
+
+### How do I convert HEIC to JPG on Windows 11 for free?
+
+Use the free browser converter, or open the photo in Paint and save it as a JPEG picture (Paint needs Microsoft's HEIF and HEVC extensions). Offline Photo Converter's free version converts 10 photos a day, with whole folders unlocked for $4.99.
+
+### Can I convert HEIC to JPG without losing quality?
+
+Practically, yes. Saving at 90–95% JPEG quality gives a JPG that looks identical to the HEIC. The JPG file will be larger, because JPG compresses less efficiently.
+
+### How do I batch convert HEIC to JPG?
+
+Up to 30 at a time in the browser converter; a whole folder at once with Offline Photo Converter on Windows or Finder's Convert Image quick action on a Mac. See our batch conversion guide for details.
+
+### Why does my iPhone take HEIC photos?
+
+Since iOS 11, the iPhone's default 'High Efficiency' setting saves photos as HEIC because they take about half the storage of JPGs. You can switch to JPG under Settings → Camera → Formats → Most Compatible.
+
+### Will converting HEIC to JPG delete the original?
+
+No. Every method here creates a new JPG and leaves the original HEIC untouched.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# What is a HEIC file?
+
+> HEIC is the photo format iPhones use by default. What it is, why it exists, why Windows and websites struggle with it, and how to open or convert HEIC files for free.
+
+Canonical page: https://jpgconverter.app/what-is-heic
+
+If you've copied photos off an iPhone and found files ending in .HEIC, you're not alone. Here's what the format is, why Apple uses it, and the simplest ways to open or convert it.
+
+**Quick answer:** A **HEIC file** is a photo saved in the **High Efficiency Image Container** format, the default on iPhones and iPads since iOS 11 (2017). It stores the picture with modern HEVC compression, so it takes about **half the space of a JPG** with the same quality. The downside is compatibility: many Windows PCs, websites and apps can't open HEIC without help. To use one anywhere, [convert it to JPG](https://jpgconverter.app/heic-to-jpg).
+
+## HEIC in plain English
+
+HEIC is Apple's name for photos stored in **HEIF**, the *High Efficiency Image File Format*, a standard from the MPEG group (the people behind MP4). Inside the file, the image is compressed with **HEVC** (also called H.265), the same codec used for 4K video and streaming.
+
+The result is a photo that looks as good as a JPG but is roughly **half the file size**. Apple switched to it in 2017 so iPhones could fit about twice as many photos in the same storage.
+
+## What a HEIC file can hold
+
+HEIC is more than "a smaller JPG". One HEIC file can contain:
+
+- **Higher colour depth** than JPG's 8 bits per channel, which helps with smooth skies and HDR.
+- **Depth information** for Portrait mode, so the background blur can be changed later.
+- **Several images**, such as burst sequences or the still frame of a Live Photo. The video part of a Live Photo is a separate .MOV file.
+- **Transparency**, and the usual photo details (EXIF): date taken, camera settings and GPS location.
+
+## Why HEIC files won't open
+
+| Where | Can it open HEIC? |
+|---|---|
+| iPhone, iPad, Mac | Yes, natively |
+| Windows 11 / 10 | Only with Microsoft's **HEIF Image Extensions** (free) plus **HEVC Video Extensions** ($0.99 in the US, or free if your PC maker included it) |
+| Android | Recent versions, in Google Photos and most gallery apps |
+| Web browsers | Safari on Apple devices; other browsers usually can't display HEIC |
+| Websites and upload forms | Often not. Many accept only JPG or PNG |
+| Older photo editors, print kiosks | Usually not |
+
+The HEVC codec is covered by patents and licence fees, which is a big reason HEIC support outside Apple is patchy. That's also why Windows charges for its HEVC extension.
+
+## How to open a HEIC file
+
+- **On Windows:** install the two Microsoft Store extensions above, then double-click the photo. Or skip the extensions and [convert it to JPG](https://jpgconverter.app/heic-to-jpg) in your browser. Full guide: [How to open HEIC files on Windows](https://jpgconverter.app/open-heic-files-on-windows).
+- **On a Mac or iPhone:** just open it; it works.
+- **On Android:** open it in Google Photos; if an app refuses it, convert it to JPG.
+
+## Should you keep using HEIC?
+
+If your photos mostly stay on Apple devices, HEIC is a great default: smaller files, better quality per megabyte. If you often send photos to Windows PCs, upload them to websites or print them, you'll save time by converting, or by setting your iPhone to **Most Compatible** so it shoots JPG. Compare the two in [HEIC vs JPG](https://jpgconverter.app/heic-vs-jpg).
+
+## Frequently asked questions
+
+### What does HEIC stand for?
+
+High Efficiency Image Container. It's Apple's file extension for photos stored in the HEIF (High Efficiency Image File Format) standard using HEVC compression.
+
+### Is HEIC the same as HEIF?
+
+Almost. HEIF is the general file format; HEIC is the HEIF variant that uses HEVC compression, which is what iPhones save. Files may end in .heic or .heif.
+
+### Is HEIC better quality than JPG?
+
+At the same file size, yes: HEIC keeps more detail and supports more colour depth. At the same visual quality, a HEIC is about half the size of a JPG.
+
+### How do I open a HEIC file on Windows without paying?
+
+The HEIF extension is free, but the HEVC extension usually costs $0.99. To avoid it, convert the HEIC to JPG with a free tool such as jpgconverter.app, which decodes HEIC in your browser.
+
+### Can I change a .heic file to .jpg by renaming it?
+
+No. Renaming only changes the name; the data inside is still HEIC and most apps will refuse to open it. You need to convert it.
+
+### Are HEIC files safe?
+
+Yes. They're ordinary photo files. Like JPGs, they can contain your GPS location, so check before sharing them publicly.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# How to open HEIC files on Windows 11 and 10
+
+> HEIC photos won't open on Windows, or you see 'HEVC Video Extension is required'? Why it happens and four ways to fix it, including free options with no extensions.
+
+Canonical page: https://jpgconverter.app/open-heic-files-on-windows
+
+You double-click a photo from an iPhone and Windows shows a blank window, a 'can't open this file' error, or a message that the HEVC Video Extension is required. Here's why, and four ways to fix it.
+
+**Quick answer:** Windows needs two Microsoft Store add-ons to show HEIC photos: **HEIF Image Extensions** (free) and **HEVC Video Extensions** ($0.99 in the US). Install both and HEIC opens in Photos and Paint. Or skip them: [convert the photos to JPG](https://jpgconverter.app/heic-to-jpg) for free in your browser, or use [Offline Photo Converter](https://jpgconverter.app/windows-app), which has its own HEIC decoder.
+
+## Why Windows can't open HEIC
+
+HEIC photos are compressed with **HEVC (H.265)**, a codec covered by patents and licence fees. Windows includes support for the HEIC *container* through a free extension, but the HEVC *decoder* that unpacks the picture is sold separately. Some PC makers pre-install a free version, which is why the same photo opens on one computer but not on another.
+
+## Fix 1: Install the two Microsoft extensions
+
+1. Open the **Microsoft Store** app.
+2. Search for **HEIF Image Extensions** and click **Get** (free).
+3. Search for **HEVC Video Extensions** from Microsoft Corporation and buy it ($0.99 in the US).
+4. Restart the Photos app, then double-click the photo again.
+
+After that, HEIC photos open in Photos and Paint, and File Explorer shows thumbnails. Other apps may still refuse them.
+
+## Fix 2: Convert the photos to JPG in your browser (free)
+
+Drop the photos on the [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) and download the JPGs. It decodes HEIC inside the browser, so it works on any Windows PC without any extension, and nothing is uploaded. Up to 30 photos per batch.
+
+## Fix 3: Use a desktop converter that has its own decoder
+
+If you get HEIC photos regularly, a desktop converter saves time:
+
+- **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for 10 photos a day; unlimited is $4.99 once.
+- **iMazing Converter:** free, converts HEIC to JPG or PNG.
+- **CopyTrans HEIC for Windows:** free for personal use; lets Windows Photo Viewer show HEIC and adds a right-click convert option.
+
+See how they compare in [Best HEIC to JPG converters](https://jpgconverter.app/best-heic-to-jpg-converter).
+
+## Fix 4: Stop the iPhone sending HEIC
+
+On the iPhone, go to **Settings → Photos → Transfer to Mac or PC** and choose **Automatic**. Photos copied to the PC by USB cable are converted to JPG on the way. To have the camera shoot JPG in the first place, set **Settings → Camera → Formats → Most Compatible**. Details: [Make your iPhone save photos as JPG](https://jpgconverter.app/iphone-save-photos-as-jpg).
+
+## Still not opening?
+
+- **Extensions installed but photos still won't open:** update both in **Microsoft Store → Library**, then restart the PC.
+- **Only some photos fail:** they may be damaged or only partly copied. Copy them from the iPhone again.
+- **The file ends in .HEIC but is tiny (a few KB):** it's likely an iCloud placeholder, not the photo itself. Download the original from iCloud first.
+
+## Frequently asked questions
+
+### Does Windows 11 support HEIC?
+
+Only partly. Windows 11 can show HEIC once both Microsoft extensions are installed: HEIF Image Extensions (free) and HEVC Video Extensions ($0.99 in the US). Many PCs don't have them out of the box.
+
+### Is there a free way to open HEIC on Windows?
+
+Yes. Convert the photos to JPG with a free tool, such as jpgconverter.app in your browser, iMazing Converter, or CopyTrans HEIC for personal use. The JPGs open on any PC.
+
+### What does 'The HEVC Video Extension is required to display this file' mean?
+
+Windows found the HEIC photo but has no HEVC decoder to unpack it. Install HEVC Video Extensions from the Microsoft Store, or convert the photo to JPG.
+
+### Why do my iPhone photos open on one PC but not another?
+
+The PC that opens them most likely has the HEVC extension, often pre-installed by the manufacturer.
+
+### Can I open HEIC files in Photoshop on Windows?
+
+Recent Photoshop versions can open HEIC when the HEVC decoder is installed on the PC. Otherwise, convert to JPG or PNG first.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# How to make your iPhone save photos as JPG instead of HEIC
+
+> Two iPhone settings stop HEIC headaches: shoot JPG with Camera → Formats → Most Compatible, or convert to JPG when copying to a PC. What each setting changes, step by step.
+
+Canonical page: https://jpgconverter.app/iphone-save-photos-as-jpg
+
+Your iPhone saves photos as HEIC to save space. If you're tired of converting them, two settings fix it: one makes the camera shoot JPG, the other converts photos to JPG when you copy them to a computer.
+
+**Quick answer:** To shoot JPG, go to **Settings → Camera → Formats** and choose **Most Compatible**. To keep shooting HEIC but get JPGs on your computer, go to **Settings → Photos → Transfer to Mac or PC** and choose **Automatic**. Photos you already took stay HEIC; [convert them here](https://jpgconverter.app/heic-to-jpg).
+
+## Setting 1: Make the camera shoot JPG
+
+1. Open **Settings**.
+2. Tap **Camera**, then **Formats**.
+3. Under **Camera Capture**, choose **Most Compatible**.
+
+From now on, new photos are saved as **JPG** and videos as **H.264**. What changes:
+
+- **Photos take more space**, roughly twice as much, so iCloud and phone storage fill up faster.
+- **Some features need High Efficiency.** Depending on your iPhone, 4K video at 60 fps, 1080p slow-motion at 240 fps and some ProRAW, HDR or Spatial capture options are only available with High Efficiency.
+- **Photos you already took stay HEIC.** Convert those with the [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg).
+
+## Setting 2: Keep HEIC on the phone, get JPG on the computer
+
+1. Open **Settings**.
+2. Tap **Photos**, then scroll to the bottom.
+3. Under **Transfer to Mac or PC**, choose **Automatic**.
+
+With **Automatic**, the iPhone converts photos to JPG while copying them to a computer over a **USB cable**, for example with the Windows Photos app or File Explorer. You keep the space savings on the phone. Choosing **Keep Originals** copies the HEIC files as they are.
+
+This setting doesn't affect AirDrop, iCloud Photos downloads, or photos shared through apps.
+
+## Which setting should you use?
+
+| You want… | Use |
+|---|---|
+| JPGs everywhere, storage isn't a concern | Most Compatible |
+| Small files on the phone, JPGs on your Windows PC | High Efficiency + Transfer: Automatic |
+| Photos sent as JPG in email and messages | Usually happens automatically; otherwise convert |
+| To fix photos you already have | [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) or [Offline Photo Converter](https://jpgconverter.app/windows-app) |
+
+## What about photos from iCloud?
+
+Photos downloaded from **iCloud.com** or synced by **iCloud for Windows** can still arrive as HEIC. iCloud for Windows has its own option to download *High Efficiency* originals or *Most Compatible* JPGs. For a library that's already downloaded as HEIC, a batch converter is the quickest fix. See [Batch convert HEIC to JPG](https://jpgconverter.app/batch-convert-heic-to-jpg).
+
+## Frequently asked questions
+
+### How do I change my iPhone camera from HEIC to JPG?
+
+Go to Settings → Camera → Formats and choose Most Compatible. New photos are saved as JPG.
+
+### Does Most Compatible lower photo quality?
+
+Not visibly. JPGs look the same; they just take about twice the storage. A few capture modes need High Efficiency.
+
+### What does Transfer to Mac or PC → Automatic do?
+
+When you copy photos to a computer over a USB cable, the iPhone converts them to JPG on the way. The originals on the phone stay HEIC.
+
+### Will changing the setting convert my old photos?
+
+No. Only new photos are affected. Use a converter for photos already taken.
+
+### Why are my iPhone photos still HEIC on my PC after choosing Automatic?
+
+Automatic only applies to USB transfers. Photos from iCloud, AirDrop or a cloud drive keep their original format. iCloud for Windows has its own Most Compatible download option.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# How to batch convert HEIC to JPG
+
+> How to bulk convert hundreds of HEIC photos to JPG at once on Windows, Mac and online, free and without uploading. Keep dates and folder structure intact.
+
+Canonical page: https://jpgconverter.app/batch-convert-heic-to-jpg
+
+A phone backup or a shared album can hold hundreds or thousands of .HEIC files. Converting them one by one isn't realistic. Here are the best ways to bulk convert HEIC to JPG, from 30 photos to a whole library.
+
+**Quick answer:** **Up to 30 at a time on any device:** drop them on the free [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg), then download a ZIP. **Whole folders on Windows:** [Offline Photo Converter](https://jpgconverter.app/windows-app) converts a folder and all its subfolders in one go and keeps the date taken. **On a Mac:** select the photos in Finder, right-click → *Quick Actions → Convert Image*.
+
+## Option 1: Browser batch converter (any device, up to 30 per batch)
+
+1. Open the [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg).
+2. Select up to 30 photos, or **drag a folder** onto the box.
+3. Click **Download all (ZIP)** and unzip the JPGs where you want them.
+
+It's free, works on Windows, Mac, Chromebook and phones, and uploads nothing. The limits: 30 photos per batch (repeat for more), and hidden photo details such as the date taken aren't copied into the JPGs. That's good for sharing, less good for archiving.
+
+## Option 2: Whole folders on Windows (hundreds or thousands)
+
+[Offline Photo Converter](https://jpgconverter.app/windows-app) is our Windows app, built for exactly this job:
+
+- Add a **whole folder**; every HEIC in every subfolder is included.
+- JPGs are saved **next to the originals**, in a *Converted* subfolder, or in any folder you choose.
+- The **date taken, camera details and file dates are kept**, so your gallery sorts correctly. You can strip the GPS location if you're sharing.
+- **Right-click** photos in File Explorer and choose **Convert to JPG**.
+- Works **offline**, and doesn't need Microsoft's HEVC extension.
+
+Free for 10 photos a day; unlimited is a one-time $4.99. Free alternatives exist too: **iMazing Converter** is free, and **CopyTrans HEIC** is free for personal use. See [our comparison](https://jpgconverter.app/best-heic-to-jpg-converter).
+
+## Option 3: Batch convert on a Mac
+
+1. Select all the HEIC photos in **Finder**.
+2. Right-click and choose **Quick Actions → Convert Image**.
+3. Choose **JPEG**, pick an image size, and click **Convert to JPEG**.
+
+This needs macOS Monterey (12) or later. On older versions, open the photos in **Preview**, select them all in the sidebar and use **File → Export Selected Images**.
+
+## Option 4: Avoid the batch next time
+
+On the iPhone, **Settings → Photos → Transfer to Mac or PC → Automatic** converts photos to JPG as you copy them to a PC by cable. Or switch the camera to **Most Compatible** to shoot JPG. Both are explained in [Make your iPhone save photos as JPG](https://jpgconverter.app/iphone-save-photos-as-jpg).
+
+## Batch conversion checklist
+
+- **Keep the originals** until you've checked the JPGs.
+- **Check the dates** if your gallery sorts by date taken. Converters that drop photo details make every photo look like it was taken today.
+- **Live Photos:** only the still image converts; the .MOV video part is separate.
+- **Disk space:** JPGs are larger than HEIC. 1,000 iPhone photos need roughly 2–4 GB as JPG.
+
+## Frequently asked questions
+
+### How do I convert multiple HEIC files to JPG at once?
+
+In the browser, drop up to 30 on jpgconverter.app/heic-to-jpg and download a ZIP. For whole folders on Windows, use a desktop batch converter such as Offline Photo Converter; on a Mac, use Finder's Convert Image quick action.
+
+### Is there a free bulk HEIC to JPG converter?
+
+Yes. The browser converter here is free with no daily limit (30 per batch). iMazing Converter is free on Windows and Mac, and CopyTrans HEIC is free for personal use. Offline Photo Converter's free version does 10 photos a day.
+
+### Can I batch convert HEIC to JPG without uploading my photos?
+
+Yes. Both the browser converter on this site and desktop apps convert on your own device. Most other online converters upload your photos to their servers.
+
+### How do I keep the original dates when converting?
+
+Use a converter that copies photo details (EXIF), such as Offline Photo Converter, which also keeps file dates. Browser converters, including ours, leave those details out.
+
+### How long does it take to convert 1,000 HEIC photos?
+
+With a desktop app on a modern PC, typically a few minutes. In a browser, expect a second or two per photo.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# HEIC vs JPG: which photo format should you use?
+
+> HEIC vs JPG compared: file size, image quality, colour depth, editing and compatibility. When to keep HEIC, when to use JPG, and how to switch between them.
+
+Canonical page: https://jpgconverter.app/heic-vs-jpg
+
+Your iPhone defaults to HEIC, but the rest of the world runs on JPG. Here's how the two compare on size, quality and compatibility, and which one to pick for what.
+
+**Quick answer:** **HEIC** gives the same visual quality as JPG at about **half the file size** and supports more colour depth, but it **doesn't open everywhere**. **JPG** is larger but works on every device, website and printer. Keep HEIC on your iPhone to save space; use JPG when sharing, uploading or archiving for the long term. [Convert HEIC to JPG here](https://jpgconverter.app/heic-to-jpg).
+
+## Side-by-side comparison
+
+| | HEIC | JPG |
+|---|---|---|
+| **File size** (12 MP photo) | about 1–3 MB | about 2–5 MB |
+| **Quality at the same size** | Better | Good |
+| **Colour depth** | Up to 10 bits+ per channel | 8 bits per channel |
+| **Transparency** | Supported | No |
+| **Multiple images in one file** | Yes (bursts, depth maps) | No |
+| **Opens on iPhone / Mac** | Yes | Yes |
+| **Opens on Windows** | With extensions | Yes |
+| **Accepted by websites and forms** | Often not | Almost always |
+| **Introduced** | 2015 standard, iPhone default since 2017 | 1992 |
+| **Licence** | HEVC codec is patented | Free to use |
+
+## Quality
+
+At the same file size, HEIC looks better: fewer blocky artefacts, smoother gradients, and more colour detail for HDR. At typical iPhone settings, though, both look excellent. You won't see a difference between a HEIC and a high-quality JPG of the same photo without zooming far in.
+
+## File size
+
+This is HEIC's big win. The same photo takes **roughly half the space** as HEIC. Over a 10,000-photo library, that can mean 20 GB instead of 40 GB, which matters on a phone and on iCloud.
+
+## Compatibility
+
+This is JPG's big win. Every phone, computer, browser, photo editor, social network, printer, digital frame and upload form reads JPG. HEIC needs paid or optional extensions on Windows, isn't shown by most non-Apple browsers, and is rejected by many websites. If anyone else will see the photo, JPG is the safe choice.
+
+## Editing
+
+Both work in modern editors on Mac. On Windows, many editors need the HEVC extension to open HEIC. If you're going to edit and re-save a photo many times, consider converting to **PNG** (lossless) for the editing stage. See [HEIC to PNG](https://jpgconverter.app/heic-to-png).
+
+## Which should you use?
+
+- **Keep HEIC** for everyday shooting on an iPhone, especially if storage is tight and your photos mostly stay on Apple devices.
+- **Use JPG** for sharing, uploading, printing, Windows PCs, and long-term archives you want to open in 20 years.
+- **Get both:** shoot HEIC, and set **Settings → Photos → Transfer to Mac or PC → Automatic** to get JPGs on your PC. Convert anything else with the [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) or, for whole folders, [Offline Photo Converter](https://jpgconverter.app/windows-app).
+
+## Frequently asked questions
+
+### Is HEIC higher quality than JPG?
+
+At the same file size, yes. At normal camera settings, both look the same to the eye; HEIC is simply about half the size.
+
+### Should I convert HEIC to JPG?
+
+Convert when the photo will leave your Apple devices: sharing, uploading, printing or opening on Windows. Keep the HEIC original if you want the best quality per megabyte.
+
+### Does converting HEIC to JPG lose quality?
+
+A little, in theory, because JPG is lossy, but at 90%+ quality it's invisible. The JPG will be larger.
+
+### Why doesn't everyone use HEIC?
+
+Mainly licensing and compatibility: the HEVC codec inside HEIC is patented, so many companies don't support it by default.
+
+### What about WebP and AVIF?
+
+They're newer formats used mostly on websites. AVIF compresses even better than HEIC. Like HEIC, they're less widely supported than JPG, so they're often converted for use elsewhere.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# The best HEIC to JPG converters in 2026
+
+> The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, which keep dates, and which handle whole folders.
+
+Canonical page: https://jpgconverter.app/best-heic-to-jpg-converter
+
+Dozens of tools promise to turn iPhone HEIC photos into JPGs. They differ in the things that matter: whether your photos are uploaded, how many you can convert for free, whether dates are kept, and whether they handle whole folders. Here's an honest comparison, including our own tools.
+
+**Quick answer:** **For a few photos on any device:** a browser converter that doesn't upload, such as [jpgconverter.app](https://jpgconverter.app/heic-to-jpg). **For whole folders on Windows:** [Offline Photo Converter](https://jpgconverter.app/windows-app) (keeps dates, right-click convert, $4.99 once for unlimited) or the free **iMazing Converter**. **On a Mac:** Finder's built-in *Convert Image*. **Avoid** uploading private photos to server-based converters when a local option works.
+
+_Disclosure: jpgconverter.app and Offline Photo Converter are made by us, Alchemforge Inc. We've tried to be fair to every option, including where others are better._
+
+## Quick comparison
+
+| Tool | Type | Uploads your photos? | Free limit | Keeps date taken | Whole folders |
+|---|---|---|---|---|---|
+| **[jpgconverter.app](https://jpgconverter.app/heic-to-jpg)** | Browser | No | No daily limit, 30 per batch | No | Up to 30 files |
+| **[Offline Photo Converter](https://jpgconverter.app/windows-app)** | Windows app | No | 10 photos/day; unlimited $4.99 once | Yes | Yes, with subfolders |
+| **iMazing Converter** | Windows & Mac app | No | Free | Yes | Yes |
+| **CopyTrans HEIC** | Windows plugin | No | Free for personal use | Yes | Right-click selection |
+| **macOS Convert Image** | Built into Finder | No | Free | Yes | Yes |
+| **CloudConvert** | Online | Yes | 10 conversions/day | Option | Yes (batch upload) |
+| **FreeConvert** | Online | Yes | 20 conversion minutes/day | Varies | Yes (batch upload) |
+| **iLoveIMG** | Online | Yes | Per-task file and size limits | Varies | Yes (batch upload) |
+
+Free limits are taken from each service's own pricing page or website in December 2026 and can change.
+
+## 1. jpgconverter.app (browser, no upload)
+
+Our free [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) decodes HEIC inside your browser, so photos are never uploaded, and it works on Windows, Mac, Android and iPhone. No account, no watermark, no daily limit; up to 30 photos per batch with a ZIP download. **Weakness:** like most browser tools, it doesn't copy the date taken or other photo details into the JPG.
+
+## 2. Offline Photo Converter (Windows)
+
+Our Windows app for big jobs: whole folders and subfolders, **Convert to JPG** in the File Explorer right-click menu, keeps the date taken, camera details and file dates, optional GPS removal, resizing, and its own HEIC decoder (no $0.99 extension needed). **Weakness:** Windows only, and the free version is limited to 10 photos a day; unlimited is a one-time $4.99.
+
+## 3. iMazing Converter (Windows and Mac)
+
+A long-standing, completely free desktop app from DigiDNA that converts HEIC to JPG or PNG (and HEVC videos to MP4), keeps EXIF data and accepts dragged folders. **Weakness:** no File Explorer right-click integration, and a simpler set of options.
+
+## 4. CopyTrans HEIC for Windows
+
+A plugin that teaches Windows to show HEIC thumbnails and open HEIC in Windows Photo Viewer, with a right-click option to convert. Free for home use, with paid plans for businesses. **Weakness:** it's mainly a viewer add-on; converting large folder trees is less convenient than in a dedicated batch converter.
+
+## 5. macOS Finder: Convert Image
+
+On macOS Monterey and later, select photos, right-click, and choose **Quick Actions → Convert Image**. Free, fast and local. **Weakness:** Mac only.
+
+## 6. CloudConvert
+
+A professional online converter for 200+ formats with an API. According to its pricing page, free use is **10 conversion credits per day**, with files up to 1 GB. **Weakness for HEIC:** every photo is uploaded to its servers, and 10 a day is limiting for a photo library. [CloudConvert vs jpgconverter.app](https://jpgconverter.app/cloudconvert-alternative).
+
+## 7. FreeConvert
+
+A popular online converter covering many formats. Its pricing page lists **20 free conversion minutes per day**. **Weakness:** files are uploaded, the free plan shows ads, and large batches hit the daily allowance. [FreeConvert vs jpgconverter.app](https://jpgconverter.app/freeconvert-alternative).
+
+## 8. iLoveIMG
+
+A friendly suite of online image tools. HEIC to JPG works through its *Convert to JPG* tool. **Weakness:** photos are uploaded, and the free plan limits files per task and size; the full numbers are on its pricing page. [iLoveIMG vs jpgconverter.app](https://jpgconverter.app/iloveimg-alternative).
+
+## How we'd choose
+
+- **Privacy matters** (family photos, documents): use something local. A browser tool that doesn't upload, or a desktop app.
+- **Hundreds of photos:** a desktop batch converter. Free: iMazing. Best Windows integration and date keeping: Offline Photo Converter.
+- **Occasional single files on a borrowed computer:** a browser converter. No install.
+- **Never want HEIC again:** change the iPhone setting. See [Make your iPhone save photos as JPG](https://jpgconverter.app/iphone-save-photos-as-jpg).
+
+## Frequently asked questions
+
+### What is the best free HEIC to JPG converter?
+
+For a few photos on any device, a browser converter that doesn't upload, such as jpgconverter.app. For whole folders, iMazing Converter is completely free; on a Mac, Finder's Convert Image quick action is built in.
+
+### What is the best HEIC converter for Windows 11?
+
+For occasional photos, a browser converter. For regular use with whole folders, Offline Photo Converter adds right-click conversion and keeps dates. iMazing Converter and CopyTrans HEIC are good free alternatives.
+
+### Are online HEIC converters safe?
+
+Most upload your photos to their servers. Reputable services delete them after a while, but local converters, including browser tools that don't upload, avoid the risk entirely.
+
+### Which HEIC converter keeps the date taken?
+
+Desktop tools such as Offline Photo Converter, iMazing Converter, CopyTrans HEIC and macOS Convert Image keep EXIF details. Browser converters usually don't.
+
+### Do I need to pay to convert HEIC to JPG?
+
+No. Several good options are free. Paid tools add convenience, such as unlimited whole-folder conversion with Windows integration.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# CloudConvert alternative for image conversion
+
+> Looking for a CloudConvert alternative for HEIC, PNG and WebP to JPG? jpgconverter.app converts in your browser with no upload and no daily credit limit. Honest comparison.
+
+Canonical page: https://jpgconverter.app/cloudconvert-alternative
+
+CloudConvert is an excellent all-round converter, but for converting photos to JPG its free plan runs out quickly and every file is uploaded to a server. If that's why you're looking for an alternative, here's how jpgconverter.app compares.
+
+**Quick answer:** For **images**, jpgconverter.app is a free CloudConvert alternative that converts **in your browser**: photos are never uploaded, there's **no daily credit limit** (30 images per batch), and no account is needed. CloudConvert is the better choice for **documents, video, audio, archives and automation (API)**.
+
+_Disclosure: jpgconverter.app is made by us, Alchemforge Inc. CloudConvert details are from cloudconvert.com, checked December 2026._
+
+## jpgconverter.app vs CloudConvert
+
+| | jpgconverter.app | CloudConvert |
+|---|---|---|
+| **Where conversion happens** | In your browser, on your device | On CloudConvert's servers |
+| **Files uploaded** | No | Yes |
+| **Free allowance** | No daily limit; 30 images per batch | 10 conversion credits per day |
+| **Account needed** | No | Not for basic use |
+| **Max file size (free)** | Limited only by your device | 1 GB |
+| **Formats** | HEIC, HEIF, PNG, WebP, AVIF, JPG, GIF, BMP → JPG, PNG, WebP, PDF | 200+ formats: documents, video, audio, ebooks, archives… |
+| **API and automation** | No | Yes |
+| **Batch download** | ZIP | ZIP |
+| **Keeps photo details (EXIF)** | No (removed for privacy) | Configurable |
+
+## When jpgconverter.app is the better choice
+
+- **Private photos.** Family pictures, ID scans and documents never leave your device.
+- **More than 10 images a day.** No credits to run out; just add another batch.
+- **iPhone photos.** HEIC decoding is built in and works on Windows PCs that can't open HEIC.
+- **Slow or metered internet.** Nothing is uploaded or downloaded except the converted files you save.
+
+## When CloudConvert is the better choice
+
+- You need **non-image formats**: PDF to Word, video, audio, ebooks, CAD and more.
+- You need an **API** or integrations to automate conversions.
+- You need advanced options for specific formats, such as particular codec settings.
+
+## For whole photo libraries
+
+If you regularly convert hundreds of iPhone photos on Windows, a desktop app beats both. [Offline Photo Converter](https://jpgconverter.app/windows-app) converts whole folders, keeps the date taken, and adds **Convert to JPG** to the File Explorer right-click menu.
+
+## Frequently asked questions
+
+### Is there a free alternative to CloudConvert?
+
+For images, yes: jpgconverter.app converts HEIC, PNG, WebP and AVIF to JPG, PNG or PDF in your browser, free with no daily limit. For other formats, CloudConvert's free tier or desktop software may still be needed.
+
+### How many free conversions does CloudConvert allow?
+
+Its pricing page lists 10 free conversion credits per day (checked December 2026), with files up to 1 GB.
+
+### Does CloudConvert upload my files?
+
+Yes. CloudConvert converts on its servers, so files are uploaded. jpgconverter.app converts in your browser, so they aren't.
+
+### Can jpgconverter.app convert documents or videos?
+
+No. It's focused on images: HEIC, PNG, WebP, AVIF, JPG, GIF and BMP to JPG, PNG, WebP or PDF.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# FreeConvert alternative for converting images
+
+> A FreeConvert alternative for HEIC, PNG, WebP and AVIF to JPG that runs in your browser: no upload, no ads, no conversion-minute limit. Honest side-by-side comparison.
+
+Canonical page: https://jpgconverter.app/freeconvert-alternative
+
+FreeConvert handles a huge range of formats, but its free plan meters usage in conversion minutes, shows ads, and uploads every file. For images, there's a simpler way.
+
+**Quick answer:** jpgconverter.app is a FreeConvert alternative for **images** that runs **entirely in your browser**: no upload, no ads, no sign-up and **no daily limit** (30 images per batch). FreeConvert is the better pick for **video, audio and document** conversions.
+
+_Disclosure: jpgconverter.app is made by us, Alchemforge Inc. FreeConvert details are from freeconvert.com, checked December 2026._
+
+## jpgconverter.app vs FreeConvert
+
+| | jpgconverter.app | FreeConvert |
+|---|---|---|
+| **Where conversion happens** | Your browser | FreeConvert's servers |
+| **Files uploaded** | No | Yes |
+| **Free allowance** | No daily limit; 30 per batch | 20 conversion minutes per day |
+| **Ads** | None | On the free plan |
+| **Account needed** | No | No for basic use |
+| **Formats** | Images: HEIC, PNG, WebP, AVIF, JPG, GIF, BMP → JPG, PNG, WebP, PDF | Images, video, audio, documents, ebooks, archives |
+| **Works offline after loading** | Yes | No |
+
+## Why people switch for image conversions
+
+- **Privacy:** uploading family photos or scanned documents to a server isn't necessary when your own device can do the conversion.
+- **Speed:** no upload and download round-trip, which makes a big difference for batches of phone photos.
+- **No metering:** you don't have to think about minutes or credits for simple image jobs.
+
+## Where FreeConvert is stronger
+
+- **Video, audio and document** conversion, which jpgconverter.app doesn't do.
+- **Advanced settings** for many formats, and compression tools for video and PDF.
+
+## Converting whole folders
+
+For hundreds of HEIC photos on Windows, use a desktop app. [Offline Photo Converter](https://jpgconverter.app/windows-app) converts folders and subfolders in one go, keeps the date taken, and works offline.
+
+## Frequently asked questions
+
+### Is FreeConvert free?
+
+It has a free plan. Its pricing page lists 20 conversion minutes per day for free users (December 2026), with paid plans for more.
+
+### Does FreeConvert upload files?
+
+Yes, conversions run on FreeConvert's servers. jpgconverter.app converts images in your browser without uploading them.
+
+### What's a free FreeConvert alternative for HEIC to JPG?
+
+jpgconverter.app/heic-to-jpg converts HEIC to JPG in your browser, free and without uploading, up to 30 photos per batch.
+
+### Does jpgconverter.app have ads?
+
+No.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# iLoveIMG alternative for converting images to JPG
+
+> An iLoveIMG alternative for converting HEIC, PNG and WebP to JPG that runs in your browser. No upload, no sign-up, no per-task limits. Honest comparison of both tools.
+
+Canonical page: https://jpgconverter.app/iloveimg-alternative
+
+iLoveIMG is a popular, easy suite of image tools. Its Convert to JPG tool uploads your images to its servers, and the free plan caps files per task. If you want conversion that stays on your device, here's how jpgconverter.app compares.
+
+**Quick answer:** jpgconverter.app converts HEIC, PNG, WebP and AVIF to JPG **inside your browser**, with **no upload**, no sign-up and no daily limit (30 images per batch). iLoveIMG offers **more editing tools** (compress, resize, crop, remove background, watermark) but processes files on its servers.
+
+_Disclosure: jpgconverter.app is made by us, Alchemforge Inc. iLoveIMG details are from iloveimg.com, checked December 2026._
+
+## jpgconverter.app vs iLoveIMG
+
+| | jpgconverter.app | iLoveIMG |
+|---|---|---|
+| **Where conversion happens** | Your browser | iLoveIMG's servers |
+| **Files uploaded** | No | Yes |
+| **Free limits** | No daily limit; 30 images per batch | Limits on files per task and file size (see their pricing page) |
+| **Account needed** | No | No for basic use |
+| **Convert to JPG** | Yes, incl. HEIC, WebP, AVIF | Yes |
+| **Convert from JPG** | PNG, WebP, PDF | PNG, GIF |
+| **Other tools** | Resize while converting, images to PDF | Compress, resize, crop, rotate, watermark, remove background, editor and more |
+
+## Choose jpgconverter.app when
+
+- You're converting **personal photos or documents** and prefer they never leave your device.
+- You have **iPhone HEIC photos** and want a quick, private fix.
+- You want **no sign-up prompts or upgrade walls**.
+
+## Choose iLoveIMG when
+
+- You need **other image edits** in the same place, such as background removal, watermarks or cropping.
+- You work across devices and want **cloud integrations** with Google Drive or Dropbox.
+
+## For regular, large batches on Windows
+
+[Offline Photo Converter](https://jpgconverter.app/windows-app) converts entire folders from the File Explorer right-click menu, keeps the date taken and camera details, and works offline.
+
+## Frequently asked questions
+
+### Is iLoveIMG free?
+
+It has a free plan with limits on files per task and file size, and a paid Premium plan with higher limits.
+
+### Does iLoveIMG upload my images?
+
+Yes. iLoveIMG processes images on its servers. jpgconverter.app converts in your browser, so nothing is uploaded.
+
+### Can I convert HEIC to JPG without iLoveIMG?
+
+Yes. jpgconverter.app/heic-to-jpg converts HEIC to JPG free in your browser, up to 30 photos per batch.
+
+### Does jpgconverter.app compress images?
+
+It can make images smaller while converting: choose the Smaller file quality or a smaller Size. It isn't a dedicated compressor.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# iMazing Converter alternative for HEIC to JPG
+
+> Comparing iMazing Converter with Offline Photo Converter and jpgconverter.app for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.
+
+Canonical page: https://jpgconverter.app/imazing-converter-alternative
+
+iMazing Converter is a well-known free HEIC converter for Windows and Mac, and it's a good tool. Here's when it's the right choice, and when Offline Photo Converter or our browser converter fits better.
+
+**Quick answer:** **iMazing Converter** is free and solid for dragging in HEIC photos and folders. **[Offline Photo Converter](https://jpgconverter.app/windows-app)** adds **Convert to JPG in the File Explorer right-click menu**, subfolder-aware batch conversion, GPS removal, resizing and more input formats (AVIF, WebP, PNG, JPEG XL). It's free for 10 photos a day and $4.99 once for unlimited. For a few photos on any device, the [browser converter](https://jpgconverter.app/heic-to-jpg) needs no install.
+
+_Disclosure: Offline Photo Converter and jpgconverter.app are made by us, Alchemforge Inc. iMazing Converter details are from imazing.com, checked December 2026._
+
+## Feature comparison
+
+| | Offline Photo Converter | iMazing Converter | jpgconverter.app |
+|---|---|---|---|
+| **Platform** | Windows 10 & 11 | Windows & Mac | Any browser |
+| **Price** | Free 10/day; unlimited $4.99 once | Free | Free |
+| **HEIC → JPG / PNG** | Yes | Yes | Yes |
+| **AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL input** | Yes | No (HEIC) | AVIF, WebP, PNG, GIF, BMP |
+| **HEVC video → MP4** | No | Yes | No |
+| **Right-click "Convert to JPG" in File Explorer** | Yes | No | No |
+| **Whole folders with subfolders** | Yes | Yes | Up to 30 files |
+| **Keeps date taken / EXIF** | Yes, and keeps file dates | Yes | No |
+| **Remove GPS location** | Optional | No | Always removed |
+| **Works offline** | Yes | Yes | After page loads |
+
+## Choose iMazing Converter if
+
+- You want a **completely free** desktop converter and don't need right-click integration.
+- You also need to convert **HEVC videos** from your iPhone to MP4.
+- You're on a **Mac** and want the same tool on both platforms.
+
+## Choose Offline Photo Converter if
+
+- You want to **right-click photos in File Explorer** and convert them without opening anything.
+- You convert **mixed formats**: AVIF, WebP and PNG as well as HEIC.
+- You want to **remove GPS location** but keep the date taken before sharing.
+- You process **big folder trees** regularly and want copies next to the originals, in a subfolder, or anywhere you choose.
+
+## Choose jpgconverter.app if
+
+You only have a few photos, or you're on a computer where you can't install software. [Convert HEIC to JPG in your browser](https://jpgconverter.app/heic-to-jpg). Nothing is uploaded.
+
+## Frequently asked questions
+
+### Is iMazing HEIC Converter free?
+
+Yes. iMazing Converter is free for Windows and Mac according to its download page (December 2026).
+
+### What is a good alternative to iMazing Converter on Windows?
+
+Offline Photo Converter adds right-click conversion in File Explorer, more input formats and GPS removal. CopyTrans HEIC is another free option for personal use, and jpgconverter.app works in any browser.
+
+### Does iMazing Converter keep EXIF data?
+
+Yes, it preserves EXIF metadata. Offline Photo Converter also keeps EXIF and copies the original file dates.
+
+### Why pay $4.99 when iMazing is free?
+
+You don't have to. Offline Photo Converter's free version does 10 photos a day. The one-time $4.99 is for people who want unlimited right-click conversion, GPS removal and mixed-format batches.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# CopyTrans HEIC alternative for Windows
+
+> CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing vs converting, right-click support, folders, formats, dates and price. Which HEIC tool for Windows fits you?
+
+Canonical page: https://jpgconverter.app/copytrans-heic-alternative
+
+CopyTrans HEIC for Windows is mainly a viewer: it lets Windows show HEIC thumbnails and open HEIC photos, with a right-click option to convert. If your goal is converting, especially lots of photos or mixed formats, here's how the alternatives compare.
+
+**Quick answer:** Pick **CopyTrans HEIC** if you mainly want to **view** HEIC photos in Windows (thumbnails, Photo Viewer, Office). Pick **[Offline Photo Converter](https://jpgconverter.app/windows-app)** if you mainly want to **convert**: whole folders, AVIF/WebP/PNG too, dates kept, GPS removal, and right-click conversion. For a few photos without installing anything, use the [browser converter](https://jpgconverter.app/heic-to-jpg).
+
+_Disclosure: Offline Photo Converter and jpgconverter.app are made by us, Alchemforge Inc. CopyTrans HEIC details are from copytrans.net, checked December 2026._
+
+## Comparison
+
+| | Offline Photo Converter | CopyTrans HEIC | jpgconverter.app |
+|---|---|---|---|
+| **Main purpose** | Converting | Viewing HEIC in Windows | Converting in a browser |
+| **Price** | Free 10/day; $4.99 once unlimited | Free for personal use; paid plans for business | Free |
+| **HEIC thumbnails in File Explorer** | No | Yes | No |
+| **Right-click convert** | Yes, "Convert to JPG" | Yes | No |
+| **Output formats** | JPG, PNG, WebP | JPG, PNG, PDF | JPG, PNG, WebP, PDF |
+| **AVIF, WebP, PNG, JPEG XL input** | Yes | No (HEIC) | AVIF, WebP, PNG |
+| **Whole folders with subfolders** | Yes | Selected files | Up to 30 files |
+| **Keeps date taken** | Yes, plus file dates | Yes | No |
+| **Remove GPS location** | Optional | No | Always removed |
+| **Install needed** | Yes | Yes | No |
+
+## When CopyTrans HEIC is the better choice
+
+- You want HEIC photos to **open and preview in Windows** like any other photo, without converting them.
+- You insert iPhone photos into **Microsoft Office** documents.
+- You use it at home and want it **free**.
+
+## When Offline Photo Converter is the better choice
+
+- You want **JPG copies** of a whole photo library, with folders and dates kept.
+- You also have **AVIF, WebP or PNG** files to convert.
+- You want to **strip GPS location** before sharing while keeping the date taken.
+- You'd rather not install a system-wide codec plugin. Offline Photo Converter is a normal app that converts files and doesn't change how Windows opens photos.
+
+## No install? Use the browser
+
+For a few photos, [convert HEIC to JPG in your browser](https://jpgconverter.app/heic-to-jpg). It's free, nothing is uploaded, and it works even on PCs that can't open HEIC.
+
+## Frequently asked questions
+
+### Is CopyTrans HEIC free?
+
+It's free for personal use according to copytrans.net, with paid plans for business use (December 2026).
+
+### Does CopyTrans HEIC convert HEIC to JPG?
+
+Yes, via the right-click menu. Its main purpose is letting Windows view HEIC photos.
+
+### What's the difference between viewing and converting HEIC?
+
+Viewing tools teach Windows to open HEIC files as they are. Converting creates JPG copies that open on any device, app or website, without extra software.
+
+### Can I use both?
+
+Yes. Many people use a viewer to browse HEIC photos and a converter to make JPG copies for sharing.
+
+## Offline Photo Converter for Windows
+
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# Offline Photo Converter for Windows
+
+> Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for 10 photos a day; unlimited $4.99 once.
+
+Canonical page: https://jpgconverter.app/windows-app
+
+Turn iPhone HEIC photos, and AVIF, WebP or PNG, into JPGs right inside Windows. One photo or a whole folder, without uploading anything.
+
+## Why a desktop app?
+
+The [browser converter](https://jpgconverter.app/heic-to-jpg) on this site is perfect for a handful of photos. If you get iPhone photos on your PC every week, or you're sorting out years of backups, a desktop app is faster and keeps more:
+
+- **Right-click → Convert to JPG.** Select photos in File Explorer and convert them without opening anything. On Windows 11 it's under *Show more options*.
+- **Whole folders.** Add a top folder and every supported photo in every subfolder is converted, in the same order File Explorer shows them.
+- **Keeps the details that matter.** The date taken, camera model and other photo info are copied into the JPG, and the new file gets the original's dates, so galleries sort correctly.
+- **Privacy options.** Tick *Remove location* to strip GPS coordinates before sharing, while keeping the date.
+- **Resize for email and the web**: 2560, 1920 or 1280 pixels.
+- **Choose where copies go**: next to the originals, in a *Converted* subfolder, or any folder. Originals are never changed or deleted.
+- **Works offline**, with its own HEIC and AVIF decoders, so you don't need Microsoft's $0.99 HEVC extension.
+
+## Formats
+
+| In | Out |
+|---|---|
+| HEIC, HEIF, AVIF, WebP, PNG, JPG, TIFF, BMP, GIF, JPEG XL | JPG, PNG, WebP |
+
+## Price
+
+| | Free | Unlimited |
+|---|---|---|
+| Photos per day | 10 | Unlimited |
+| All features | Yes | Yes |
+| Price | $0 | **$4.99 one-time**, no subscription |
+| Licence | | Works on up to 3 PCs |
+
+[Free download for Windows](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe) · [Buy unlimited for $4.99](https://alchemforge.gumroad.com/l/offline-photo-converter)
+
+## Installing
+
+Download the installer and run it. Because the app is new, Windows SmartScreen may show *Windows protected your PC*. Click **More info → Run anyway**. The app is made by Alchemforge Inc. A Microsoft Store version is on its way.
+
+**Requirements:** 64-bit Windows 10 (version 1809 or later) or Windows 11.
+
+## Frequently asked questions
+
+### Is Offline Photo Converter free?
+
+Yes, for 10 photos a day with every feature. Unlimited conversions are a one-time $4.99, with no subscription.
+
+### Are my photos uploaded anywhere?
+
+No. Everything happens on your PC, and the app works with no internet connection. The only online step is activating a licence key once if you buy unlimited.
+
+### Does it keep the date taken and rotate photos correctly?
+
+Yes. The date taken, camera model and other photo details are kept, photos are turned upright, and the new file gets the original's dates.
+
+### Do I need Microsoft's HEVC Video Extension?
+
+No. The app has its own HEIC and AVIF decoders, so it converts photos even on a PC where Windows itself can't open them.
+
+### Can I convert a whole iPhone backup folder?
+
+Yes. Add the top folder and every supported photo in its subfolders is converted. Adding the same folder again later skips the copies made last time.
+
+### What happens to Live Photos?
+
+The still photo is converted. The short video part of a Live Photo is a separate .MOV file and is left as it is.
+
+### Will it change my original files?
+
+Never. It always writes new copies; if a copy already exists, it keeps both by adding a number.
+
+### How is it different from the website?
+
+The website converts up to 30 images at a time on any device and strips all photo details. The app handles whole folders, integrates with File Explorer and keeps the date taken.
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# Guides
+
+> Plain-English guides to HEIC, JPG and other image formats: how to convert HEIC to JPG, open HEIC on Windows, batch convert, and make your iPhone save JPG.
+
+Canonical page: https://jpgconverter.app/guides
+
+Short, practical guides to iPhone photos, HEIC and image formats on Windows, Mac and phones.
+
+Looking for a quick fix instead? Use the free [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg). It runs in your browser and uploads nothing.
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# Compare image converters
+
+> Honest comparisons of HEIC to JPG converters and online image converters: CloudConvert, FreeConvert, iLoveIMG, iMazing Converter, CopyTrans HEIC and our own tools.
+
+Canonical page: https://jpgconverter.app/compare
+
+Fair, side-by-side comparisons of popular converters, including where they beat ours.
+
+All details about other products were checked on their own websites in December 2026 and may change. Disclosure: jpgconverter.app and Offline Photo Converter are made by us, Alchemforge Inc.
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# About jpgconverter.app
+
+> jpgconverter.app is a free, private image converter by Alchemforge Inc. Images are converted in your browser and never uploaded.
+
+Canonical page: https://jpgconverter.app/about
+
+A free image converter built on one idea: your photos shouldn't have to leave your device to change format.
+
+jpgconverter.app is made by **Alchemforge Inc.**, a small software company in New York that also makes [Offline Photo Converter](https://jpgconverter.app/windows-app) for Windows and other tools at [software.alchemforge.com](https://software.alchemforge.com/).
+
+## How it works
+
+When you open a converter page, your browser downloads the page and a small conversion engine once. After that, every image you add is decoded and re-encoded **on your device**:
+
+- **HEIC and HEIF** photos are decoded with [libheif](https://github.com/strukturag/libheif), compiled to WebAssembly and loaded through the open-source [heic-to](https://github.com/hoppergee/heic-to) library (LGPL-3.0).
+- **PNG, WebP, AVIF, GIF, BMP and JPG** are decoded by your browser's own image support.
+- The result is saved with your browser's built-in encoders, and PDFs and ZIP files are assembled in the page itself.
+
+No image data is sent to us or anyone else. That's why there are no daily limits: there are no servers doing the work.
+
+## Contact
+
+Questions, bugs or ideas: [mendy@alchemforge.com](mailto:mendy@alchemforge.com).
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# Privacy policy
+
+> jpgconverter.app converts images in your browser. Your files are never uploaded, and the site uses no cookies, no ads and no tracking scripts.
+
+Canonical page: https://jpgconverter.app/privacy
+
+Short version: your images never leave your device, and we don't track you.
+
+*Last updated: December 11, 2026*
+
+## Your files
+
+Images you add to a converter on jpgconverter.app are processed **entirely in your web browser**. They are not uploaded to our servers or to any third party, and we cannot see them. Converted files exist only in your browser's memory until you save them, and are discarded when you close or reload the page.
+
+## What the site collects
+
+- **No cookies, no ads, no tracking scripts, no accounts.**
+- The site is hosted on **Cloudflare**. Like any web host, Cloudflare processes standard request data (such as IP address, browser type and the page requested) to deliver the site and protect it from abuse. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+
+## Links to other sites
+
+Pages link to our Windows app's download and to Gumroad for purchases. Those sites have their own privacy policies.
+
+## Contact
+
+Alchemforge Inc. · [mendy@alchemforge.com](mailto:mendy@alchemforge.com)
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.

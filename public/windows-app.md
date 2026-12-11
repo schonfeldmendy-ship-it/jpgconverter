@@ -1,0 +1,79 @@
+# Offline Photo Converter for Windows
+
+> Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for 10 photos a day; unlimited $4.99 once.
+
+Canonical page: https://jpgconverter.app/windows-app
+
+Turn iPhone HEIC photos, and AVIF, WebP or PNG, into JPGs right inside Windows. One photo or a whole folder, without uploading anything.
+
+## Why a desktop app?
+
+The [browser converter](https://jpgconverter.app/heic-to-jpg) on this site is perfect for a handful of photos. If you get iPhone photos on your PC every week, or you're sorting out years of backups, a desktop app is faster and keeps more:
+
+- **Right-click → Convert to JPG.** Select photos in File Explorer and convert them without opening anything. On Windows 11 it's under *Show more options*.
+- **Whole folders.** Add a top folder and every supported photo in every subfolder is converted, in the same order File Explorer shows them.
+- **Keeps the details that matter.** The date taken, camera model and other photo info are copied into the JPG, and the new file gets the original's dates, so galleries sort correctly.
+- **Privacy options.** Tick *Remove location* to strip GPS coordinates before sharing, while keeping the date.
+- **Resize for email and the web**: 2560, 1920 or 1280 pixels.
+- **Choose where copies go**: next to the originals, in a *Converted* subfolder, or any folder. Originals are never changed or deleted.
+- **Works offline**, with its own HEIC and AVIF decoders, so you don't need Microsoft's $0.99 HEVC extension.
+
+## Formats
+
+| In | Out |
+|---|---|
+| HEIC, HEIF, AVIF, WebP, PNG, JPG, TIFF, BMP, GIF, JPEG XL | JPG, PNG, WebP |
+
+## Price
+
+| | Free | Unlimited |
+|---|---|---|
+| Photos per day | 10 | Unlimited |
+| All features | Yes | Yes |
+| Price | $0 | **$4.99 one-time**, no subscription |
+| Licence | | Works on up to 3 PCs |
+
+[Free download for Windows](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe) · [Buy unlimited for $4.99](https://alchemforge.gumroad.com/l/offline-photo-converter)
+
+## Installing
+
+Download the installer and run it. Because the app is new, Windows SmartScreen may show *Windows protected your PC*. Click **More info → Run anyway**. The app is made by Alchemforge Inc. A Microsoft Store version is on its way.
+
+**Requirements:** 64-bit Windows 10 (version 1809 or later) or Windows 11.
+
+## Frequently asked questions
+
+### Is Offline Photo Converter free?
+
+Yes, for 10 photos a day with every feature. Unlimited conversions are a one-time $4.99, with no subscription.
+
+### Are my photos uploaded anywhere?
+
+No. Everything happens on your PC, and the app works with no internet connection. The only online step is activating a licence key once if you buy unlimited.
+
+### Does it keep the date taken and rotate photos correctly?
+
+Yes. The date taken, camera model and other photo details are kept, photos are turned upright, and the new file gets the original's dates.
+
+### Do I need Microsoft's HEVC Video Extension?
+
+No. The app has its own HEIC and AVIF decoders, so it converts photos even on a PC where Windows itself can't open them.
+
+### Can I convert a whole iPhone backup folder?
+
+Yes. Add the top folder and every supported photo in its subfolders is converted. Adding the same folder again later skips the copies made last time.
+
+### What happens to Live Photos?
+
+The still photo is converted. The short video part of a Live Photo is a separate .MOV file and is left as it is.
+
+### Will it change my original files?
+
+Never. It always writes new copies; if a copy already exists, it keeps both by adding a number.
+
+### How is it different from the website?
+
+The website converts up to 30 images at a time on any device and strips all photo details. The app handles whole folders, integrates with File Explorer and keeps the date taken.
+
+---
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
