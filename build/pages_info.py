@@ -33,11 +33,11 @@ The [browser converter](/heic-to-jpg) on this site is perfect for a handful of p
 | Price | $0 | **$4.99 one-time**, no subscription |
 | Licence | | Works on up to 3 PCs |
 
-[Free download for Windows]({EXE}) · [Buy unlimited for $4.99]({BUY})
+[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N) · [Free download for Windows]({EXE}) · [Buy unlimited for $4.99]({BUY})
 
 ## Installing
 
-Download the installer and run it. Because the app is new, Windows SmartScreen may show *Windows protected your PC*. Click **More info → Run anyway**. The app is made by Alchemforge Inc. A Microsoft Store version is on its way.
+The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N): it installs and updates the app automatically. You can also download the installer directly. Because the app is new, Windows SmartScreen may show *Windows protected your PC* for the direct download; click **More info → Run anyway**. The app is made by Alchemforge Inc.
 
 **Requirements:** 64-bit Windows 10 (version 1809 or later) or Windows 11.
 """,
