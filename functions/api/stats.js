@@ -22,7 +22,7 @@ export async function onRequestGet({ request, env }) {
     q(`SELECT day, COUNT(*) c FROM sales WHERE day >= ? AND refunded = 0 AND test = 0 GROUP BY day`, since),
     q(`SELECT ref, type, SUM(n) n FROM ev WHERE day >= ? AND site = 'jpg' AND type IN ('visit', 'dl', 'store', 'buy', 'convert') GROUP BY ref, type`, since),
     q(`SELECT bot, kind, SUM(n) n FROM bots WHERE day >= ? GROUP BY bot, kind ORDER BY n DESC`, since),
-    q(`SELECT path, SUM(n) n, SUM(CASE WHEN kind = 'ask' THEN n ELSE 0 END) ask FROM bots WHERE day >= ? AND kind != 'search' GROUP BY path ORDER BY ask DESC, n DESC LIMIT 12`, since),
+    q(`SELECT path, SUM(n) n, SUM(CASE WHEN kind = 'ask' THEN n ELSE 0 END) ask FROM bots WHERE day >= ? AND kind != 'search' AND path != '~cloudflare' GROUP BY path ORDER BY ask DESC, n DESC LIMIT 12`, since),
     q(`SELECT day, kind, SUM(n) n FROM bots WHERE day >= ? GROUP BY day, kind`, since),
   ]);
   return json({ days, since, daily, totals, pages, countries, refs, oses, sales, salesDaily, srcs, bots, botPages, botDaily });

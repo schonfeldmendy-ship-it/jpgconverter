@@ -161,6 +161,7 @@ h2 small{font-weight:500;color:var(--muted);font-size:13px}
     const bmax = Math.max(1, ...bots.map(x => x.n));
     html += `<div class="cols" style="margin-top:12px"><div><h2 style="font-size:15px">Which robots came</h2><table>${bots.length ? bots.map(x => `<tr><td class="bar"><em style="width:${(100 * x.n / bmax).toFixed(1)}%"></em><span>${esc(BOTN[x.bot] || x.bot)}<span class="tag ${KIND[x.kind][0]}">${KIND[x.kind][1]}</span></span></td><td class="num">${fmt(x.n)}</td></tr>`).join('') : '<tr><td class="note">No robot visits counted yet</td><td></td></tr>'}</table></div>
       <div><h2 style="font-size:15px">Pages AI read the most</h2><table>${(d.botPages || []).length ? d.botPages.map(x => `<tr><td>${esc(x.path)}${x.ask ? `<span class="tag ask">${fmt(x.ask)}× answering someone</span>` : ''}</td><td class="num">${fmt(x.n)}</td></tr>`).join('') : '<tr><td class="note">None yet</td><td></td></tr>'}</table></div></div>
+      <p class="note">Robot counts before December 13 were copied from Cloudflare and also include image and file downloads; from December 13 on, only pages are counted.</p>
       <p class="note"><b>How to read this:</b> "answering someone" means an AI chat opened your page while answering a person's question — the closest sign that it's quoting your site. "For AI answers" robots build the AI's search list; "learning" robots read for training. ChatGPT and Copilot don't report how often they mention you, except Bing's Copilot report (link below).</p></div>`;
     // daily chart
     const dayList = [];
