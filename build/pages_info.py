@@ -33,11 +33,13 @@ The [browser converter](/heic-to-jpg) on this site is perfect for a handful of p
 | Price | $0 | **$9.99 one-time**, no subscription |
 | Licence | | Works on up to 3 PCs |
 
-[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N) · [Free download for Windows]({EXE}) · [Buy unlimited for $9.99]({BUY})
+[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct) · [Direct download (.exe)]({EXE})
+
+**How to unlock unlimited:** in the app, click **Unlock unlimited**. In the Microsoft Store version you pay through your Microsoft account. In the direct-download version you buy a licence key on [Gumroad]({BUY}) and paste it in; the key works on up to 3 PCs. A Gumroad key can't unlock the Store version, so buy inside the version you installed.
 
 ## Installing
 
-The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N): it installs and updates the app automatically. You can also download the installer directly. Because the app is new, Windows SmartScreen may show *Windows protected your PC* for the direct download; click **More info → Run anyway**. The app is made by Alchemforge Inc.
+The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct): it installs and updates the app automatically, with no security warnings. You can also download the installer directly. Because the app is new, Windows SmartScreen may show *Windows protected your PC* for the direct download; click **More info → Run anyway**. The app is made by Alchemforge Inc.
 
 **Requirements:** 64-bit Windows 10 (version 1809 or later) or Windows 11.
 """,

@@ -15,6 +15,19 @@ DATE = "2026-12-11"
 APP_PAGE = "https://software.alchemforge.com/photo-converter.html"
 EXE = "https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe"
 BUY = "https://alchemforge.gumroad.com/l/offline-photo-converter"
+STORE_GO = "https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct"
+
+def app_cta(kind="section"):
+    """App buttons. Windows visitors get the Microsoft Store first (trusted install, no SmartScreen
+    warning, one-click payment); t.js swaps the block for an 'email me the link' button on phones, tablets and Macs."""
+    store = f'<a class="btn primary" href="{STORE_GO}" rel="noopener" target="_blank">Get it from Microsoft Store</a>'
+    if kind == "upsell":
+        return f'<div class="acts" data-app>{store}<a class="btn white" href="/windows-app">See the app</a></div>'
+    if kind == "hero":
+        return (f'<div class="acts" data-app style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px">'
+                f'<a class="btn white" href="{STORE_GO}" rel="noopener" target="_blank">Get it from Microsoft Store</a>'
+                f'<a class="btn dark" href="{EXE}">Direct download (.exe)</a></div>')
+    return f'<div class="acts" data-app>{store}<a class="btn white" href="{EXE}">Direct download (.exe)</a></div>'
 STORE = "https://apps.microsoft.com/detail/9MSS1XK1V06N"
 ORG = {"@type": "Organization", "name": "Alchemforge Inc.", "url": "https://alchemforge.com",
        "logo": {"@type": "ImageObject", "url": SITE + "/img/icon-512.png"}}
@@ -69,7 +82,6 @@ def footer():
 </div></footer>'''
 
 def app_section(compact=False):
-    store = f'<a class="btn white" href="{STORE}" rel="noopener" target="_blank">Get it from Microsoft Store</a>' if STORE else ""
     return f'''<section class="app" id="windows-app" aria-labelledby="app-h">
 <div>
 <span class="eyebrow">For Windows 10 &amp; 11</span>
@@ -82,8 +94,8 @@ def app_section(compact=False):
 <li>HEIC, AVIF, WebP, PNG, TIFF, JPEG XL → JPG, PNG or WebP</li>
 <li>Works <b>offline</b>. No Microsoft HEVC extension needed</li>
 </ul>
-<div class="acts"><a class="btn primary" href="{EXE}">Free download for Windows</a><a class="btn white" href="{BUY}" rel="noopener" target="_blank">Unlimited: $9.99 once</a>{store}</div>
-<small>Free version: your first 20 photos. Unlimited is a one-time $9.99, no subscription. 64-bit Windows 10 (1809+) and 11. <a href="/windows-app" style="color:#b9bdf5">More about the app</a></small>
+{app_cta()}
+<small>Your first 20 photos are free. Unlimited is a one-time $9.99, unlocked inside the app, no subscription. 64-bit Windows 10 (1809+) and 11. <a href="/windows-app" style="color:#b9bdf5">More about the app</a></small>
 </div>
 <img class="shot" src="/img/offline-photo-converter.jpg" width="1200" height="675" loading="lazy" alt="Offline Photo Converter for Windows showing 12 iPhone HEIC photos converted to JPG">
 </section>'''
@@ -115,8 +127,8 @@ def tool_widget(p):
 <ul id="list"></ul>
 </div>
 <div class="upsell" id="upsell" hidden>
-<div><h3 data-done>Done.</h3><p>Have hundreds more? <b>Offline Photo Converter</b> for Windows converts whole folders from the right-click menu and keeps the date taken.</p></div>
-<div class="acts"><a class="btn primary" href="{EXE}">Free download</a><a class="btn white" href="/windows-app">See the app</a></div>
+<div><h3 data-done>Done.</h3><p data-pitch>Heads-up: to protect your privacy, the online converter removes photo details such as the <b>date taken</b>, so these JPGs may show up under today's date in your photo library. <b>Offline Photo Converter</b> for Windows keeps the date taken and converts whole folders from the right-click menu. Your first 20 photos are free.</p></div>
+{app_cta("upsell")}
 </div>
 <p class="privacy-line"><b>Private by design:</b> files are converted on this device and never uploaded.</p>
 </section>'''
@@ -234,9 +246,9 @@ def head(p):
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/style.css?v=1">
+<link rel="stylesheet" href="/assets/style.css?v=2">
 <script type="application/ld+json">{jsonld(p)}</script>
-<script src="/assets/t.js?v=2" defer></script>
+<script src="/assets/t.js?v=3" defer></script>
 </head>
 <body>
 '''
@@ -262,7 +274,7 @@ def tool_page(p):
 <div class="wrap">{app_section()}</div>
 <div class="narrow content">{faq_html(p["faq"])}{related(p)}</div>
 </main>
-''' + footer() + '<script src="/assets/converter.js?v=2" defer></script>\n</body>\n</html>\n'
+''' + footer() + '<script src="/assets/converter.js?v=3" defer></script>\n</body>\n</html>\n'
     return body
 
 def article_page(p):
@@ -296,11 +308,10 @@ def info_page(p):
 ''' + footer() + "\n</body>\n</html>\n"
 
 def windows_app_page(p):
-    store = f'<a class="btn white" href="{STORE}" rel="noopener" target="_blank">Microsoft Store</a>' if STORE else ""
     return head(p) + header() + f'''<main>
 <div class="hero"><div class="wrap"><h1>{esc(p["h1"])}</h1><p class="sub">{esc(p["lede"])}</p>
-<div class="acts" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px"><a class="btn white" href="{EXE}">Free download for Windows</a><a class="btn dark" href="{BUY}" rel="noopener" target="_blank">Unlimited: $9.99 once</a>{store}</div>
-<p style="margin-top:12px;opacity:.9;font-size:14.5px">Windows 10 (1809+) &amp; 11, 64-bit · 41 MB · Version 1.0.2</p></div></div>
+{app_cta("hero")}
+<p style="margin-top:12px;opacity:.9;font-size:14.5px">First 20 photos free, then $9.99 once · Windows 10 (1809+) &amp; 11, 64-bit · Version 1.0.2</p></div></div>
 <div class="wrap"><img class="hero-shot" src="/img/offline-photo-converter.jpg" width="1200" height="675" alt="Offline Photo Converter converting a folder of iPhone HEIC photos to JPG on Windows"></div>
 <div class="narrow content">{md(p["body"])}{faq_html(p["faq"])}</div>
 </main>
@@ -337,7 +348,7 @@ def page_md(p):
     if p["kind"] in ("tool", "guide", "compare"):
         out += ["## Offline Photo Converter for Windows", "",
                 "Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.",
-                f"Details: {SITE}/windows-app · Free download: {EXE} · Buy unlimited: {BUY}", ""]
+                f"Details: {SITE}/windows-app · Microsoft Store: {STORE} · Direct download: {EXE}", ""]
     out += ["---", "jpgconverter.app by Alchemforge Inc. Updated 2026-12-11."]
     return "\n".join(out) + "\n"
 

@@ -226,6 +226,8 @@
 
   function finish() {
     if (convertedSinceReport && window.jcTrack) { window.jcTrack('convert', convertedSinceReport); }
+    let sess = convertedSinceReport;
+    try { sess += +sessionStorage.getItem('jc_n') || 0; sessionStorage.setItem('jc_n', String(sess)); } catch (e) { }
     convertedSinceReport = 0;
     const used = new Set();
     for (const it of items) if (it.blob) { it.outName = outName(it.file, used); render(it); }
@@ -234,7 +236,10 @@
       upsell.hidden = false;
       const n = items.filter(i => i.blob).length;
       const h = upsell.querySelector('[data-done]');
-      if (h) h.textContent = `Done: ${n} image${n === 1 ? '' : 's'} converted on your device.`;
+      const heavy = sess > MAX_FILES;
+      if (h) h.textContent = heavy ? `You've converted ${sess} images here so far.` : `Done: ${n} image${n === 1 ? '' : 's'} converted on your device.`;
+      const pitch = upsell.querySelector('[data-pitch]');
+      if (pitch && heavy) pitch.innerHTML = 'Doing it 30 at a time? <b>Offline Photo Converter</b> for Windows converts the whole folder in one go, right from File Explorer, and keeps the date taken that the online converter removes. Your first 20 photos are free.';
     }
   }
 

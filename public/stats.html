@@ -119,9 +119,10 @@ h2 small{font-weight:500;color:var(--muted);font-size:13px}
       kpi('Visitors', fmt(t.visit), 'people who opened the site') +
       kpi('Page views', fmt(t.view)) +
       kpi('Photos converted on the site', fmt(t.convert), fmt(t.sample) + ' tried the sample') +
-      kpi('Clicked "Free download"', fmt(t.dl), '.exe from your website') +
+      kpi('Clicked "Direct download"', fmt(t.dl), '.exe from your website') +
       kpi('Clicked Microsoft Store', fmt(t.store)) +
       kpi('Clicked "Buy" (Gumroad)', fmt(t.buy)) +
+      kpi('Emailed themselves the link', fmt(t.mail), 'phone and Mac visitors') +
       kpi('Gumroad sales', fmt(sales.c), '$' + (sales.cents / 100).toFixed(2) + ' before fees', 'money') +
       '</div>';
     html += `<div class="card"><h2>From visitor to buyer</h2><div class="funnel">

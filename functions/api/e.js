@@ -3,7 +3,7 @@
 import { ensure, cors, today } from '../../lib/stats-db.js';
 
 const BOT = /bot|crawl|spider|slurp|preview|monitor|headless|lighthouse|python|curl|wget|httpclient|scrap|fetch|sitewatch/i;
-const TYPES = new Set(['visit', 'view', 'convert', 'dl', 'store', 'buy', 'sample']);
+const TYPES = new Set(['visit', 'view', 'convert', 'dl', 'store', 'buy', 'sample', 'mail']);
 const SITES = new Set(['jpg', 'sw']);
 
 export async function onRequest({ request, env }) {
