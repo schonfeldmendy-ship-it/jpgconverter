@@ -1,9 +1,20 @@
-/* jpgconverter.app - anonymous page counter. No cookies, no personal data: just which page, and which button. */
+/* jpgconverter.app - anonymous page counter. No cookies, no personal data: just which page, which button,
+   and which kind of site the visit started from (Google, Bing, an AI chat, another website). */
 (() => {
   try {
-    const ref = (() => { try { return document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) { return ''; } })();
+    const src = (() => {
+      try { const s = sessionStorage.getItem('jc_src'); if (s !== null) return s; } catch (e) { }
+      let r = '';
+      try {
+        const u = new URLSearchParams(location.search).get('utm_source');
+        if (u) r = u.toLowerCase().replace(/^https?:\/\//, '').split('/')[0];
+        else if (document.referrer) { const h = new URL(document.referrer).hostname; if (h !== location.hostname) r = h; }
+      } catch (e) { }
+      try { sessionStorage.setItem('jc_src', r); } catch (e) { }
+      return r;
+    })();
     const send = (t, n) => {
-      const d = JSON.stringify({ t, n: n || 1, s: 'jpg', p: location.pathname, r: ref });
+      const d = JSON.stringify({ t, n: n || 1, s: 'jpg', p: location.pathname, r: src });
       if (navigator.sendBeacon) navigator.sendBeacon('/api/e', new Blob([d], { type: 'text/plain' }));
       else fetch('/api/e', { method: 'POST', body: d, keepalive: true });
     };

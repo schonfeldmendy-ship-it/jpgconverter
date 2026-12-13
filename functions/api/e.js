@@ -21,7 +21,7 @@ export async function onRequest({ request, env }) {
     const n = type === 'convert' ? Math.min(Math.max(parseInt(b.n, 10) || 1, 1), 100) : 1;
     const path = String(b.p || '/').toLowerCase().replace(/[^a-z0-9\-\/\.]/g, '').slice(0, 80) || '/';
     let ref = String(b.r || '').toLowerCase().replace(/^www\./, '').replace(/[^a-z0-9.\-]/g, '').slice(0, 60);
-    if (ref === 'jpgconverter.app' || ref === 'software.alchemforge.com') ref = '';
+    if (ref === (site === 'sw' ? 'software.alchemforge.com' : 'jpgconverter.app')) ref = '';
     const country = String((request.cf && request.cf.country) || '').slice(0, 2);
     const os = /iPhone|iPad/.test(ua) ? 'iPhone/iPad' : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows'
       : /Mac OS X/.test(ua) ? 'Mac' : /CrOS/.test(ua) ? 'Chromebook' : /Linux/.test(ua) ? 'Linux' : 'Other';

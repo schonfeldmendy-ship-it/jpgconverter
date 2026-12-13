@@ -23,6 +23,7 @@ h1{font-size:22px;margin:0 auto 0 0}
 .kpi.money b{color:var(--ok)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
 .card h2{font-size:16px;margin:0 0 10px}
+.card .grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:760px){.cols{grid-template-columns:1fr}}
 table{width:100%;border-collapse:collapse;font-size:14px}
@@ -37,6 +38,13 @@ td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:
 svg text{font:11px var(--font);fill:#8a8fa8}
 .legend span{display:inline-flex;align-items:center;gap:5px;margin-right:14px;font-size:13px;color:var(--muted)}
 .legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.bar{position:relative}.bar em{position:absolute;left:0;top:3px;bottom:3px;background:#eef1ff;border-radius:6px;z-index:0}
+.bar span{position:relative;z-index:1}
+td.num{text-align:right;font-weight:700;white-space:nowrap}td.sub{text-align:right;color:var(--muted);font-weight:500;white-space:nowrap}
+th{text-align:left;font-size:12.5px;color:var(--muted);font-weight:600;padding:4px}th.r{text-align:right}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:20px;background:#eef1ff;color:#3b4fd6;margin-left:6px;font-weight:600;white-space:nowrap}
+.tag.ask{background:#e3f6ec;color:#0b7a43}.tag.train{background:#f2f2f5;color:#666b80}.tag.search{background:#fff4e0;color:#94600a}
+h2 small{font-weight:500;color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -52,7 +60,9 @@ svg text{font:11px var(--font);fill:#8a8fa8}
 <a href="https://app.gumroad.com/dashboard" target="_blank" rel="noopener">Gumroad sales ↗</a>
 <a href="https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Ajpgconverter.app" target="_blank" rel="noopener">Google searches ↗</a>
 <a href="https://www.bing.com/webmasters/searchperf?siteUrl=https://jpgconverter.app/" target="_blank" rel="noopener">Bing searches ↗</a>
-<p class="note">The Microsoft Store doesn't share installs with websites, so use its link above (Microsoft updates those numbers 1–3 days late). Counting on this page started December 13, 2026. It counts real browsers only, not search-engine robots. Times are UTC.</p>
+<a href="https://www.bing.com/webmasters/aiperformance?siteUrl=https://jpgconverter.app/" target="_blank" rel="noopener">Copilot citations (Bing AI report) ↗</a>
+<a href="https://dash.cloudflare.com/4901d3da6c2ad7b66d575f05e1f38019/jpgconverter.app/ai/overview" target="_blank" rel="noopener">AI robots (Cloudflare) ↗</a>
+<p class="note">The Microsoft Store doesn't share installs with websites, so use its link above (Microsoft updates those numbers 1–3 days late). Counting on this page started December 13, 2026. Visitors are real browsers only; robots are counted separately in the AI section (robot counting started December 13, 2026; Cloudflare's AI page has the days before). Times are UTC.</p>
 </div>
 </div>
 <script>
@@ -63,6 +73,27 @@ svg text{font:11px var(--font);fill:#8a8fa8}
   const cname = c => !c ? 'Unknown' : (names ? (names.of(c) || c) : c);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const fmt = n => (n || 0).toLocaleString('en-US');
+  const AI = [[/chatgpt|openai/, 'ChatGPT'], [/perplexity/, 'Perplexity'], [/copilot|edgeservices\.bing\.com/, 'Copilot'],
+    [/gemini\.google|bard\.google/, 'Gemini'], [/notebooklm/, 'NotebookLM'], [/(^|\.)claude\.ai$|^claude$/, 'Claude'], [/deepseek/, 'DeepSeek'],
+    [/(^|\.)you\.com$/, 'You.com'], [/(^|\.)meta\.ai$/, 'Meta AI'], [/grok|^x\.ai$/, 'Grok'], [/mistral/, 'Le Chat (Mistral)'], [/phind/, 'Phind'], [/poe\.com/, 'Poe']];
+  const classify = r => {
+    if (!r) return ['direct', 'Typed in / bookmark / unknown'];
+    for (const [re, n] of AI) if (re.test(r)) return ['ai', n];
+    if (/(^|\.)google\.[a-z.]+$|googlequicksearchbox|^google$/.test(r)) return ['google', 'Google'];
+    if (/(^|\.)bing\.com$|^bing$/.test(r)) return ['bing', 'Bing'];
+    if (/duckduckgo|yahoo|yandex|search\.brave|ecosia|baidu|startpage|qwant|naver|seznam/.test(r)) return ['search', r];
+    if (r === 'software.alchemforge.com') return ['own', 'Your app website'];
+    return ['site', r];
+  };
+  const GROUPS = [['google', 'Google search'], ['bing', 'Bing search'], ['ai', 'AI chats (ChatGPT, Copilot, Perplexity, Gemini…)'],
+    ['search', 'Other search engines'], ['site', 'Other websites'], ['own', 'Your app website'], ['direct', 'Typed in / bookmark / unknown']];
+  const BOTN = {
+    'chatgpt-user': 'ChatGPT', 'perplexity-user': 'Perplexity', 'claude-user': 'Claude', 'mistral-user': 'Le Chat (Mistral)', 'meta-fetcher': 'Meta AI',
+    'oai-searchbot': 'ChatGPT search', 'perplexitybot': 'Perplexity', 'claude-searchbot': 'Claude search', 'duckassistbot': 'DuckDuckGo AI answers',
+    'applebot': 'Apple (Siri, Spotlight)', 'youbot': 'You.com', 'gptbot': 'ChatGPT (OpenAI)', 'claudebot': 'Claude (Anthropic)', 'meta-agent': 'Meta AI',
+    'ccbot': 'Common Crawl (used by many AIs)', 'bytespider': 'ByteDance (TikTok)', 'amazonbot': 'Amazon (Alexa)',
+    'googlebot': 'Google (search, AI Overviews, Gemini)', 'bingbot': 'Bing (search, Copilot)', 'duckduckbot': 'DuckDuckGo', 'yandexbot': 'Yandex' };
+  const KIND = { ask: ['ask', 'answering someone'], aisearch: ['', 'for AI answers'], train: ['train', 'learning'], search: ['search', 'search engine'] };
   let days = 7;
   document.querySelectorAll('#range button').forEach(b => b.onclick = () => {
     document.querySelectorAll('#range button').forEach(x => x.classList.toggle('on', x === b));
@@ -99,6 +130,38 @@ svg text{font:11px var(--font);fill:#8a8fa8}
       <div><b>${fmt(t.buy)}</b>clicked Buy</div><i>→</i>
       <div><b>${fmt(sales.c)}</b>bought on Gumroad</div></div>
       <p class="note">If many people convert photos on the site but few click to get the app, the website is doing the job for them. Watch the percentage.</p></div>`;
+    // where visitors came from
+    const g = {}, srcNames = {};
+    (d.srcs || []).forEach(x => {
+      const [k, nm] = classify(x.ref || '');
+      const o = g[k] = g[k] || { visit: 0, app: 0 };
+      const m = srcNames[k + "|" + nm] = srcNames[k + "|" + nm] || { k, nm, visit: 0, app: 0 };
+      if (x.type === 'visit') { o.visit += x.n; m.visit += x.n; }
+      if (x.type === 'dl' || x.type === 'store') { o.app += x.n; m.app += x.n; }
+    });
+    const gmax = Math.max(1, ...Object.values(g).map(o => o.visit));
+    const row = (label, o, max) => `<tr><td class="bar"><em style="width:${(100 * o.visit / max).toFixed(1)}%"></em><span>${label}</span></td><td class="num">${fmt(o.visit)}</td><td class="sub">${fmt(o.app)} <small>(${pct(o.app, o.visit)})</small></td></tr>`;
+    const head = '<tr><th></th><th class="r">Visitors</th><th class="r">Went to get the app</th></tr>';
+    const named = Object.values(srcNames).filter(m => m.k !== 'direct' && m.k !== 'google' && m.k !== 'bing' && m.visit).sort((a, b) => b.visit - a.visit).slice(0, 12);
+    html += `<div class="cols"><div class="card"><h2>Where visitors came from</h2><table>${head}${GROUPS.filter(([k]) => g[k] && g[k].visit).map(([k, label]) => row(label, g[k], gmax)).join('') || '<tr><td class="note">No visitors yet</td><td></td><td></td></tr>'}</table>
+      <p class="note">"Typed in / unknown" also includes apps that hide where people came from (some email and chat apps).</p></div>
+      <div class="card"><h2>Websites and AI chats that sent people</h2><table>${head}${named.length ? named.map(m => row(esc(m.nm) + (m.k === 'ai' ? '<span class="tag ask">AI</span>' : ''), m, Math.max(1, named[0].visit))).join('') : '<tr><td class="note">None yet</td><td></td><td></td></tr>'}</table></div></div>`;
+    // AI and search robots
+    const bk = {}; (d.bots || []).forEach(x => { bk[x.kind] = (bk[x.kind] || 0) + x.n; });
+    const aiSent = (g.ai || { visit: 0 }).visit;
+    const askBy = (d.bots || []).filter(x => x.kind === 'ask').map(x => BOTN[x.bot] + ' ' + fmt(x.n)).join(' · ');
+    html += `<div class="card"><h2>AI and search engines <small>— is ChatGPT, Google, Bing… seeing the site?</small></h2><div class="grid">` +
+      kpi('Google sent', fmt((g.google || {}).visit), 'visitors from Google search') +
+      kpi('Bing sent', fmt((g.bing || {}).visit), 'visitors from Bing search') +
+      kpi('AI chats sent', fmt(aiSent), 'people who clicked your site in an AI answer') +
+      kpi('AI used your page to answer someone', fmt(bk.ask), askBy || 'ChatGPT, Perplexity, Claude… opened a page live while answering a question') +
+      kpi('AI robots read pages', fmt((bk.aisearch || 0) + (bk.train || 0)), 'so they know the site') +
+      kpi('Google & Bing robots read pages', fmt(bk.search), 'needed to show up in search') + '</div>';
+    const bots = (d.bots || []).slice(0, 20);
+    const bmax = Math.max(1, ...bots.map(x => x.n));
+    html += `<div class="cols" style="margin-top:12px"><div><h2 style="font-size:15px">Which robots came</h2><table>${bots.length ? bots.map(x => `<tr><td class="bar"><em style="width:${(100 * x.n / bmax).toFixed(1)}%"></em><span>${esc(BOTN[x.bot] || x.bot)}<span class="tag ${KIND[x.kind][0]}">${KIND[x.kind][1]}</span></span></td><td class="num">${fmt(x.n)}</td></tr>`).join('') : '<tr><td class="note">No robot visits counted yet</td><td></td></tr>'}</table></div>
+      <div><h2 style="font-size:15px">Pages AI read the most</h2><table>${(d.botPages || []).length ? d.botPages.map(x => `<tr><td>${esc(x.path)}${x.ask ? `<span class="tag ask">${fmt(x.ask)}× answering someone</span>` : ''}</td><td class="num">${fmt(x.n)}</td></tr>`).join('') : '<tr><td class="note">None yet</td><td></td></tr>'}</table></div></div>
+      <p class="note"><b>How to read this:</b> "answering someone" means an AI chat opened your page while answering a person's question — the closest sign that it's quoting your site. "For AI answers" robots build the AI's search list; "learning" robots read for training. ChatGPT and Copilot don't report how often they mention you, except Bing's Copilot report (link below).</p></div>`;
     // daily chart
     const dayList = [];
     for (let i = days - 1; i >= 0; i--) dayList.push(new Date(Date.now() - i * 86400000).toISOString().slice(0, 10));
@@ -120,7 +183,6 @@ svg text{font:11px var(--font);fill:#8a8fa8}
     html += '<div class="cols">' +
       tbl('Top pages', d.pages, r => esc(r.path)) +
       tbl('Visitors by country', d.countries, r => esc(cname(r.country))) +
-      tbl('Came from', d.refs, r => esc(r.ref)) +
       tbl('Device', d.oses, r => esc(r.os)) + '</div>';
     out.innerHTML = html;
   }

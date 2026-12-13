@@ -236,7 +236,7 @@ def head(p):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/assets/style.css?v=1">
 <script type="application/ld+json">{jsonld(p)}</script>
-<script src="/assets/t.js?v=1" defer></script>
+<script src="/assets/t.js?v=2" defer></script>
 </head>
 <body>
 '''
