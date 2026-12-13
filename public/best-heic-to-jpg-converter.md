@@ -6,7 +6,7 @@ Canonical page: https://jpgconverter.app/best-heic-to-jpg-converter
 
 Dozens of tools promise to turn iPhone HEIC photos into JPGs. They differ in the things that matter: whether your photos are uploaded, how many you can convert for free, whether dates are kept, and whether they handle whole folders. Here's an honest comparison, including our own tools.
 
-**Quick answer:** **For a few photos on any device:** a browser converter that doesn't upload, such as [jpgconverter.app](https://jpgconverter.app/heic-to-jpg). **For whole folders on Windows:** [Offline Photo Converter](https://jpgconverter.app/windows-app) (keeps dates, right-click convert, $4.99 once for unlimited) or the free **iMazing Converter**. **On a Mac:** Finder's built-in *Convert Image*. **Avoid** uploading private photos to server-based converters when a local option works.
+**Quick answer:** **For a few photos on any device:** a browser converter that doesn't upload, such as [jpgconverter.app](https://jpgconverter.app/heic-to-jpg). **For whole folders on Windows:** [Offline Photo Converter](https://jpgconverter.app/windows-app) (keeps dates, right-click convert, $9.99 once for unlimited) or the free **iMazing Converter**. **On a Mac:** Finder's built-in *Convert Image*. **Avoid** uploading private photos to server-based converters when a local option works.
 
 _Disclosure: jpgconverter.app and Offline Photo Converter are made by us, Alchemforge Inc. We've tried to be fair to every option, including where others are better._
 
@@ -15,7 +15,7 @@ _Disclosure: jpgconverter.app and Offline Photo Converter are made by us, Alchem
 | Tool | Type | Uploads your photos? | Free limit | Keeps date taken | Whole folders |
 |---|---|---|---|---|---|
 | **[jpgconverter.app](https://jpgconverter.app/heic-to-jpg)** | Browser | No | No daily limit, 30 per batch | No | Up to 30 files |
-| **[Offline Photo Converter](https://jpgconverter.app/windows-app)** | Windows app | No | 10 photos/day; unlimited $4.99 once | Yes | Yes, with subfolders |
+| **[Offline Photo Converter](https://jpgconverter.app/windows-app)** | Windows app | No | 20 free photos; unlimited $9.99 once | Yes | Yes, with subfolders |
 | **iMazing Converter** | Windows & Mac app | No | Free | Yes | Yes |
 | **CopyTrans HEIC** | Windows plugin | No | Free for personal use | Yes | Right-click selection |
 | **macOS Convert Image** | Built into Finder | No | Free | Yes | Yes |
@@ -31,7 +31,7 @@ Our free [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) decodes H
 
 ## 2. Offline Photo Converter (Windows)
 
-Our Windows app for big jobs: whole folders and subfolders, **Convert to JPG** in the File Explorer right-click menu, keeps the date taken, camera details and file dates, optional GPS removal, resizing, and its own HEIC decoder (no $0.99 extension needed). **Weakness:** Windows only, and the free version is limited to 10 photos a day; unlimited is a one-time $4.99.
+Our Windows app for big jobs: whole folders and subfolders, **Convert to JPG** in the File Explorer right-click menu, keeps the date taken, camera details and file dates, optional GPS removal, resizing, and its own HEIC decoder (no $0.99 extension needed). **Weakness:** Windows only, and the free version is limited to 20 photos; unlimited is a one-time $9.99.
 
 ## 3. iMazing Converter (Windows and Mac)
 
@@ -88,8 +88,8 @@ No. Several good options are free. Paid tools add convenience, such as unlimited
 
 ## Offline Photo Converter for Windows
 
-Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
-Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.

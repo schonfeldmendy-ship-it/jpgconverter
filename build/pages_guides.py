@@ -25,7 +25,7 @@ Your photos aren't uploaded: the HEIC decoder runs inside your browser. The conv
 1. Right-click the photo and choose **Open with → Paint**.
 2. Click **File → Save as → JPEG picture**, and save.
 
-**For many photos or whole folders, use a batch converter.** Paint does one photo at a time. [Offline Photo Converter](#windows-app), our Windows app, converts a whole folder, subfolders included, in one go. It has its own HEIC decoder, so you don't need the $0.99 extension. It keeps the date taken and camera details, and it adds **Convert to JPG** to the right-click menu in File Explorer. It's free for 10 photos a day, and unlimited costs $4.99 once.
+**For many photos or whole folders, use a batch converter.** Paint does one photo at a time. [Offline Photo Converter](#windows-app), our Windows app, converts a whole folder, subfolders included, in one go. It has its own HEIC decoder, so you don't need the $0.99 extension. It keeps the date taken and camera details, and it adds **Convert to JPG** to the right-click menu in File Explorer. It's free for your first 20 photos, and unlimited costs $9.99 once.
 
 More detail: [How to open HEIC files on Windows](/open-heic-files-on-windows).
 
@@ -62,7 +62,7 @@ Most recent Android phones can show HEIC photos in Google Photos or the gallery 
 """,
     faq=[
         ("What is the easiest way to convert HEIC to JPG?", "Drop the photos on a browser converter such as jpgconverter.app/heic-to-jpg and download the JPGs. Nothing to install, and with this one your photos aren't uploaded."),
-        ("How do I convert HEIC to JPG on Windows 11 for free?", "Use the free browser converter, or open the photo in Paint and save it as a JPEG picture (Paint needs Microsoft's HEIF and HEVC extensions). Offline Photo Converter's free version converts 10 photos a day, with whole folders unlocked for $4.99."),
+        ("How do I convert HEIC to JPG on Windows 11 for free?", "Use the free browser converter, or open the photo in Paint and save it as a JPEG picture (Paint needs Microsoft's HEIF and HEVC extensions). Offline Photo Converter converts your first 20 photos free; unlimited whole-folder conversion is $9.99 once."),
         ("Can I convert HEIC to JPG without losing quality?", "Practically, yes. Saving at 90–95% JPEG quality gives a JPG that looks identical to the HEIC. The JPG file will be larger, because JPG compresses less efficiently."),
         ("How do I batch convert HEIC to JPG?", "Up to 30 at a time in the browser converter; a whole folder at once with Offline Photo Converter on Windows or Finder's Convert Image quick action on a Mac. See our batch conversion guide for details."),
         ("Why does my iPhone take HEIC photos?", "Since iOS 11, the iPhone's default 'High Efficiency' setting saves photos as HEIC because they take about half the storage of JPGs. You can switch to JPG under Settings → Camera → Formats → Most Compatible."),
@@ -154,7 +154,7 @@ Drop the photos on the [HEIC to JPG converter](/heic-to-jpg) and download the JP
 
 If you get HEIC photos regularly, a desktop converter saves time:
 
-- **[Offline Photo Converter](#windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for 10 photos a day; unlimited is $4.99 once.
+- **[Offline Photo Converter](#windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for your first 20 photos; unlimited is $9.99 once.
 - **iMazing Converter:** free, converts HEIC to JPG or PNG.
 - **CopyTrans HEIC for Windows:** free for personal use; lets Windows Photo Viewer show HEIC and adds a right-click convert option.
 
@@ -256,7 +256,7 @@ It's free, works on Windows, Mac, Chromebook and phones, and uploads nothing. Th
 - **Right-click** photos in File Explorer and choose **Convert to JPG**.
 - Works **offline**, and doesn't need Microsoft's HEVC extension.
 
-Free for 10 photos a day; unlimited is a one-time $4.99. Free alternatives exist too: **iMazing Converter** is free, and **CopyTrans HEIC** is free for personal use. See [our comparison](/best-heic-to-jpg-converter).
+Free for your first 20 photos; unlimited is a one-time $9.99. Free alternatives exist too: **iMazing Converter** is free, and **CopyTrans HEIC** is free for personal use. See [our comparison](/best-heic-to-jpg-converter).
 
 ## Option 3: Batch convert on a Mac
 
@@ -279,7 +279,7 @@ On the iPhone, **Settings → Photos → Transfer to Mac or PC → Automatic** c
 """,
     faq=[
         ("How do I convert multiple HEIC files to JPG at once?", "In the browser, drop up to 30 on jpgconverter.app/heic-to-jpg and download a ZIP. For whole folders on Windows, use a desktop batch converter such as Offline Photo Converter; on a Mac, use Finder's Convert Image quick action."),
-        ("Is there a free bulk HEIC to JPG converter?", "Yes. The browser converter here is free with no daily limit (30 per batch). iMazing Converter is free on Windows and Mac, and CopyTrans HEIC is free for personal use. Offline Photo Converter's free version does 10 photos a day."),
+        ("Is there a free bulk HEIC to JPG converter?", "Yes. The browser converter here is free with no daily limit (30 per batch). iMazing Converter is free on Windows and Mac, and CopyTrans HEIC is free for personal use. Offline Photo Converter's free version converts 20 photos."),
         ("Can I batch convert HEIC to JPG without uploading my photos?", "Yes. Both the browser converter on this site and desktop apps convert on your own device. Most other online converters upload your photos to their servers."),
         ("How do I keep the original dates when converting?", "Use a converter that copies photo details (EXIF), such as Offline Photo Converter, which also keeps file dates. Browser converters, including ours, leave those details out."),
         ("How long does it take to convert 1,000 HEIC photos?", "With a desktop app on a modern PC, typically a few minutes. In a browser, expect a second or two per photo."),

@@ -2,7 +2,7 @@ INFO = [
 dict(
     slug="windows-app", nav="Windows app", kind="info",
     title="Offline Photo Converter: HEIC to JPG App for Windows 11 & 10",
-    desc="Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for 10 photos a day; unlimited $4.99 once.",
+    desc="Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for your first 20 photos; unlimited $9.99 once.",
     h1="Offline Photo Converter for Windows",
     lede="Turn iPhone HEIC photos, and AVIF, WebP or PNG, into JPGs right inside Windows. One photo or a whole folder, without uploading anything.",
     body="""
@@ -28,12 +28,12 @@ The [browser converter](/heic-to-jpg) on this site is perfect for a handful of p
 
 | | Free | Unlimited |
 |---|---|---|
-| Photos per day | 10 | Unlimited |
+| Photos | First 20 | Unlimited |
 | All features | Yes | Yes |
-| Price | $0 | **$4.99 one-time**, no subscription |
+| Price | $0 | **$9.99 one-time**, no subscription |
 | Licence | | Works on up to 3 PCs |
 
-[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N) · [Free download for Windows]({EXE}) · [Buy unlimited for $4.99]({BUY})
+[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N) · [Free download for Windows]({EXE}) · [Buy unlimited for $9.99]({BUY})
 
 ## Installing
 
@@ -42,7 +42,7 @@ The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1
 **Requirements:** 64-bit Windows 10 (version 1809 or later) or Windows 11.
 """,
     faq=[
-        ("Is Offline Photo Converter free?", "Yes, for 10 photos a day with every feature. Unlimited conversions are a one-time $4.99, with no subscription."),
+        ("Is Offline Photo Converter free?", "Yes, for your first 20 photos, with every feature. Unlimited conversions are a one-time $9.99, with no subscription."),
         ("Are my photos uploaded anywhere?", "No. Everything happens on your PC, and the app works with no internet connection. The only online step is activating a licence key once if you buy unlimited."),
         ("Does it keep the date taken and rotate photos correctly?", "Yes. The date taken, camera model and other photo details are kept, photos are turned upright, and the new file gets the original's dates."),
         ("Do I need Microsoft's HEVC Video Extension?", "No. The app has its own HEIC and AVIF decoders, so it converts photos even on a PC where Windows itself can't open them."),

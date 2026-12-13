@@ -5,7 +5,7 @@ dict(
     desc="The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, which keep dates, and which handle whole folders.",
     h1="The best HEIC to JPG converters in 2026",
     lede="Dozens of tools promise to turn iPhone HEIC photos into JPGs. They differ in the things that matter: whether your photos are uploaded, how many you can convert for free, whether dates are kept, and whether they handle whole folders. Here's an honest comparison, including our own tools.",
-    answer="**For a few photos on any device:** a browser converter that doesn't upload, such as [jpgconverter.app](/heic-to-jpg). **For whole folders on Windows:** [Offline Photo Converter](#windows-app) (keeps dates, right-click convert, $4.99 once for unlimited) or the free **iMazing Converter**. **On a Mac:** Finder's built-in *Convert Image*. **Avoid** uploading private photos to server-based converters when a local option works.",
+    answer="**For a few photos on any device:** a browser converter that doesn't upload, such as [jpgconverter.app](/heic-to-jpg). **For whole folders on Windows:** [Offline Photo Converter](#windows-app) (keeps dates, right-click convert, $9.99 once for unlimited) or the free **iMazing Converter**. **On a Mac:** Finder's built-in *Convert Image*. **Avoid** uploading private photos to server-based converters when a local option works.",
     disclosure="Disclosure: jpgconverter.app and Offline Photo Converter are made by us, Alchemforge Inc. We've tried to be fair to every option, including where others are better.",
     body="""
 ## Quick comparison
@@ -13,7 +13,7 @@ dict(
 | Tool | Type | Uploads your photos? | Free limit | Keeps date taken | Whole folders |
 |---|---|---|---|---|---|
 | **[jpgconverter.app](/heic-to-jpg)** | Browser | No | No daily limit, 30 per batch | No | Up to 30 files |
-| **[Offline Photo Converter](#windows-app)** | Windows app | No | 10 photos/day; unlimited $4.99 once | Yes | Yes, with subfolders |
+| **[Offline Photo Converter](#windows-app)** | Windows app | No | 20 free photos; unlimited $9.99 once | Yes | Yes, with subfolders |
 | **iMazing Converter** | Windows & Mac app | No | Free | Yes | Yes |
 | **CopyTrans HEIC** | Windows plugin | No | Free for personal use | Yes | Right-click selection |
 | **macOS Convert Image** | Built into Finder | No | Free | Yes | Yes |
@@ -29,7 +29,7 @@ Our free [HEIC to JPG converter](/heic-to-jpg) decodes HEIC inside your browser,
 
 ## 2. Offline Photo Converter (Windows)
 
-Our Windows app for big jobs: whole folders and subfolders, **Convert to JPG** in the File Explorer right-click menu, keeps the date taken, camera details and file dates, optional GPS removal, resizing, and its own HEIC decoder (no $0.99 extension needed). **Weakness:** Windows only, and the free version is limited to 10 photos a day; unlimited is a one-time $4.99.
+Our Windows app for big jobs: whole folders and subfolders, **Convert to JPG** in the File Explorer right-click menu, keeps the date taken, camera details and file dates, optional GPS removal, resizing, and its own HEIC decoder (no $0.99 extension needed). **Weakness:** Windows only, and the free version is limited to 20 photos; unlimited is a one-time $9.99.
 
 ## 3. iMazing Converter (Windows and Mac)
 
@@ -209,7 +209,7 @@ dict(
     desc="Comparing iMazing Converter with Offline Photo Converter and jpgconverter.app for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.",
     h1="iMazing Converter alternative for HEIC to JPG",
     lede="iMazing Converter is a well-known free HEIC converter for Windows and Mac, and it's a good tool. Here's when it's the right choice, and when Offline Photo Converter or our browser converter fits better.",
-    answer="**iMazing Converter** is free and solid for dragging in HEIC photos and folders. **[Offline Photo Converter](#windows-app)** adds **Convert to JPG in the File Explorer right-click menu**, subfolder-aware batch conversion, GPS removal, resizing and more input formats (AVIF, WebP, PNG, JPEG XL). It's free for 10 photos a day and $4.99 once for unlimited. For a few photos on any device, the [browser converter](/heic-to-jpg) needs no install.",
+    answer="**iMazing Converter** is free and solid for dragging in HEIC photos and folders. **[Offline Photo Converter](#windows-app)** adds **Convert to JPG in the File Explorer right-click menu**, subfolder-aware batch conversion, GPS removal, resizing and more input formats (AVIF, WebP, PNG, JPEG XL). Your first 20 photos are free, and unlimited is $9.99 once. For a few photos on any device, the [browser converter](/heic-to-jpg) needs no install.",
     disclosure="Disclosure: Offline Photo Converter and jpgconverter.app are made by us, Alchemforge Inc. iMazing Converter details are from imazing.com, checked December 2026.",
     body="""
 ## Feature comparison
@@ -217,7 +217,7 @@ dict(
 | | Offline Photo Converter | iMazing Converter | jpgconverter.app |
 |---|---|---|---|
 | **Platform** | Windows 10 & 11 | Windows & Mac | Any browser |
-| **Price** | Free 10/day; unlimited $4.99 once | Free | Free |
+| **Price** | 20 free photos; unlimited $9.99 once | Free | Free |
 | **HEIC → JPG / PNG** | Yes | Yes | Yes |
 | **AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL input** | Yes | No (HEIC) | AVIF, WebP, PNG, GIF, BMP |
 | **HEVC video → MP4** | No | Yes | No |
@@ -248,7 +248,7 @@ You only have a few photos, or you're on a computer where you can't install soft
         ("Is iMazing HEIC Converter free?", "Yes. iMazing Converter is free for Windows and Mac according to its download page (December 2026)."),
         ("What is a good alternative to iMazing Converter on Windows?", "Offline Photo Converter adds right-click conversion in File Explorer, more input formats and GPS removal. CopyTrans HEIC is another free option for personal use, and jpgconverter.app works in any browser."),
         ("Does iMazing Converter keep EXIF data?", "Yes, it preserves EXIF metadata. Offline Photo Converter also keeps EXIF and copies the original file dates."),
-        ("Why pay $4.99 when iMazing is free?", "You don't have to. Offline Photo Converter's free version does 10 photos a day. The one-time $4.99 is for people who want unlimited right-click conversion, GPS removal and mixed-format batches."),
+        ("Why pay $9.99 when iMazing is free?", "You don't have to. Offline Photo Converter's free version converts 20 photos. The one-time $9.99 is for people who want unlimited right-click conversion, GPS removal and mixed-format batches."),
     ],
 ),
 dict(
@@ -265,7 +265,7 @@ dict(
 | | Offline Photo Converter | CopyTrans HEIC | jpgconverter.app |
 |---|---|---|---|
 | **Main purpose** | Converting | Viewing HEIC in Windows | Converting in a browser |
-| **Price** | Free 10/day; $4.99 once unlimited | Free for personal use; paid plans for business | Free |
+| **Price** | 20 free photos; $9.99 once unlimited | Free for personal use; paid plans for business | Free |
 | **HEIC thumbnails in File Explorer** | No | Yes | No |
 | **Right-click convert** | Yes, "Convert to JPG" | Yes | No |
 | **Output formats** | JPG, PNG, WebP | JPG, PNG, PDF | JPG, PNG, WebP, PDF |

@@ -29,7 +29,7 @@ Drop the photos on the [HEIC to JPG converter](https://jpgconverter.app/heic-to-
 
 If you get HEIC photos regularly, a desktop converter saves time:
 
-- **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for 10 photos a day; unlimited is $4.99 once.
+- **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for your first 20 photos; unlimited is $9.99 once.
 - **iMazing Converter:** free, converts HEIC to JPG or PNG.
 - **CopyTrans HEIC for Windows:** free for personal use; lets Windows Photo Viewer show HEIC and adds a right-click convert option.
 
@@ -69,8 +69,8 @@ Recent Photoshop versions can open HEIC when the HEVC decoder is installed on th
 
 ## Offline Photo Converter for Windows
 
-Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
-Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.

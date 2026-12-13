@@ -1,6 +1,6 @@
 # Offline Photo Converter for Windows
 
-> Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for 10 photos a day; unlimited $4.99 once.
+> Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for your first 20 photos; unlimited $9.99 once.
 
 Canonical page: https://jpgconverter.app/windows-app
 
@@ -28,12 +28,12 @@ The [browser converter](https://jpgconverter.app/heic-to-jpg) on this site is pe
 
 | | Free | Unlimited |
 |---|---|---|
-| Photos per day | 10 | Unlimited |
+| Photos | First 20 | Unlimited |
 | All features | Yes | Yes |
-| Price | $0 | **$4.99 one-time**, no subscription |
+| Price | $0 | **$9.99 one-time**, no subscription |
 | Licence | | Works on up to 3 PCs |
 
-[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N) · [Free download for Windows](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe) · [Buy unlimited for $4.99](https://alchemforge.gumroad.com/l/offline-photo-converter)
+[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N) · [Free download for Windows](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe) · [Buy unlimited for $9.99](https://alchemforge.gumroad.com/l/offline-photo-converter)
 
 ## Installing
 
@@ -45,7 +45,7 @@ The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1
 
 ### Is Offline Photo Converter free?
 
-Yes, for 10 photos a day with every feature. Unlimited conversions are a one-time $4.99, with no subscription.
+Yes, for your first 20 photos, with every feature. Unlimited conversions are a one-time $9.99, with no subscription.
 
 ### Are my photos uploaded anywhere?
 

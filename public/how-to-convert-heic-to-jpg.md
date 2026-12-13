@@ -25,7 +25,7 @@ Your photos aren't uploaded: the HEIC decoder runs inside your browser. The conv
 1. Right-click the photo and choose **Open with → Paint**.
 2. Click **File → Save as → JPEG picture**, and save.
 
-**For many photos or whole folders, use a batch converter.** Paint does one photo at a time. [Offline Photo Converter](https://jpgconverter.app/windows-app), our Windows app, converts a whole folder, subfolders included, in one go. It has its own HEIC decoder, so you don't need the $0.99 extension. It keeps the date taken and camera details, and it adds **Convert to JPG** to the right-click menu in File Explorer. It's free for 10 photos a day, and unlimited costs $4.99 once.
+**For many photos or whole folders, use a batch converter.** Paint does one photo at a time. [Offline Photo Converter](https://jpgconverter.app/windows-app), our Windows app, converts a whole folder, subfolders included, in one go. It has its own HEIC decoder, so you don't need the $0.99 extension. It keeps the date taken and camera details, and it adds **Convert to JPG** to the right-click menu in File Explorer. It's free for your first 20 photos, and unlimited costs $9.99 once.
 
 More detail: [How to open HEIC files on Windows](https://jpgconverter.app/open-heic-files-on-windows).
 
@@ -68,7 +68,7 @@ Drop the photos on a browser converter such as jpgconverter.app/heic-to-jpg and 
 
 ### How do I convert HEIC to JPG on Windows 11 for free?
 
-Use the free browser converter, or open the photo in Paint and save it as a JPEG picture (Paint needs Microsoft's HEIF and HEVC extensions). Offline Photo Converter's free version converts 10 photos a day, with whole folders unlocked for $4.99.
+Use the free browser converter, or open the photo in Paint and save it as a JPEG picture (Paint needs Microsoft's HEIF and HEVC extensions). Offline Photo Converter converts your first 20 photos free; unlimited whole-folder conversion is $9.99 once.
 
 ### Can I convert HEIC to JPG without losing quality?
 
@@ -88,8 +88,8 @@ No. Every method here creates a new JPG and leaves the original HEIC untouched.
 
 ## Offline Photo Converter for Windows
 
-Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
-Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.

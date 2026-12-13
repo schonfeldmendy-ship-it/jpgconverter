@@ -15,7 +15,7 @@ _Disclosure: Offline Photo Converter and jpgconverter.app are made by us, Alchem
 | | Offline Photo Converter | CopyTrans HEIC | jpgconverter.app |
 |---|---|---|---|
 | **Main purpose** | Converting | Viewing HEIC in Windows | Converting in a browser |
-| **Price** | Free 10/day; $4.99 once unlimited | Free for personal use; paid plans for business | Free |
+| **Price** | 20 free photos; $9.99 once unlimited | Free for personal use; paid plans for business | Free |
 | **HEIC thumbnails in File Explorer** | No | Yes | No |
 | **Right-click convert** | Yes, "Convert to JPG" | Yes | No |
 | **Output formats** | JPG, PNG, WebP | JPG, PNG, PDF | JPG, PNG, WebP, PDF |
@@ -62,8 +62,8 @@ Yes. Many people use a viewer to browse HEIC photos and a converter to make JPG 
 
 ## Offline Photo Converter for Windows
 
-Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for 10 photos a day; unlimited is a one-time $4.99.
-Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
+Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
+Details: https://jpgconverter.app/windows-app · Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe · Buy unlimited: https://alchemforge.gumroad.com/l/offline-photo-converter
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
