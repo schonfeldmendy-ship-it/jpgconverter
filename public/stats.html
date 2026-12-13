@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stats · jpgconverter.app</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+:root{--ink:#13152a;--muted:#5d6380;--bg:#f5f6fb;--card:#fff;--line:#e3e6f0;--brand:#4b67ff;--ok:#0f9d58;--font:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 var(--font);color:var(--ink);background:var(--bg)}
+.wrap{max-width:1100px;margin:0 auto;padding:20px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+h1{font-size:22px;margin:0 auto 0 0}
+.range{display:flex;gap:4px;background:#e9ecf6;border-radius:10px;padding:3px}
+.range button{border:0;background:none;padding:7px 12px;border-radius:8px;font:600 14px var(--font);color:var(--muted);cursor:pointer}
+.range button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi b{display:block;font-size:28px;line-height:1.1;margin-top:4px}
+.kpi span{color:var(--muted);font-size:13.5px;font-weight:600}
+.kpi small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.kpi.money b{color:var(--ok)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}
+.card h2{font-size:16px;margin:0 0 10px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td{padding:6px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:700}
+.funnel{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.funnel div{background:#f0f3ff;border-radius:10px;padding:8px 12px;font-size:14px}
+.funnel div b{font-size:18px;margin-right:4px}
+.funnel i{color:var(--muted);font-style:normal}
+.links a{display:inline-block;margin:4px 10px 4px 0;color:var(--brand);font-weight:600;text-decoration:none}
+.note{color:var(--muted);font-size:13px}
+.err{background:#fde8e8;color:#8a1c1c;padding:14px;border-radius:12px}
+svg text{font:11px var(--font);fill:#8a8fa8}
+.legend span{display:inline-flex;align-items:center;gap:5px;margin-right:14px;font-size:13px;color:var(--muted)}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>jpgconverter.app stats</h1>
+<div class="range" id="range"><button data-d="1">Today</button><button data-d="7" class="on">7 days</button><button data-d="30">30 days</button><button data-d="90">90 days</button></div>
+</header>
+<div id="out"><p class="note">Loading…</p></div>
+<div class="card links">
+<h2>Other numbers</h2>
+<a href="https://partner.microsoft.com/en-us/dashboard/insights/analytics/store/acquisitions" target="_blank" rel="noopener">Microsoft Store installs ↗</a>
+<a href="https://app.gumroad.com/dashboard" target="_blank" rel="noopener">Gumroad sales ↗</a>
+<a href="https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Ajpgconverter.app" target="_blank" rel="noopener">Google searches ↗</a>
+<a href="https://www.bing.com/webmasters/searchperf?siteUrl=https://jpgconverter.app/" target="_blank" rel="noopener">Bing searches ↗</a>
+<p class="note">The Microsoft Store doesn't share installs with websites, so use its link above (Microsoft updates those numbers 1–3 days late). Counting on this page started December 13, 2026. It counts real browsers only, not search-engine robots. Times are UTC.</p>
+</div>
+</div>
+<script>
+(() => {
+  const key = location.hash.slice(1);
+  const out = document.getElementById('out');
+  const names = (() => { try { return new Intl.DisplayNames(['en'], { type: 'region' }); } catch (e) { return null; } })();
+  const cname = c => !c ? 'Unknown' : (names ? (names.of(c) || c) : c);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const fmt = n => (n || 0).toLocaleString('en-US');
+  let days = 7;
+  document.querySelectorAll('#range button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('#range button').forEach(x => x.classList.toggle('on', x === b));
+    days = +b.dataset.d; load();
+  });
+  if (!key) { out.innerHTML = '<div class="err">This page needs the private link with the key at the end.</div>'; return; }
+
+  async function load() {
+    out.innerHTML = '<p class="note">Loading…</p>';
+    let d;
+    try {
+      const r = await fetch('/api/stats?days=' + days + '&k=' + encodeURIComponent(key), { cache: 'no-store' });
+      d = await r.json();
+      if (!r.ok) throw new Error(d.error || r.status);
+    } catch (e) { out.innerHTML = '<div class="err">Could not load the stats: ' + esc(e.message) + '</div>'; return; }
+    const t = {};
+    d.totals.forEach(x => { t[x.type] = (t[x.type] || 0) + x.n; });
+    const sales = d.sales.reduce((a, x) => ({ c: a.c + x.c, cents: a.cents + (x.cents || 0) }), { c: 0, cents: 0 });
+    const appClicks = (t.dl || 0) + (t.store || 0);
+    const pct = (a, b) => b ? (100 * a / b).toFixed(1) + '%' : '–';
+    const kpi = (label, val, sub, cls) => `<div class="kpi ${cls || ''}"><span>${label}</span><b>${val}</b>${sub ? `<small>${sub}</small>` : ''}</div>`;
+    let html = '<div class="grid">' +
+      kpi('Visitors', fmt(t.visit), 'people who opened the site') +
+      kpi('Page views', fmt(t.view)) +
+      kpi('Photos converted on the site', fmt(t.convert), fmt(t.sample) + ' tried the sample') +
+      kpi('Clicked "Free download"', fmt(t.dl), '.exe from your website') +
+      kpi('Clicked Microsoft Store', fmt(t.store)) +
+      kpi('Clicked "Buy" (Gumroad)', fmt(t.buy)) +
+      kpi('Gumroad sales', fmt(sales.c), '$' + (sales.cents / 100).toFixed(2) + ' before fees', 'money') +
+      '</div>';
+    html += `<div class="card"><h2>From visitor to buyer</h2><div class="funnel">
+      <div><b>${fmt(t.visit)}</b>visitors</div><i>→</i>
+      <div><b>${fmt(appClicks)}</b>went to get the app <i>(${pct(appClicks, t.visit)})</i></div><i>→</i>
+      <div><b>${fmt(t.buy)}</b>clicked Buy</div><i>→</i>
+      <div><b>${fmt(sales.c)}</b>bought on Gumroad</div></div>
+      <p class="note">If many people convert photos on the site but few click to get the app, the website is doing the job for them. Watch the percentage.</p></div>`;
+    // daily chart
+    const dayList = [];
+    for (let i = days - 1; i >= 0; i--) dayList.push(new Date(Date.now() - i * 86400000).toISOString().slice(0, 10));
+    const per = {}; d.daily.forEach(x => { (per[x.day] = per[x.day] || {})[x.type] = x.n; });
+    const W = 1000, H = 180, pad = 24, bw = (W - pad) / dayList.length;
+    const max = Math.max(1, ...dayList.map(x => Math.max((per[x] || {}).visit || 0, (per[x] || {}).convert || 0)));
+    let bars = '';
+    dayList.forEach((x, i) => {
+      const v = (per[x] || {}).visit || 0, c = (per[x] || {}).convert || 0, a = ((per[x] || {}).dl || 0) + ((per[x] || {}).store || 0);
+      const hv = (H - 30) * v / max, hc = (H - 30) * c / max, ha = (H - 30) * a / max, x0 = pad + i * bw;
+      bars += `<rect x="${x0 + bw * .1}" y="${H - 20 - hv}" width="${bw * .27}" height="${hv}" fill="#4b67ff" rx="2"><title>${x}: ${v} visitors</title></rect>`;
+      bars += `<rect x="${x0 + bw * .38}" y="${H - 20 - hc}" width="${bw * .27}" height="${hc}" fill="#9aa8ff" rx="2"><title>${x}: ${c} photos converted</title></rect>`;
+      bars += `<rect x="${x0 + bw * .66}" y="${H - 20 - ha}" width="${bw * .24}" height="${ha}" fill="#0f9d58" rx="2"><title>${x}: ${a} app clicks</title></rect>`;
+      if (dayList.length <= 31 || i % 7 === 0) bars += `<text x="${x0 + bw / 2}" y="${H - 5}" text-anchor="middle">${x.slice(5)}</text>`;
+    });
+    html += `<div class="card"><h2>Day by day</h2><div class="legend"><span><i style="background:#4b67ff"></i>Visitors</span><span><i style="background:#9aa8ff"></i>Photos converted</span><span><i style="background:#0f9d58"></i>Clicked to get the app</span></div>
+      <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Daily chart"><text x="0" y="12">${max}</text>${bars}</svg></div>`;
+    const tbl = (title, rows, label) => `<div class="card"><h2>${title}</h2><table>${rows.length ? rows.map(r => `<tr><td>${label(r)}</td><td>${fmt(r.n)}</td></tr>`).join('') : '<tr><td class="note">No data yet</td><td></td></tr>'}</table></div>`;
+    html += '<div class="cols">' +
+      tbl('Top pages', d.pages, r => esc(r.path)) +
+      tbl('Visitors by country', d.countries, r => esc(cname(r.country))) +
+      tbl('Came from', d.refs, r => esc(r.ref)) +
+      tbl('Device', d.oses, r => esc(r.os)) + '</div>';
+    out.innerHTML = html;
+  }
+  load();
+})();
+</script>
+</body>
+</html>

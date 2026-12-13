@@ -16,7 +16,7 @@
   const IMG_RE = /\.(heic|heif|hif|avif|webp|png|jpe?g|jfif|gif|bmp|ico)$/i;
 
   let items = [];          // {id, file, li, blob, url, w, h, error, done}
-  let nextId = 1;
+  let nextId = 1, convertedSinceReport = 0;
 
   /* ---------- workers (fallback: main thread) ---------- */
   const workerOK = typeof Worker !== 'undefined' && typeof OffscreenCanvas !== 'undefined' &&
@@ -178,7 +178,7 @@
       try {
         const r = await convert({ id: jobSeq++, file: it.file, type, quality, maxSize });
         if (g !== gen) return;
-        it.blob = r.blob; it.w = r.w; it.h = r.h; it.error = null;
+        it.blob = r.blob; it.w = r.w; it.h = r.h; it.error = null; convertedSinceReport++;
       } catch (err) {
         if (g !== gen) return;
         it.error = err.message || 'Could not convert this file.';
@@ -225,6 +225,8 @@
   }
 
   function finish() {
+    if (convertedSinceReport && window.jcTrack) { window.jcTrack('convert', convertedSinceReport); }
+    convertedSinceReport = 0;
     const used = new Set();
     for (const it of items) if (it.blob) { it.outName = outName(it.file, used); render(it); }
     updateSummary();
@@ -365,6 +367,7 @@
   const sample = document.getElementById('sample');
   if (sample) sample.addEventListener('click', async (e) => {
     e.preventDefault();
+    if (window.jcTrack) window.jcTrack('sample');
     sample.textContent = 'Loading sample photo…';
     try {
       const r = await fetch('/img/sample-beach.heic');

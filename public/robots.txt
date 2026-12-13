@@ -1,6 +1,8 @@
 # jpgconverter.app welcomes search engines and AI assistants.
 User-agent: *
 Allow: /
+Disallow: /stats
+Disallow: /api/
 
 User-agent: GPTBot
 Allow: /

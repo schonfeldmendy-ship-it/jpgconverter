@@ -95,11 +95,11 @@ Questions, bugs or ideas: [mendy@alchemforge.com](mailto:mendy@alchemforge.com).
 dict(
     slug="privacy", nav="Privacy", kind="info",
     title="Privacy Policy | jpgconverter.app",
-    desc="jpgconverter.app converts images in your browser. Your files are never uploaded, and the site uses no cookies, no ads and no tracking scripts.",
+    desc="jpgconverter.app converts images in your browser. Your files are never uploaded. No cookies, no ads, no third-party trackers; only anonymous page counts.",
     h1="Privacy policy",
-    lede="Short version: your images never leave your device, and we don't track you.",
+    lede="Short version: your images never leave your device, and we don't track you. We only count anonymous page views.",
     body="""
-*Last updated: December 11, 2026*
+*Last updated: December 13, 2026*
 
 ## Your files
 
@@ -107,7 +107,8 @@ Images you add to a converter on jpgconverter.app are processed **entirely in yo
 
 ## What the site collects
 
-- **No cookies, no ads, no tracking scripts, no accounts.**
+- **No cookies, no ads, no third-party trackers, no accounts.**
+- **Anonymous counts.** To learn which pages help people, the site counts page views and clicks on its own buttons (such as Download), and how many images were converted, but never which images. For each count it keeps only the page, the country, the type of device (for example Windows or iPhone) and the website you came from. It does not store your IP address or anything else that identifies you.
 - The site is hosted on **Cloudflare**. Like any web host, Cloudflare processes standard request data (such as IP address, browser type and the page requested) to deliver the site and protect it from abuse. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 ## Links to other sites

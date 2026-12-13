@@ -236,6 +236,7 @@ def head(p):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/assets/style.css?v=1">
 <script type="application/ld+json">{jsonld(p)}</script>
+<script src="/assets/t.js?v=1" defer></script>
 </head>
 <body>
 '''
@@ -261,7 +262,7 @@ def tool_page(p):
 <div class="wrap">{app_section()}</div>
 <div class="narrow content">{faq_html(p["faq"])}{related(p)}</div>
 </main>
-''' + footer() + '<script src="/assets/converter.js?v=1" defer></script>\n</body>\n</html>\n'
+''' + footer() + '<script src="/assets/converter.js?v=2" defer></script>\n</body>\n</html>\n'
     return body
 
 def article_page(p):
