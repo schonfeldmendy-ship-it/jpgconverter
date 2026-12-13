@@ -34,6 +34,8 @@ export async function onRequest(context) {
   try {
     const { request, env } = context;
     if (!env.DB || (request.method !== 'GET' && request.method !== 'HEAD')) return res;
+    // Count only pages that exist: scanners fake AI user agents while probing for /.env and similar files.
+    if (res.status >= 400) return res;
     const ua = request.headers.get('user-agent') || '';
     const b = ua && BOTS.find(x => x[2].test(ua));
     if (!b) return res;
