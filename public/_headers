@@ -5,6 +5,7 @@
 
 /assets/*
   Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
 
 /img/*
   Cache-Control: public, max-age=2592000
@@ -18,6 +19,7 @@
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex
 
 /stats
   X-Robots-Tag: noindex, nofollow

@@ -352,11 +352,15 @@ def page_md(p):
     out += ["---", "jpgconverter.app by Alchemforge Inc. Updated 2026-12-11."]
     return "\n".join(out) + "\n"
 
+def no_obfuscate(html):
+    """Keep Cloudflare from rewriting mailto links into /cdn-cgi/l/email-protection (a URL Google reports as 404)."""
+    return re.sub(r'(<a href="mailto:[^"]+">.*?</a>)', r'<!--email_off-->\1<!--/email_off-->', html)
+
 def build():
     for p in ALL:
         name = (p["slug"] or "index")
         with open(os.path.join(OUT, name + ".html"), "w") as f:
-            f.write(page_html(p))
+            f.write(no_obfuscate(page_html(p)))
         with open(os.path.join(OUT, name + ".md"), "w") as f:
             f.write(page_md(p))
     # sitemap
@@ -399,7 +403,7 @@ Key facts:
     p404 = dict(slug="404", nav="Not found", kind="info", title="Page not found | jpgconverter.app", desc="This page doesn't exist.",
                 h1="Page not found", lede="That page doesn't exist, but the converters do.",
                 body="Try the [HEIC to JPG converter](/heic-to-jpg), [PNG to JPG](/png-to-jpg), [WebP to JPG](/webp-to-jpg) or [all converters](/).")
-    open(os.path.join(OUT, "404.html"), "w").write(info_page(p404).replace('content="index, follow, max-image-preview:large"', 'content="noindex"'))
+    open(os.path.join(OUT, "404.html"), "w").write(no_obfuscate(info_page(p404)).replace('content="index, follow, max-image-preview:large"', 'content="noindex"'))
     print("built", len(ALL), "pages")
 
 if __name__ == "__main__":
