@@ -64,7 +64,7 @@ Por eso tampoco hay cuenta, marca de agua ni límite diario. El único límite e
 
 ## ¿Qué es HEIC y por qué no se abre?
 
-HEIC (HEIF) es el formato de foto que el iPhone usa por defecto desde iOS 11. Ocupa más o menos la mitad que un JPG con la misma calidad. Pero muchos programas de Windows, formularios de sitios web y aplicaciones antiguas no lo abren. El JPG, en cambio, se abre en cualquier computadora, teléfono, sitio web o impresora. Más información: [cómo abrir archivos HEIC en Windows](/es/open-heic-files-on-windows).
+HEIC (HEIF) es el formato de foto que el iPhone usa por defecto desde iOS 11. Ocupa más o menos la mitad que un JPG con la misma calidad. Pero muchos programas de Windows, formularios de sitios web y aplicaciones antiguas no lo abren. El JPG, en cambio, se abre en cualquier equipo, teléfono, sitio web o impresora. Más información: [cómo abrir archivos HEIC en Windows](/es/open-heic-files-on-windows).
 
 ## Carpetas completas y fecha de captura
 
@@ -75,7 +75,7 @@ Para proteger tu privacidad, el conversor en línea elimina datos de la foto com
     ["¿Se suben mis fotos a un servidor?", "No. La página se carga una vez y después tu navegador hace todo el trabajo. Incluso puedes desconectarte de internet después de cargarla."],
     ["¿Se pierde calidad al convertir?", "Con la calidad Alta, que viene por defecto, no se nota la diferencia. El JPG suele pesar más que el HEIC porque HEIC comprime mejor."],
     ["¿Funciona en iPhone, Android y Mac?", "Sí, en versiones actuales de Chrome, Edge, Safari y Firefox en Windows, macOS, Android e iOS."],
-    ["¿Cómo hago que el iPhone guarde las fotos en JPG?", "En Ajustes > Cámara > Formatos, elige \"Más compatible\". Las fotos nuevas se guardarán en JPG, aunque ocuparán más espacio."]
+    ["¿Cómo hago que el iPhone guarde las fotos en JPG?", "En Ajustes (o Configuración) > Cámara > Formatos, elige \"El más compatible\" (o \"Más compatible\"). Las fotos nuevas se guardarán en JPG, aunque ocuparán más espacio."]
   ]
 },
 "guide": {
@@ -83,7 +83,7 @@ Para proteger tu privacidad, el conversor en línea elimina datos de la foto com
   "desc": "Qué es un archivo HEIC y cómo abrirlo en Windows 10 y 11. Cuatro formas: conversor en línea gratis, extensiones, un ajuste del iPhone o una app con clic derecho.",
   "h1": "Cómo abrir archivos HEIC en Windows: qué son y 4 soluciones",
   "lede": "¿Te llegaron fotos del iPhone como \".HEIC\" y Windows no las abre? Pasa muchísimo. Aquí te explicamos qué es HEIC y cómo ver o convertir esas fotos a JPG en Windows.",
-  "answer": "Para unas pocas fotos, lo más rápido es el [conversor gratuito de HEIC a JPG](/es/). Para que el iPhone envíe JPG a partir de ahora: Ajustes > Fotos > Transferir a Mac o PC > Automático. Para muchas fotos o carpetas enteras, usa una app para Windows con conversión por clic derecho.",
+  "answer": "Para unas pocas fotos, lo más rápido es el [conversor gratuito de HEIC a JPG](/es/). Para que el iPhone envíe JPG a partir de ahora: Ajustes (o Configuración) > Fotos > Transferir a Mac o PC > Automático. Para muchas fotos o carpetas enteras, usa una app para Windows con conversión por clic derecho.",
   "body": """## ¿Qué es un archivo HEIC?
 
 HEIC (High Efficiency Image Container) es un archivo en formato de imagen HEIF. Desde iOS 11, el iPhone guarda las fotos así por defecto. Con la misma calidad, un HEIC ocupa más o menos la mitad que un JPG, lo que ahorra espacio en el iPhone. La extensión es \".heic\" o \".heif\".
@@ -101,7 +101,7 @@ Arrastra las fotos al [conversor de HEIC a JPG](/es/). La conversión ocurre en 
 Con \"Extensiones de imagen HEIF\" (HEIF Image Extensions) y las \"Extensiones de vídeo HEVC\" de pago (HEVC Video Extensions) de Microsoft Store, la app Fotos puede mostrar HEIC. Pero los archivos siguen siendo HEIC: para sitios web y formularios tendrás que convertirlos igualmente.
 
 **3. Hacer que el iPhone envíe JPG**
-En Ajustes > Fotos > Transferir a Mac o PC, elige \"Automático\". Al pasar las fotos por cable, el iPhone las convertirá a JPG. Para las fotos nuevas: Ajustes > Cámara > Formatos > \"Más compatible\".
+En Ajustes (o Configuración) > Fotos > Transferir a Mac o PC, elige \"Automático\". Al pasar las fotos por cable, el iPhone las convertirá a JPG. Para las fotos nuevas: Ajustes (o Configuración) > Cámara > Formatos > \"El más compatible\" (o \"Más compatible\").
 
 **4. Una app con conversión por clic derecho (para muchas fotos)**
 Con [Offline Photo Converter](/es/windows-app) seleccionas fotos o carpetas en el Explorador de archivos y las conviertes a JPG con el clic derecho. Conserva la fecha de captura y no necesita internet ni la extensión HEVC. Las primeras 20 fotos son gratis.
@@ -144,7 +144,7 @@ La app aparece en español automáticamente si Windows está en español. No tie
     ["¿Necesito conexión a internet?", "No. La conversión ocurre por completo en tu PC. Solo necesitas conectarte una vez para comprar la versión ilimitada."],
     ["¿Necesito la extensión HEVC?", "No. Todo lo necesario para leer HEIC viene dentro de la app; no hace falta instalar extensiones de Microsoft Store."],
     ["¿Con qué versiones de Windows funciona?", "Windows 10 de 64 bits (versión 1809 o posterior) y Windows 11."],
-    ["¿Cómo se paga?", "En la versión de Microsoft Store compras la versión ilimitada con tu cuenta Microsoft desde la app (precio en EE. UU.: 9,99 USD). En la descarga directa compras en Gumroad e introduces la clave de licencia (hasta 3 PC)."]
+    ["¿Cómo se paga?", "En la versión de Microsoft Store compras la versión ilimitada con tu cuenta de Microsoft desde la app (precio en EE. UU.: 9,99 USD). En la descarga directa compras en Gumroad e introduces la clave de licencia (hasta 3 PC)."]
   ]
 },
 "store": {

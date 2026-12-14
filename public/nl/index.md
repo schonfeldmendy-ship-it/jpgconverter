@@ -41,12 +41,12 @@ Ja, in recente versies van Chrome, Edge, Safari en Firefox op Windows, macOS, An
 
 ### Hoe laat ik mijn iPhone meteen in JPG fotograferen?
 
-Kies bij Instellingen > Camera > Formaten voor 'Meest compatibel'. Nieuwe foto's worden dan als JPG bewaard, maar nemen meer ruimte in.
+Kies bij Instellingen > Camera > Bestandsstructuren voor 'Meest compatibel'. Nieuwe foto's worden dan als JPG bewaard, maar nemen meer ruimte in.
 
 ## Offline Photo Converter (Windows)
 
 Je eerste 20 foto's zijn gratis. Onbeperkt koop je één keer, zonder abonnement. 64-bits Windows 10 (1809 of nieuwer) en 11.
-https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

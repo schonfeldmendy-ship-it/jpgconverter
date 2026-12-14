@@ -70,7 +70,7 @@ Recent Photoshop versions can open HEIC when the HEVC decoder is installed on th
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.

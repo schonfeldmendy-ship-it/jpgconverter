@@ -12,7 +12,7 @@ D = {
   "privacy_line": "<b>Privé van begin tot eind:</b> bestanden worden op dit apparaat omgezet en nooit geüpload.",
   "store_btn": "Downloaden in de Microsoft Store", "direct_btn": "Direct downloaden (.exe)", "see_app": "Bekijk de app",
   "howto": [["Foto's toevoegen", "Sleep bestanden of een map naar het vak, plak met Ctrl+V of tik op <b>Bestanden kiezen</b>."],
-            ["Formaat en kwaliteit kiezen", "De standaardinstellingen zijn voor de meeste mensen goed. Kies een kleiner formaat voor kleinere bestanden."],
+            ["Uitvoerformaat en kwaliteit kiezen", "De standaardinstellingen zijn voor de meeste mensen goed. Kies een kleiner formaat voor kleinere bestanden."],
             ["Downloaden", "Sla elke afbeelding apart op, of download ze allemaal in één ZIP."]],
   "app_eyebrow": "Voor Windows 10 en 11", "app_h2": "Zet je vaak foto's om? Doe het meteen in Windows.",
   "app_intro": "<b>Offline Photo Converter</b> is onze desktop-app voor grote klussen. Hij kan wat een browser niet kan:",
@@ -76,7 +76,7 @@ Om je privacy te beschermen verwijdert de online converter fotogegevens zoals de
     ["Worden mijn foto's naar een server geüpload?", "Nee. De pagina laadt één keer en daarna doet je browser al het werk. Je kunt zelfs de internetverbinding verbreken als de pagina geladen is."],
     ["Gaat de kwaliteit achteruit?", "Met de standaardkwaliteit Hoog zie je geen verschil. De JPG is meestal groter dan de HEIC, omdat HEIC beter comprimeert."],
     ["Werkt het op iPhone, Android en Mac?", "Ja, in recente versies van Chrome, Edge, Safari en Firefox op Windows, macOS, Android en iOS."],
-    ["Hoe laat ik mijn iPhone meteen in JPG fotograferen?", "Kies bij Instellingen > Camera > Formaten voor 'Meest compatibel'. Nieuwe foto's worden dan als JPG bewaard, maar nemen meer ruimte in."]
+    ["Hoe laat ik mijn iPhone meteen in JPG fotograferen?", "Kies bij Instellingen > Camera > Bestandsstructuren voor 'Meest compatibel'. Nieuwe foto's worden dan als JPG bewaard, maar nemen meer ruimte in."]
   ]
 },
 "guide": {
@@ -102,7 +102,7 @@ Sleep de foto's naar de [HEIC-naar-JPG-converter](/nl/). Het omzetten gebeurt in
 Met 'HEIF-afbeeldingsextensies' (HEIF Image Extensions) en de betaalde 'HEVC-video-extensies' (HEVC Video Extensions) uit de Microsoft Store kan de app Foto's HEIC tonen. De bestanden blijven wel HEIC: voor websites en formulieren moet je ze alsnog omzetten.
 
 **3. De iPhone JPG's laten sturen**
-Kies bij Instellingen > Foto's > Zet over naar Mac of pc voor 'Automatisch'. Als je de foto's met een kabel overzet, maakt de iPhone er JPG's van. Voor nieuwe foto's: Instellingen > Camera > Formaten > 'Meest compatibel'.
+Kies bij Instellingen > Foto's > Zet over naar Mac of pc voor 'Automatisch'. Als je de foto's met een kabel overzet, maakt de iPhone er JPG's van. Voor nieuwe foto's: Instellingen > Camera > Bestandsstructuren > 'Meest compatibel'.
 
 **4. Een app die via de rechtermuisknop omzet (voor veel foto's)**
 Met [Offline Photo Converter](/nl/windows-app) selecteer je foto's of mappen in Verkenner en zet je ze met de rechtermuisknop om naar JPG. De opnamedatum blijft behouden en je hebt geen internet of HEVC-extensie nodig. De eerste 20 foto's zijn gratis.

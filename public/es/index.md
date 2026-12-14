@@ -15,7 +15,7 @@ Por eso tampoco hay cuenta, marca de agua ni límite diario. El único límite e
 
 ## ¿Qué es HEIC y por qué no se abre?
 
-HEIC (HEIF) es el formato de foto que el iPhone usa por defecto desde iOS 11. Ocupa más o menos la mitad que un JPG con la misma calidad. Pero muchos programas de Windows, formularios de sitios web y aplicaciones antiguas no lo abren. El JPG, en cambio, se abre en cualquier computadora, teléfono, sitio web o impresora. Más información: [cómo abrir archivos HEIC en Windows](https://jpgconverter.app/es/open-heic-files-on-windows).
+HEIC (HEIF) es el formato de foto que el iPhone usa por defecto desde iOS 11. Ocupa más o menos la mitad que un JPG con la misma calidad. Pero muchos programas de Windows, formularios de sitios web y aplicaciones antiguas no lo abren. El JPG, en cambio, se abre en cualquier equipo, teléfono, sitio web o impresora. Más información: [cómo abrir archivos HEIC en Windows](https://jpgconverter.app/es/open-heic-files-on-windows).
 
 ## Carpetas completas y fecha de captura
 
@@ -41,12 +41,12 @@ Sí, en versiones actuales de Chrome, Edge, Safari y Firefox en Windows, macOS, 
 
 ### ¿Cómo hago que el iPhone guarde las fotos en JPG?
 
-En Ajustes > Cámara > Formatos, elige "Más compatible". Las fotos nuevas se guardarán en JPG, aunque ocuparán más espacio.
+En Ajustes (o Configuración) > Cámara > Formatos, elige "El más compatible" (o "Más compatible"). Las fotos nuevas se guardarán en JPG, aunque ocuparán más espacio.
 
 ## Offline Photo Converter (Windows)
 
 Tus primeras 20 fotos son gratis. La versión ilimitada es un pago único, sin suscripción. Windows 10 (1809 o posterior) y 11 de 64 bits.
-https://jpgconverter.app/es/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/es/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

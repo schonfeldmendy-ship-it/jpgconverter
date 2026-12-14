@@ -51,7 +51,7 @@ Microsoft Store 版：在应用内用 Microsoft 帐户购买无限版（美国�
 ## Offline Photo Converter (Windows)
 
 前 20 张照片免费。无限版一次付费，无需订阅。支持 64 位 Windows 10（1809 及以上）和 Windows 11。
-https://jpgconverter.app/zh-hans/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/zh-hans/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

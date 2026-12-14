@@ -46,7 +46,7 @@ HEIC（HEIF）是 iPhone 從 iOS 11 開始預設使用的相片格式。同樣�
 ## Offline Photo Converter (Windows)
 
 前 20 張相片免費。無限版一次付費，不必訂閱。支援 64 位元 Windows 10（1809 以上）和 Windows 11。
-https://jpgconverter.app/zh-hant/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/zh-hant/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

@@ -46,7 +46,7 @@ iPhone の［設定］>［カメラ］>［フォーマット］で「互換性�
 ## Offline Photo Converter (Windows)
 
 最初の 20 枚は無料。無制限版は買い切りで、サブスクリプションはありません。64 ビット版 Windows 10（1809 以降）・11 対応。
-https://jpgconverter.app/ja/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/ja/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

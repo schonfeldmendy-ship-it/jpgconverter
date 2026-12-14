@@ -14,7 +14,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public")
 SITE = "https://jpgconverter.app"
 DATE = "2026-12-14"
 APP_PAGE = "https://software.alchemforge.com/photo-converter.html"
-VERSION = "1.0.3"
+VERSION = "1.0.4"
 EXE = "https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-" + VERSION + ".exe"
 BUY = "https://alchemforge.gumroad.com/l/offline-photo-converter"
 STORE_GO = "https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct"

@@ -51,7 +51,7 @@ In de Microsoft Store-versie koop je onbeperkt met je Microsoft-account in de ap
 ## Offline Photo Converter (Windows)
 
 Je eerste 20 foto's zijn gratis. Onbeperkt koop je één keer, zonder abonnement. 64-bits Windows 10 (1809 of nieuwer) en 11.
-https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

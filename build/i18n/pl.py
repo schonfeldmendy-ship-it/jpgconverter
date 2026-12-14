@@ -42,7 +42,7 @@ D = {
   "converting": "konwertowanie…", "download": "Pobierz", "busy": "Konwertowanie {i} z {n}…", "sum": "Przekonwertowano {d} z {n}",
   "failed": "nieudane: {f}", "dlPdf": "Pobierz PDF", "dlOne": "Pobierz {f}", "dlAll": "Pobierz wszystko (ZIP)",
   "heavy": "Przekonwertowane tu obrazy: {n}.", "doneOne": "Gotowe: 1 obraz przekonwertowany na Twoim urządzeniu.",
-  "doneN": "Gotowe: obrazy przekonwertowane na Twoim urządzeniu: {n}.",
+  "doneN": "Gotowe. Obrazy przekonwertowane na Twoim urządzeniu: {n}.",
   "heavyPitch": "Konwertujesz po 30? <b>Offline Photo Converter</b> dla Windows przekonwertuje cały folder za jednym razem, prosto z Eksploratora plików, i zachowa datę wykonania, którą usuwa konwerter online. Pierwsze 20 zdjęć jest za darmo.",
   "sampleLoading": "Wczytywanie przykładowego zdjęcia…", "sampleAdded": "Dodano przykład: IMG_5730.HEIC (prawdziwe zdjęcie HEIC)",
   "sampleErr": "Nie udało się wczytać przykładu. Spróbuj z własnymi zdjęciami.",
@@ -84,7 +84,7 @@ Aby chronić Twoją prywatność, konwerter online usuwa dane zdjęcia, takie ja
   "desc": "Czym jest plik HEIC i jak go otworzyć w Windows 10 i 11? Cztery sposoby: darmowy konwerter online, rozszerzenia, ustawienie w iPhonie albo aplikacja z menu prawego przycisku.",
   "h1": "Jak otworzyć plik HEIC w Windows: czym jest HEIC i 4 rozwiązania",
   "lede": "Zdjęcia z iPhone'a przychodzą jako „.HEIC”, a Windows ich nie otwiera? To bardzo częsty problem. Wyjaśniamy, czym jest HEIC i jak w Windows obejrzeć takie zdjęcia albo przekonwertować je do JPG.",
-  "answer": "Przy kilku zdjęciach najszybszy jest [darmowy konwerter HEIC na JPG](/pl/). Aby iPhone od teraz wysyłał JPG: Ustawienia > Zdjęcia > Przenoszenie na Maca lub PC > Automatycznie. Przy wielu zdjęciach lub całych folderach użyj aplikacji na Windows z konwersją z menu prawego przycisku.",
+  "answer": "Przy kilku zdjęciach najszybszy jest [darmowy konwerter HEIC na JPG](/pl/). Aby iPhone od teraz wysyłał JPG: Ustawienia > Zdjęcia > Przenieś na Maca lub PC > Automatycznie. Przy wielu zdjęciach lub całych folderach użyj aplikacji na Windows z konwersją z menu prawego przycisku.",
   "body": """## Czym jest plik HEIC?
 
 HEIC (High Efficiency Image Container) to plik w formacie obrazu HEIF. Od iOS 11 iPhone domyślnie zapisuje w nim zdjęcia. Przy tej samej jakości plik HEIC jest mniej więcej o połowę mniejszy niż JPG, co oszczędza miejsce w iPhonie. Rozszerzenie to „.heic” lub „.heif”.
@@ -102,7 +102,7 @@ Upuść zdjęcia w [konwerterze HEIC na JPG](/pl/). Konwersja odbywa się w prze
 Po zainstalowaniu z Microsoft Store „Rozszerzeń obrazów HEIF” (HEIF Image Extensions) oraz płatnych „Rozszerzeń wideo HEVC” (HEVC Video Extensions) aplikacja Zdjęcia wyświetli pliki HEIC. Pliki nadal pozostaną jednak w formacie HEIC, więc na strony i do formularzy i tak trzeba je przekonwertować.
 
 **3. Ustawienie iPhone'a tak, by wysyłał JPG**
-W Ustawienia > Zdjęcia > Przenoszenie na Maca lub PC wybierz „Automatycznie”. Przy przenoszeniu zdjęć przez kabel iPhone zamieni je na JPG. Dla nowych zdjęć: Ustawienia > Aparat > Formaty > „Najbardziej zgodne”.
+W Ustawienia > Zdjęcia > Przenieś na Maca lub PC wybierz „Automatycznie”. Przy przenoszeniu zdjęć przez kabel iPhone zamieni je na JPG. Dla nowych zdjęć: Ustawienia > Aparat > Formaty > „Najbardziej zgodne”.
 
 **4. Aplikacja z konwersją z menu prawego przycisku (do wielu zdjęć)**
 W [Offline Photo Converter](/pl/windows-app) zaznaczasz zdjęcia lub foldery w Eksploratorze plików i konwertujesz je do JPG prawym przyciskiem myszy. Data wykonania zostaje zachowana, a internet ani rozszerzenie HEVC nie są potrzebne. Pierwsze 20 zdjęć jest za darmo.

@@ -48,7 +48,7 @@ O conversor on-line aceita 30 por rodada. Para centenas ou milhares de fotos, o 
 ## Offline Photo Converter (Windows)
 
 As primeiras 20 fotos são grátis. O ilimitado é um pagamento único, sem assinatura. Windows 10 (1809 ou mais recente) e 11 de 64 bits.
-https://jpgconverter.app/pt-br/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/pt-br/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

@@ -59,7 +59,7 @@ D = {
   "sub": "iPhone-HEIC-Fotos hineinziehen und in Sekunden JPGs erhalten. Die Umwandlung passiert auf Ihrem eigenen Gerät, es wird nichts hochgeladen.",
   "body": """## Ein HEIC-Konverter, der Ihre Fotos nie sieht
 
-Die meisten Online-Konverter laden Ihre Fotos auf einen Server, wandeln sie dort um und schicken sie zurück. Dieser nicht. Wenn Sie ein Foto auf das Feld ziehen, liest Ihr eigener Browser die HEIC-Datei und speichert sie als neues JPG. Es wird nichts hochgeladen, also gibt es nichts zu warten und nichts wird irgendwo gespeichert.
+Die meisten Online-Konverter laden Ihre Fotos auf einen Server, wandeln sie dort um und schicken sie zurück. Dieser nicht. Wenn Sie ein Foto auf das Feld ziehen, liest Ihr eigener Browser die HEIC-Datei und speichert sie als neues JPG. Es wird nichts hochgeladen, also müssen Sie nicht warten, und nichts wird irgendwo gespeichert.
 
 Deshalb gibt es auch kein Konto, kein Wasserzeichen und kein Tageslimit. Die einzige Grenze sind 30 Bilder pro Durchgang, damit Ihrem Browser nicht der Speicher ausgeht. Danach einfach die nächsten hinzufügen.
 

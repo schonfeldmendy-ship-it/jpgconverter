@@ -46,7 +46,7 @@ Dans Réglages > Appareil photo > Formats, choisissez « Le plus compatible ». 
 ## Offline Photo Converter (Windows)
 
 Vos 20 premières photos sont gratuites. L'illimité s'achète une seule fois, sans abonnement. Windows 10 (1809 ou plus récent) et 11, 64 bits.
-https://jpgconverter.app/fr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/fr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

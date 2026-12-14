@@ -33,7 +33,7 @@ The [browser converter](https://jpgconverter.app/heic-to-jpg) on this site is pe
 | Price | $0 | **$9.99 one-time**, no subscription |
 | Licence | | Works on up to 3 PCs |
 
-[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct) · [Direct download (.exe)](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe)
+[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct) · [Direct download (.exe)](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe)
 
 **How to unlock unlimited:** in the app, click **Unlock unlimited**. In the Microsoft Store version you pay through your Microsoft account. In the direct-download version you buy a licence key on [Gumroad](https://alchemforge.gumroad.com/l/offline-photo-converter) and paste it in; the key works on up to 3 PCs. A Gumroad key can't unlock the Store version, so buy inside the version you installed.
 

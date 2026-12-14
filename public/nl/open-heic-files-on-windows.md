@@ -26,7 +26,7 @@ Sleep de foto's naar de [HEIC-naar-JPG-converter](https://jpgconverter.app/nl/).
 Met 'HEIF-afbeeldingsextensies' (HEIF Image Extensions) en de betaalde 'HEVC-video-extensies' (HEVC Video Extensions) uit de Microsoft Store kan de app Foto's HEIC tonen. De bestanden blijven wel HEIC: voor websites en formulieren moet je ze alsnog omzetten.
 
 **3. De iPhone JPG's laten sturen**
-Kies bij Instellingen > Foto's > Zet over naar Mac of pc voor 'Automatisch'. Als je de foto's met een kabel overzet, maakt de iPhone er JPG's van. Voor nieuwe foto's: Instellingen > Camera > Formaten > 'Meest compatibel'.
+Kies bij Instellingen > Foto's > Zet over naar Mac of pc voor 'Automatisch'. Als je de foto's met een kabel overzet, maakt de iPhone er JPG's van. Voor nieuwe foto's: Instellingen > Camera > Bestandsstructuren > 'Meest compatibel'.
 
 **4. Een app die via de rechtermuisknop omzet (voor veel foto's)**
 Met [Offline Photo Converter](https://jpgconverter.app/nl/windows-app) selecteer je foto's of mappen in Verkenner en zet je ze met de rechtermuisknop om naar JPG. De opnamedatum blijft behouden en je hebt geen internet of HEVC-extensie nodig. De eerste 20 foto's zijn gratis.
@@ -48,7 +48,7 @@ De online converter doet 30 per ronde. Voor honderden of duizenden foto's zet de
 ## Offline Photo Converter (Windows)
 
 Je eerste 20 foto's zijn gratis. Onbeperkt koop je één keer, zonder abonnement. 64-bits Windows 10 (1809 of nieuwer) en 11.
-https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

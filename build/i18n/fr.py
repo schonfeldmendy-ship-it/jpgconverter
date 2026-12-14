@@ -84,7 +84,7 @@ Pour protéger votre vie privée, le convertisseur en ligne supprime les infos d
   "desc": "Qu'est-ce qu'un fichier HEIC et comment l'ouvrir sous Windows 10 et 11 ? 4 solutions : convertisseur en ligne gratuit, extensions, réglage de l'iPhone ou application par clic droit.",
   "h1": "Ouvrir un fichier HEIC sous Windows : ce qu'est le HEIC et 4 solutions",
   "lede": "Des photos d'iPhone arrivent en « .HEIC » et Windows ne les ouvre pas ? C'est très courant. Voici ce qu'est le HEIC, et comment voir ces photos ou les convertir en JPG sous Windows.",
-  "answer": "Pour quelques photos, le plus rapide est le [convertisseur HEIC en JPG gratuit](/fr/). Pour que l'iPhone envoie désormais des JPG : Réglages > Photos > Transférer sur Mac ou PC > Automatique. Pour beaucoup de photos ou des dossiers entiers, utilisez une application Windows avec conversion par clic droit.",
+  "answer": "Pour quelques photos, le plus rapide est le [convertisseur HEIC en JPG gratuit](/fr/). Pour que l'iPhone envoie désormais des JPG : Réglages > Photos > Transfert vers Mac ou PC > Automatique. Pour beaucoup de photos ou des dossiers entiers, utilisez une application Windows avec conversion par clic droit.",
   "body": """## Qu'est-ce qu'un fichier HEIC ?
 
 Le HEIC (High Efficiency Image Container) est un fichier au format d'image HEIF. Depuis iOS 11, l'iPhone enregistre ses photos ainsi par défaut. À qualité égale, un HEIC pèse environ deux fois moins qu'un JPG, ce qui libère de la place sur l'iPhone. L'extension est « .heic » ou « .heif ».
@@ -102,7 +102,7 @@ Déposez les photos sur le [convertisseur HEIC en JPG](/fr/). La conversion se f
 Avec les « Extensions d'image HEIF » (HEIF Image Extensions) et les « Extensions vidéo HEVC » payantes (HEVC Video Extensions) du Microsoft Store, l'application Photos peut afficher les HEIC. Mais les fichiers restent en HEIC : pour un site web ou un formulaire, il faudra quand même les convertir.
 
 **3. Faire envoyer des JPG par l'iPhone**
-Dans Réglages > Photos > Transférer sur Mac ou PC, choisissez « Automatique ». En transférant les photos par câble, l'iPhone les convertira en JPG. Pour les nouvelles photos : Réglages > Appareil photo > Formats > « Le plus compatible ».
+Dans Réglages > Photos > Transfert vers Mac ou PC, choisissez « Automatique ». En transférant les photos par câble, l'iPhone les convertira en JPG. Pour les nouvelles photos : Réglages > Appareil photo > Formats > « Le plus compatible ».
 
 **4. Une application avec conversion par clic droit (pour beaucoup de photos)**
 Avec [Offline Photo Converter](/fr/windows-app), sélectionnez des photos ou des dossiers dans l'Explorateur de fichiers et convertissez-les en JPG par clic droit. La date de prise de vue est conservée, sans Internet ni extension HEVC. Les 20 premières photos sont gratuites.

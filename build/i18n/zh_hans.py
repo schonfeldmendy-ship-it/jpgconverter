@@ -22,7 +22,7 @@ D = {
                   "HEIC、AVIF、WebP、PNG、TIFF、JPEG XL → JPG、PNG 或 WebP",
                   "<b>离线</b>运行，无需 HEVC 扩展"],
   "app_small": "前 20 张照片免费。无限版一次付费，无需订阅。支持 64 位 Windows 10（1809 及以上）和 Windows 11。",
-  "app_more": "了解应用详情", "app_alt": "Offline Photo Converter for Windows 已将 12 张 iPhone HEIC 照片转换为 JPG",
+  "app_more": "了解应用详情", "app_alt": "Windows 版 Offline Photo Converter 已将 12 张 iPhone HEIC 照片转换为 JPG",
   "faq_h": "常见问题",
   "f_tools": "免费工具", "f_guides": "指南", "f_company": "公司", "f_about": "关于我们（英文）", "f_privacy": "隐私（英文）",
   "f_contact": "联系我们", "f_llms": "llms.txt（供 AI 助手使用）", "f_langs": "语言",
@@ -46,7 +46,7 @@ D = {
   "heavyPitch": "每次只能转 30 张？Windows 版 <b>Offline Photo Converter</b> 可以直接在文件资源管理器中一次转换整个文件夹，还能保留在线转换会删除的拍摄日期。前 20 张照片免费。",
   "sampleLoading": "正在加载示例照片…", "sampleAdded": "已添加示例：IMG_5730.HEIC（一张真实的 HEIC 照片）",
   "sampleErr": "无法加载示例。请用你自己的照片试试。",
-  "mailSubject": "适用于我的 Windows 电脑的照片转换工具", "mailBody": "Offline Photo Converter for Windows（前 20 张免费）：",
+  "mailSubject": "适用于我的 Windows 电脑的照片转换工具", "mailBody": "Windows 版 Offline Photo Converter（前 20 张免费）：",
   "mailBtn": "把电脑版链接发到我的邮箱", "seeApp": "查看应用",
   "noteMac": "此应用适用于 Windows 电脑。在这台 Mac 上，访达就能免费转换：选中照片，右键单击，选择“快速操作”>“转换图像”。",
   "noteOther": "此应用适用于 Windows 10 和 11 电脑，无法安装在此设备上。把链接发到你的邮箱，在电脑上安装。"

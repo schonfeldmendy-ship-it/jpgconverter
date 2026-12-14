@@ -22,7 +22,7 @@ D = {
                   "HEIC、AVIF、WebP、PNG、TIFF、JPEG XL → JPG、PNG 或 WebP",
                   "<b>離線</b>運作，不需要 HEVC 延伸模組"],
   "app_small": "前 20 張相片免費。無限版一次付費，不必訂閱。支援 64 位元 Windows 10（1809 以上）和 Windows 11。",
-  "app_more": "了解應用程式", "app_alt": "Offline Photo Converter for Windows 已將 12 張 iPhone HEIC 相片轉換為 JPG",
+  "app_more": "了解應用程式", "app_alt": "Windows 版 Offline Photo Converter 已將 12 張 iPhone HEIC 相片轉換為 JPG",
   "faq_h": "常見問題",
   "f_tools": "免費工具", "f_guides": "教學", "f_company": "公司", "f_about": "關於我們（英文）", "f_privacy": "隱私權（英文）",
   "f_contact": "聯絡我們", "f_llms": "llms.txt（供 AI 助理使用）", "f_langs": "語言",
@@ -46,7 +46,7 @@ D = {
   "heavyPitch": "每次只能轉 30 張？Windows 版 <b>Offline Photo Converter</b> 可以直接在檔案總管中一次轉換整個資料夾，還能保留線上轉換會移除的拍攝日期。前 20 張相片免費。",
   "sampleLoading": "正在載入範例相片…", "sampleAdded": "已新增範例：IMG_5730.HEIC（一張真正的 HEIC 相片）",
   "sampleErr": "無法載入範例。請用你自己的相片試試。",
-  "mailSubject": "適用於我的 Windows 電腦的相片轉換工具", "mailBody": "Offline Photo Converter for Windows（前 20 張免費）：",
+  "mailSubject": "適用於我的 Windows 電腦的相片轉換工具", "mailBody": "Windows 版 Offline Photo Converter（前 20 張免費）：",
   "mailBtn": "把電腦版連結寄到我的信箱", "seeApp": "查看應用程式",
   "noteMac": "這個應用程式適用於 Windows 電腦。在這台 Mac 上，Finder 就能免費轉換：選取相片，按右鍵，選擇「快速動作」>「轉換影像」。",
   "noteOther": "這個應用程式適用於 Windows 10 和 11 電腦，無法安裝在這台裝置上。把連結寄到你的信箱，在電腦上安裝。"

@@ -7,7 +7,7 @@ English version: https://jpgconverter.app/open-heic-files-on-windows
 
 Zdjęcia z iPhone'a przychodzą jako „.HEIC”, a Windows ich nie otwiera? To bardzo częsty problem. Wyjaśniamy, czym jest HEIC i jak w Windows obejrzeć takie zdjęcia albo przekonwertować je do JPG.
 
-**Krótka odpowiedź:** Przy kilku zdjęciach najszybszy jest [darmowy konwerter HEIC na JPG](https://jpgconverter.app/pl/). Aby iPhone od teraz wysyłał JPG: Ustawienia > Zdjęcia > Przenoszenie na Maca lub PC > Automatycznie. Przy wielu zdjęciach lub całych folderach użyj aplikacji na Windows z konwersją z menu prawego przycisku.
+**Krótka odpowiedź:** Przy kilku zdjęciach najszybszy jest [darmowy konwerter HEIC na JPG](https://jpgconverter.app/pl/). Aby iPhone od teraz wysyłał JPG: Ustawienia > Zdjęcia > Przenieś na Maca lub PC > Automatycznie. Przy wielu zdjęciach lub całych folderach użyj aplikacji na Windows z konwersją z menu prawego przycisku.
 
 ## Czym jest plik HEIC?
 
@@ -26,7 +26,7 @@ Upuść zdjęcia w [konwerterze HEIC na JPG](https://jpgconverter.app/pl/). Konw
 Po zainstalowaniu z Microsoft Store „Rozszerzeń obrazów HEIF” (HEIF Image Extensions) oraz płatnych „Rozszerzeń wideo HEVC” (HEVC Video Extensions) aplikacja Zdjęcia wyświetli pliki HEIC. Pliki nadal pozostaną jednak w formacie HEIC, więc na strony i do formularzy i tak trzeba je przekonwertować.
 
 **3. Ustawienie iPhone'a tak, by wysyłał JPG**
-W Ustawienia > Zdjęcia > Przenoszenie na Maca lub PC wybierz „Automatycznie”. Przy przenoszeniu zdjęć przez kabel iPhone zamieni je na JPG. Dla nowych zdjęć: Ustawienia > Aparat > Formaty > „Najbardziej zgodne”.
+W Ustawienia > Zdjęcia > Przenieś na Maca lub PC wybierz „Automatycznie”. Przy przenoszeniu zdjęć przez kabel iPhone zamieni je na JPG. Dla nowych zdjęć: Ustawienia > Aparat > Formaty > „Najbardziej zgodne”.
 
 **4. Aplikacja z konwersją z menu prawego przycisku (do wielu zdjęć)**
 W [Offline Photo Converter](https://jpgconverter.app/pl/windows-app) zaznaczasz zdjęcia lub foldery w Eksploratorze plików i konwertujesz je do JPG prawym przyciskiem myszy. Data wykonania zostaje zachowana, a internet ani rozszerzenie HEVC nie są potrzebne. Pierwsze 20 zdjęć jest za darmo.
@@ -48,7 +48,7 @@ Konwerter online obsługuje 30 zdjęć w partii. Przy setkach lub tysiącach zdj
 ## Offline Photo Converter (Windows)
 
 Pierwsze 20 zdjęć jest za darmo. Wersję bez limitu kupujesz raz, bez subskrypcji. 64-bitowy Windows 10 (1809 lub nowszy) i 11.
-https://jpgconverter.app/pl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/pl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

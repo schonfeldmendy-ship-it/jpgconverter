@@ -46,12 +46,12 @@ Windows 10 de 64 bits (versão 1809 ou mais recente) e Windows 11.
 
 ### Como eu pago?
 
-Na versão da Microsoft Store, você compra o ilimitado com sua conta Microsoft dentro do app (preço nos EUA: US$ 9,99). No download direto, você compra no Gumroad e digita a chave de licença (até 3 PCs).
+Na versão da Microsoft Store, você compra o ilimitado com sua conta da Microsoft dentro do app (preço nos EUA: US$ 9,99). No download direto, você compra no Gumroad e digita a chave de licença (até 3 PCs).
 
 ## Offline Photo Converter (Windows)
 
 As primeiras 20 fotos são grátis. O ilimitado é um pagamento único, sem assinatura. Windows 10 (1809 ou mais recente) e 11 de 64 bits.
-https://jpgconverter.app/pt-br/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/pt-br/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

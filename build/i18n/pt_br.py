@@ -145,7 +145,7 @@ O app aparece em português automaticamente se o Windows estiver em português. 
     ["Preciso de internet?", "Não. A conversão acontece toda no seu PC. Você só precisa se conectar uma vez para comprar o ilimitado."],
     ["Preciso da extensão HEVC?", "Não. Tudo o que é preciso para ler HEIC já vem no app; não precisa instalar extensões da Microsoft Store."],
     ["Quais versões do Windows?", "Windows 10 de 64 bits (versão 1809 ou mais recente) e Windows 11."],
-    ["Como eu pago?", "Na versão da Microsoft Store, você compra o ilimitado com sua conta Microsoft dentro do app (preço nos EUA: US$ 9,99). No download direto, você compra no Gumroad e digita a chave de licença (até 3 PCs)."]
+    ["Como eu pago?", "Na versão da Microsoft Store, você compra o ilimitado com sua conta da Microsoft dentro do app (preço nos EUA: US$ 9,99). No download direto, você compra no Gumroad e digita a chave de licença (até 3 PCs)."]
   ]
 },
 "store": {

@@ -48,7 +48,7 @@ HEIC 照片使用 HEVC 编码压缩。在 Windows 10 和 11 上，往往要先�
 ## Offline Photo Converter (Windows)
 
 前 20 张照片免费。无限版一次付费，无需订阅。支持 64 位 Windows 10（1809 及以上）和 Windows 11。
-https://jpgconverter.app/zh-hans/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/zh-hans/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14

@@ -46,7 +46,7 @@ iPhone의 설정 > 카메라 > 포맷에서 '높은 호환성'을 선택하세�
 ## Offline Photo Converter (Windows)
 
 처음 20장은 무료입니다. 무제한은 한 번만 결제하며 구독이 없습니다. 64비트 Windows 10(1809 이상) 및 11.
-https://jpgconverter.app/ko/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+https://jpgconverter.app/ko/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
 jpgconverter.app · Alchemforge Inc. · 2026-12-14
