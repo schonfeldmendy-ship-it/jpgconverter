@@ -49,7 +49,7 @@ D = {
   "mailSubject": "Conversor de fotos para mi PC con Windows", "mailBody": "Offline Photo Converter para Windows (primeras 20 fotos gratis):",
   "mailBtn": "Enviarme el enlace por correo para mi PC", "seeApp": "Ver la app",
   "noteMac": "La app es para PC con Windows. En este Mac, el Finder puede convertir gratis: selecciona las fotos, haz clic derecho, Acciones rápidas, Convertir imagen.",
-  "noteOther": "La app es para PC con Windows 10 y 11, así que no se puede instalar en este dispositivo. Envíate el enlace por correo para instalarla en tu computadora."
+  "noteOther": "La app es para PC con Windows 10 y 11, así que no se puede instalar en este dispositivo. Envíate el enlace por correo para instalarla en tu equipo."
 },
 "home": {
   "title": "Convertir HEIC a JPG gratis, sin subir archivos | jpgconverter.app",
