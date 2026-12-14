@@ -5,6 +5,12 @@
   if (!root) return;
 
   const MAX_FILES = 30;
+  // Page text in the visitor's language (set by the page as window.JC_T); English is the fallback.
+  const TT = window.JC_T || {};
+  const t = (k, d, v) => String(TT[k] || d).replace(/\{(\w+)\}/g, (m, n) => (v && n in v) ? v[n] : m);
+  const ERR = { 'This file could not be read as an image.': 'eRead', 'Could not save the image.': 'eSave',
+    'This browser cannot read AVIF. Try Chrome, Edge, Firefox or Safari 16+.': 'eAvif' };
+  const trErr = (m) => (ERR[m] && TT[ERR[m]]) || (/^This browser cannot save (\w+) files/.test(m) && TT.eFormat ? t('eFormat', '', { f: RegExp.$1 }) : m);
   const $ = (sel) => root.querySelector(sel);
   const drop = $('#drop'), input = $('#file'), list = $('#list'), results = $('#results');
   const summary = $('#summary'), dlAll = $('#dlall'), clearBtn = $('#clear'), notice = $('#notice');
@@ -103,7 +109,8 @@
   }
 
   /* ---------- helpers ---------- */
-  const fmt = (n) => n < 1024 ? n + ' B' : n < 1048576 ? (n / 1024).toFixed(0) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+  const U = (TT.units || 'B|KB|MB').split('|');
+  const fmt = (n) => n < 1024 ? n + ' ' + U[0] : n < 1048576 ? (n / 1024).toFixed(0) + ' ' + U[1] : (n / 1048576).toFixed(1).replace('.', TT.dec || '.') + ' ' + U[2];
   const esc = (s) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   function outName(file, used) {
     const base = file.name.replace(/\.[^.]+$/, '') || 'image';
@@ -139,11 +146,11 @@
 
   function addFiles(files) {
     files = Array.from(files).filter(f => IMG_RE.test(f.name) || /^image\//.test(f.type));
-    if (!files.length) { showNotice('Those files don\'t look like images. Try HEIC, PNG, WebP, AVIF or JPG.'); return; }
+    if (!files.length) { showNotice(t('notImages', 'Those files don\'t look like images. Try HEIC, PNG, WebP, AVIF or JPG.')); return; }
     const room = MAX_FILES - items.length;
     if (files.length > room) {
-      showNotice(`The free online converter does up to ${MAX_FILES} images at a time, so ${files.length - Math.max(room, 0)} were left out. ` +
-        `Convert them in the next batch, or use <a href="#windows-app">the Windows app</a> for whole folders.`, true);
+      showNotice(t('tooMany', 'The free online converter does up to {max} images at a time, so {n} were left out. Convert them in the next batch, or use <a href="#windows-app">the Windows app</a> for whole folders.',
+        { max: MAX_FILES, n: files.length - Math.max(room, 0) }), true);
       files = files.slice(0, Math.max(room, 0));
     } else hideNotice();
     if (!files.length) return;
@@ -181,7 +188,7 @@
         it.blob = r.blob; it.w = r.w; it.h = r.h; it.error = null; convertedSinceReport++;
       } catch (err) {
         if (g !== gen) return;
-        it.error = err.message || 'Could not convert this file.';
+        it.error = trErr(err.message) || t('eConvert', 'Could not convert this file.');
       }
       it.done = true; it.busy = false; render(it); updateSummary();
     }));
@@ -202,12 +209,12 @@
     }
     if (!it.done) {
       it.li.className = 'item busy';
-      it.li.innerHTML = `<div class="thumb"><span class="spin"></span></div><div class="meta"><b>${name}</b><small>${fmt(it.file.size)} · converting…</small></div>`;
+      it.li.innerHTML = `<div class="thumb"><span class="spin"></span></div><div class="meta"><b>${name}</b><small>${fmt(it.file.size)} · ${t('converting', 'converting…')}</small></div>`;
       return;
     }
     if (!it.url) it.url = URL.createObjectURL(it.blob);
     it.li.className = 'item ok';
-    const dl = outType === 'application/pdf' ? '' : `<a class="btn small" href="${it.url}" download="${esc(it.outName || '')}">Download</a>`;
+    const dl = outType === 'application/pdf' ? '' : `<a class="btn small" href="${it.url}" download="${esc(it.outName || '')}">${t('download', 'Download')}</a>`;
     it.li.innerHTML = `<img class="thumb" src="${it.url}" alt="" loading="lazy"><div class="meta"><b>${esc(it.outName || name)}</b>` +
       `<small>${fmt(it.file.size)} → ${fmt(it.blob.size)} · ${it.w}×${it.h}</small></div>${dl}`;
   }
@@ -217,11 +224,11 @@
     const failed = items.filter(i => i.error).length;
     const total = items.length;
     const busy = items.some(i => !i.done);
-    summary.textContent = busy ? `Converting ${done + failed + 1} of ${total}…` :
-      `${done} of ${total} converted` + (failed ? ` · ${failed} failed` : '');
+    summary.textContent = busy ? t('busy', 'Converting {i} of {n}…', { i: done + failed + 1, n: total }) :
+      t('sum', '{d} of {n} converted', { d: done, n: total }) + (failed ? ' · ' + t('failed', '{f} failed', { f: failed }) : '');
     dlAll.disabled = busy || !done;
-    if (outType === 'application/pdf') dlAll.textContent = 'Download PDF';
-    else dlAll.textContent = done === 1 ? `Download ${EXT[outType].toUpperCase()}` : `Download all (ZIP)`;
+    if (outType === 'application/pdf') dlAll.textContent = t('dlPdf', 'Download PDF');
+    else dlAll.textContent = done === 1 ? t('dlOne', 'Download {f}', { f: EXT[outType].toUpperCase() }) : t('dlAll', 'Download all (ZIP)');
   }
 
   function finish() {
@@ -237,9 +244,10 @@
       const n = items.filter(i => i.blob).length;
       const h = upsell.querySelector('[data-done]');
       const heavy = sess > MAX_FILES;
-      if (h) h.textContent = heavy ? `You've converted ${sess} images here so far.` : `Done: ${n} image${n === 1 ? '' : 's'} converted on your device.`;
+      if (h) h.textContent = heavy ? t('heavy', 'You\'ve converted {n} images here so far.', { n: sess }) :
+        (n === 1 ? t('doneOne', 'Done: 1 image converted on your device.') : t('doneN', 'Done: {n} images converted on your device.', { n }));
       const pitch = upsell.querySelector('[data-pitch]');
-      if (pitch && heavy) pitch.innerHTML = 'Doing it 30 at a time? <b>Offline Photo Converter</b> for Windows converts the whole folder in one go, right from File Explorer, and keeps the date taken that the online converter removes. Your first 20 photos are free.';
+      if (pitch && heavy) pitch.innerHTML = t('heavyPitch', 'Doing it 30 at a time? <b>Offline Photo Converter</b> for Windows converts the whole folder in one go, right from File Explorer, and keeps the date taken that the online converter removes. Your first 20 photos are free.');
     }
   }
 
@@ -373,13 +381,13 @@
   if (sample) sample.addEventListener('click', async (e) => {
     e.preventDefault();
     if (window.jcTrack) window.jcTrack('sample');
-    sample.textContent = 'Loading sample photo…';
+    sample.textContent = t('sampleLoading', 'Loading sample photo…');
     try {
       const r = await fetch('/img/sample-beach.heic');
       const b = await r.blob();
       addFiles([new File([b], 'IMG_5730.HEIC', { type: 'image/heic' })]);
-      sample.textContent = 'Sample added: IMG_5730.HEIC (a real HEIC photo)';
-    } catch (err) { sample.textContent = 'Could not load the sample. Try your own photos.'; }
+      sample.textContent = t('sampleAdded', 'Sample added: IMG_5730.HEIC (a real HEIC photo)');
+    } catch (err) { sample.textContent = t('sampleErr', 'Could not load the sample. Try your own photos.'); }
   });
 
   // Windows visitors see the desktop app pitch first; everyone else sees it labelled "for Windows".

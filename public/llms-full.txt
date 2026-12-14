@@ -85,7 +85,7 @@ There's no set limit. Very large images (over about 50 megapixels) may be slow o
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -169,7 +169,7 @@ HEIF is the file format standard; HEIC is HEIF with HEVC-compressed images, whic
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -246,7 +246,7 @@ Open the PNG in Paint, then choose File → Save as → JPEG picture. For many f
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -314,7 +314,7 @@ No. Everything happens inside your browser, so the images stay on your device.
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -382,7 +382,7 @@ Yes. .jpg and .jpeg are the same format; the shorter extension dates from old Wi
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -441,7 +441,7 @@ Yes. It's free, with no sign-up, and the conversion runs inside your browser, so
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -504,7 +504,7 @@ No. The HEIC decoder runs in your browser, so the photos stay on your device.
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -569,7 +569,7 @@ No. The PDF is built in your browser, so your photos stay on your device.
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -632,7 +632,7 @@ Choose a smaller Size, such as 1920 or 1280 px, or Smaller file quality, and dow
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -729,7 +729,7 @@ No. Every method here creates a new JPG and leaves the original HEIC untouched.
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -812,7 +812,7 @@ Yes. They're ordinary photo files. Like JPGs, they can contain your GPS location
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -890,7 +890,7 @@ Recent Photoshop versions can open HEIC when the HEVC decoder is installed on th
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -966,7 +966,7 @@ Automatic only applies to USB transfers. Photos from iCloud, AirDrop or a cloud 
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1046,7 +1046,7 @@ With a desktop app on a modern PC, typically a few minutes. In a browser, expect
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1124,7 +1124,7 @@ They're newer formats used mostly on websites. AVIF compresses even better than 
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1221,7 +1221,7 @@ No. Several good options are free. Paid tools add convenience, such as unlimited
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1291,7 +1291,7 @@ No. It's focused on images: HEIC, PNG, WebP, AVIF, JPG, GIF and BMP to JPG, PNG,
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1357,7 +1357,7 @@ No.
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1423,7 +1423,7 @@ It can make images smaller while converting: choose the Smaller file quality or 
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1494,7 +1494,7 @@ You don't have to. Offline Photo Converter's free version converts 20 photos. Th
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1565,7 +1565,7 @@ Yes. Many people use a viewer to browse HEIC photos and a converter to make JPG 
 ## Offline Photo Converter for Windows
 
 Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.
-Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe
+Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
@@ -1606,7 +1606,7 @@ The [browser converter](https://jpgconverter.app/heic-to-jpg) on this site is pe
 | Price | $0 | **$9.99 one-time**, no subscription |
 | Licence | | Works on up to 3 PCs |
 
-[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct) · [Direct download (.exe)](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.2.exe)
+[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct) · [Direct download (.exe)](https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe)
 
 **How to unlock unlimited:** in the app, click **Unlock unlimited**. In the Microsoft Store version you pay through your Microsoft account. In the direct-download version you buy a licence key on [Gumroad](https://alchemforge.gumroad.com/l/offline-photo-converter) and paste it in; the key works on up to 3 PCs. A Gumroad key can't unlock the Store version, so buy inside the version you installed.
 
@@ -1615,6 +1615,10 @@ The [browser converter](https://jpgconverter.app/heic-to-jpg) on this site is pe
 The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct): it installs and updates the app automatically, with no security warnings. You can also download the installer directly. Because the app is new, Windows SmartScreen may show *Windows protected your PC* for the direct download; click **More info → Run anyway**. The app is made by Alchemforge Inc.
 
 **Requirements:** 64-bit Windows 10 (version 1809 or later) or Windows 11.
+
+## In your language
+
+The app speaks 13 languages and picks the one Windows uses, with nothing to set up: English, 日本語 (Japanese), Español (Spanish), Deutsch (German), Français (French), 简体中文 (Simplified Chinese), 繁體中文 (Traditional Chinese), Português (Brazilian Portuguese), Italiano (Italian), 한국어 (Korean), Nederlands (Dutch), Polski (Polish) and Türkçe (Turkish). The Microsoft Store listing and this website are translated too: see the language list at the bottom of the page.
 
 ## Frequently asked questions
 
@@ -1740,3 +1744,2031 @@ Alchemforge Inc. · [mendy@alchemforge.com](mailto:mendy@alchemforge.com)
 
 ---
 jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+
+
+# HEIC を JPG に変換 — 無料・アップロード不要
+
+> iPhone の HEIC 写真を JPG（JPEG）に無料で変換。ブラウザー内で処理するので写真はアップロードされません。登録不要・透かしなし・回数制限なし。
+
+Language: 日本語 (ja) · Canonical page: https://jpgconverter.app/ja/
+English version: https://jpgconverter.app/heic-to-jpg
+
+iPhone の HEIC 写真をドロップするだけで、数秒で JPG に。変換はお使いの端末の中で行われるので、写真が外部に送られることはありません。
+
+## 写真がアップロードされない HEIC 変換
+
+多くのオンライン変換サービスは、写真をサーバーにアップロードしてから変換します。このツールは違います。ボックスに写真をドロップすると、お使いのブラウザーが HEIC を読み込み、その場で JPG として保存します。何もアップロードしないので待ち時間がなく、どこにも写真が残りません。
+
+そのため、会員登録も透かしも、1 日の回数制限もありません。ブラウザーのメモリーを守るため、1 回に変換できるのは 30 枚までです。終わったら次の 30 枚を追加してください。
+
+## HEIC とは？ なぜ開けないの？
+
+HEIC（HEIF）は、iPhone が iOS 11 から標準で使っている写真の形式です。JPG とほぼ同じ画質でファイルサイズが約半分になりますが、Windows の一部のアプリ、Web サイトのアップロード フォーム、古いソフトでは開けません。JPG に変換すれば、どのパソコン・スマホ・Web サイト・プリンターでも開けます。詳しくは「[HEIC ファイルとは？ Windows で開く方法](https://jpgconverter.app/ja/open-heic-files-on-windows)」をご覧ください。
+
+## フォルダーごと変換したい・撮影日時を残したいとき
+
+プライバシー保護のため、このオンライン変換では撮影日時や位置情報などの写真情報を削除します。何百枚もの写真をフォルダーごと変換したいときや、撮影日時を残したいときは、Windows 用アプリ [Offline Photo Converter](https://jpgconverter.app/ja/windows-app) が便利です。エクスプローラーで右クリックするだけで変換でき、最初の 20 枚は無料です。
+
+## よくある質問
+
+### 本当に無料ですか？
+
+はい。料金も登録も不要で、透かしも回数制限もありません。1 回に 30 枚まで、何回でも変換できます。
+
+### 写真はサーバーにアップロードされますか？
+
+いいえ。ページを一度読み込んだあとは、すべての処理をお使いのブラウザーが行います。ページを開いたあとにインターネットを切っても変換できます。
+
+### JPG にすると画質は落ちますか？
+
+初期設定の「高」画質なら、見た目の違いはほとんどわかりません。HEIC は圧縮効率が高いため、JPG のほうがファイルサイズは大きくなるのが普通です。
+
+### iPhone・Android・Mac でも使えますか？
+
+はい。Windows・Mac・Android・iPhone の最新の Chrome・Edge・Safari・Firefox で使えます。
+
+### iPhone で最初から JPG で撮るには？
+
+iPhone の［設定］>［カメラ］>［フォーマット］で「互換性優先」を選ぶと、これから撮る写真が JPG で保存されます。ただし、ファイルサイズは大きくなります。
+
+## Offline Photo Converter (Windows)
+
+最初の 20 枚は無料。無制限版は買い切りで、サブスクリプションはありません。64 ビット版 Windows 10（1809 以降）・11 対応。
+https://jpgconverter.app/ja/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC ファイルとは？ Windows で開けないときの対処法
+
+> HEIC は iPhone の写真形式です。Windows で HEIC ファイルが開けないときの対処法を 4 つ紹介します。無料のオンライン変換、拡張機能、iPhone の設定、右クリック変換アプリ。
+
+Language: 日本語 (ja) · Canonical page: https://jpgconverter.app/ja/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+iPhone から送られてきた写真が「.HEIC」になっていて開けない — よくある悩みです。HEIC とは何か、そして Windows で見る・JPG に変換する 4 つの方法を説明します。
+
+**結論:** 数枚なら、[無料の HEIC → JPG 変換](https://jpgconverter.app/ja/)にドロップするのがいちばん早い方法です。これから iPhone から送る写真は、［設定］>［写真］>［MacまたはPCに転送］を「自動」にすると JPG で届きます。大量の写真やフォルダーごとの変換には、右クリックで使える Windows アプリが便利です。
+
+## HEIC ファイルとは
+
+HEIC（High Efficiency Image Container）は、HEIF という画像形式のファイルで、iPhone では iOS 11 から写真の標準形式になっています。同じ画質の JPG と比べてファイルサイズが約半分なので、iPhone のストレージを節約できます。拡張子は「.heic」または「.heif」です。
+
+## Windows で HEIC が開けない理由
+
+HEIC の写真は HEVC という方式で圧縮されています。Windows 10・11 では、Microsoft Store から拡張機能を入れないと「フォト」アプリで表示できないことがあります。また、多くの Web サイトのアップロード フォームや古い画像ソフトは HEIC に対応していません。
+
+## Windows で HEIC を開く・変換する 4 つの方法
+
+**1. 無料のオンライン変換を使う（数枚ならこれ）**
+[HEIC → JPG 変換](https://jpgconverter.app/ja/)に写真をドロップするだけ。変換はブラウザー内で行われ、写真はアップロードされません。
+
+**2. Windows に拡張機能を入れる**
+Microsoft Store の「HEIF 画像拡張機能」（HEIF Image Extensions）と「HEVC ビデオ拡張機能」（HEVC Video Extensions、有料）を入れると、「フォト」アプリで HEIC を表示できます。ただし、ファイルは HEIC のままなので、Web サイトなどに送るには変換が必要です。
+
+**3. iPhone から JPG で送られるようにする**
+iPhone の［設定］>［写真］>［MacまたはPCに転送］で「自動」を選ぶと、ケーブルでパソコンに取り込むときに JPG に変換されます。これから撮る写真を JPG にしたい場合は、［設定］>［カメラ］>［フォーマット］で「互換性優先」を選びます。
+
+**4. 右クリックで変換できるアプリを使う（大量ならこれ）**
+[Offline Photo Converter](https://jpgconverter.app/ja/windows-app) を入れると、エクスプローラーで写真やフォルダーを選び、右クリックメニューから JPG に変換できます。撮影日時も残り、インターネット接続も HEVC 拡張機能も不要です。最初の 20 枚は無料です。
+
+## よくある質問
+
+### HEIC と JPG はどちらが画質が良いですか？
+
+同じファイルサイズなら HEIC のほうが高画質です。ただし、JPG はほぼすべての機器やサービスで開けるため、人に送ったり Web にアップロードしたりするなら JPG が安心です。
+
+### HEIC を JPG に変換すると画質は落ちますか？
+
+高画質の設定で変換すれば、見た目の違いはほとんどわかりません。元の HEIC ファイルはそのまま残ります。
+
+### 何百枚もまとめて変換できますか？
+
+オンライン変換は 1 回 30 枚までです。何百枚・何千枚もある場合は、フォルダーごと変換できる Windows アプリ Offline Photo Converter をお使いください。
+
+## Offline Photo Converter (Windows)
+
+最初の 20 枚は無料。無制限版は買い切りで、サブスクリプションはありません。64 ビット版 Windows 10（1809 以降）・11 対応。
+https://jpgconverter.app/ja/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter — Windows 用 HEIC → JPG 変換アプリ
+
+> Windows 10・11 用の HEIC → JPG 変換アプリ。エクスプローラーで右クリックして変換、フォルダーごと一括変換、撮影日時を保持。完全オフライン。最初の 20 枚は無料。
+
+Language: 日本語 (ja) · Canonical page: https://jpgconverter.app/ja/windows-app
+English version: https://jpgconverter.app/windows-app
+
+iPhone の写真を右クリックひとつで JPG に。フォルダーごと何千枚でも、撮影日時を残したまま、インターネットなしで変換できます。
+
+## できること
+
+- エクスプローラーで写真を選んで右クリックするだけで JPG に変換
+- フォルダーとサブフォルダーをまとめて、何千枚でも一括変換
+- 撮影日時・カメラ情報・写真の向きをそのまま保持
+- HEIC・HEIF・AVIF・WebP・PNG・TIFF・BMP・GIF・JPEG XL → JPG・PNG・WebP
+- 共有前に位置情報（GPS）を削除するオプション
+- 元のファイルは変更も削除もしません
+
+## 使い方
+
+1. Microsoft Store からインストールします（約 1 分）。
+2. 写真やフォルダーをウィンドウにドロップするか、エクスプローラーで右クリックします。
+3.「変換」を押せば完了。JPG は元の写真の横（または選んだフォルダー）に保存されます。
+
+## 料金
+
+最初の 20 枚は無料です。それ以上は、アプリ内から無制限版を購入できます（買い切り・サブスクリプションなし）。Microsoft Store 版の価格は、お住まいの国の通貨で Store に表示されます。
+
+## 日本語に対応
+
+アプリは Windows の表示言語に合わせて自動で日本語になります。言語の設定は必要ありません。英語・スペイン語・ドイツ語・フランス語・中国語・韓国語など 13 言語に対応しています。
+
+## よくある質問
+
+### インターネット接続は必要ですか？
+
+変換はすべてパソコン内で行うため、インターネットは不要です。無制限版を購入するときだけ一度接続が必要です。
+
+### HEVC 拡張機能は必要ですか？
+
+いいえ。HEIC の読み込みに必要な機能はアプリに含まれているので、Microsoft Store の拡張機能を入れる必要はありません。
+
+### 対応している Windows は？
+
+64 ビット版の Windows 10（バージョン 1809 以降）と Windows 11 です。
+
+### 支払い方法は？
+
+Microsoft Store 版は、アプリ内の「無制限にする」ボタンから Microsoft アカウントで購入できます（米国価格 9.99 ドル）。直接ダウンロード版は Gumroad で購入し、ライセンスキーを入力します（最大 3 台）。
+
+## Offline Photo Converter (Windows)
+
+最初の 20 枚は無料。無制限版は買い切りで、サブスクリプションはありません。64 ビット版 Windows 10（1809 以降）・11 対応。
+https://jpgconverter.app/ja/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Convertir HEIC a JPG gratis y en privado
+
+> Convierte fotos HEIC del iPhone a JPG gratis, directamente en tu navegador. Sin subir archivos, sin registro, sin marca de agua y sin límite diario.
+
+Language: Español (es) · Canonical page: https://jpgconverter.app/es/
+English version: https://jpgconverter.app/heic-to-jpg
+
+Arrastra tus fotos HEIC del iPhone y obtén JPG en segundos. La conversión ocurre en tu propio dispositivo, así que no se sube nada.
+
+## Un conversor HEIC que nunca ve tus fotos
+
+La mayoría de los conversores en línea suben tus fotos a un servidor, las convierten allí y te las devuelven. Este no. Cuando arrastras una foto al recuadro, tu propio navegador lee el archivo HEIC y lo guarda como un nuevo JPG. No se sube nada, así que no hay que esperar y nada queda guardado en ningún sitio.
+
+Por eso tampoco hay cuenta, marca de agua ni límite diario. El único límite es de 30 imágenes por tanda, para que el navegador no se quede sin memoria. Cuando termines, agrega las siguientes.
+
+## ¿Qué es HEIC y por qué no se abre?
+
+HEIC (HEIF) es el formato de foto que el iPhone usa por defecto desde iOS 11. Ocupa más o menos la mitad que un JPG con la misma calidad. Pero muchos programas de Windows, formularios de sitios web y aplicaciones antiguas no lo abren. El JPG, en cambio, se abre en cualquier computadora, teléfono, sitio web o impresora. Más información: [cómo abrir archivos HEIC en Windows](https://jpgconverter.app/es/open-heic-files-on-windows).
+
+## Carpetas completas y fecha de captura
+
+Para proteger tu privacidad, el conversor en línea elimina datos de la foto como la fecha de captura y la ubicación. Si tienes cientos de fotos, carpetas enteras o quieres conservar la fecha, usa nuestra app para Windows [Offline Photo Converter](https://jpgconverter.app/es/windows-app): basta con hacer clic derecho en el Explorador de archivos. Las primeras 20 fotos son gratis.
+
+## Preguntas frecuentes
+
+### ¿De verdad es gratis?
+
+Sí. No hay pago, cuenta, marca de agua ni límite diario. Puedes convertir hasta 30 imágenes por tanda, tantas veces como quieras.
+
+### ¿Se suben mis fotos a un servidor?
+
+No. La página se carga una vez y después tu navegador hace todo el trabajo. Incluso puedes desconectarte de internet después de cargarla.
+
+### ¿Se pierde calidad al convertir?
+
+Con la calidad Alta, que viene por defecto, no se nota la diferencia. El JPG suele pesar más que el HEIC porque HEIC comprime mejor.
+
+### ¿Funciona en iPhone, Android y Mac?
+
+Sí, en versiones actuales de Chrome, Edge, Safari y Firefox en Windows, macOS, Android e iOS.
+
+### ¿Cómo hago que el iPhone guarde las fotos en JPG?
+
+En Ajustes > Cámara > Formatos, elige "Más compatible". Las fotos nuevas se guardarán en JPG, aunque ocuparán más espacio.
+
+## Offline Photo Converter (Windows)
+
+Tus primeras 20 fotos son gratis. La versión ilimitada es un pago único, sin suscripción. Windows 10 (1809 o posterior) y 11 de 64 bits.
+https://jpgconverter.app/es/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Cómo abrir archivos HEIC en Windows: qué son y 4 soluciones
+
+> Qué es un archivo HEIC y cómo abrirlo en Windows 10 y 11. Cuatro formas: conversor en línea gratis, extensiones, un ajuste del iPhone o una app con clic derecho.
+
+Language: Español (es) · Canonical page: https://jpgconverter.app/es/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+¿Te llegaron fotos del iPhone como ".HEIC" y Windows no las abre? Pasa muchísimo. Aquí te explicamos qué es HEIC y cómo ver o convertir esas fotos a JPG en Windows.
+
+**Respuesta rápida:** Para unas pocas fotos, lo más rápido es el [conversor gratuito de HEIC a JPG](https://jpgconverter.app/es/). Para que el iPhone envíe JPG a partir de ahora: Ajustes > Fotos > Transferir a Mac o PC > Automático. Para muchas fotos o carpetas enteras, usa una app para Windows con conversión por clic derecho.
+
+## ¿Qué es un archivo HEIC?
+
+HEIC (High Efficiency Image Container) es un archivo en formato de imagen HEIF. Desde iOS 11, el iPhone guarda las fotos así por defecto. Con la misma calidad, un HEIC ocupa más o menos la mitad que un JPG, lo que ahorra espacio en el iPhone. La extensión es ".heic" o ".heif".
+
+## Por qué Windows no abre los HEIC
+
+Las fotos HEIC están comprimidas con HEVC. Windows 10 y 11 a menudo no las muestran en la app Fotos hasta que instalas extensiones desde Microsoft Store. Además, muchos formularios web y programas de imagen antiguos no admiten HEIC.
+
+## 4 formas de abrir o convertir HEIC en Windows
+
+**1. Conversor en línea gratis (para unas pocas fotos)**
+Arrastra las fotos al [conversor de HEIC a JPG](https://jpgconverter.app/es/). La conversión ocurre en tu navegador y no se sube nada.
+
+**2. Instalar extensiones en Windows**
+Con "Extensiones de imagen HEIF" (HEIF Image Extensions) y las "Extensiones de vídeo HEVC" de pago (HEVC Video Extensions) de Microsoft Store, la app Fotos puede mostrar HEIC. Pero los archivos siguen siendo HEIC: para sitios web y formularios tendrás que convertirlos igualmente.
+
+**3. Hacer que el iPhone envíe JPG**
+En Ajustes > Fotos > Transferir a Mac o PC, elige "Automático". Al pasar las fotos por cable, el iPhone las convertirá a JPG. Para las fotos nuevas: Ajustes > Cámara > Formatos > "Más compatible".
+
+**4. Una app con conversión por clic derecho (para muchas fotos)**
+Con [Offline Photo Converter](https://jpgconverter.app/es/windows-app) seleccionas fotos o carpetas en el Explorador de archivos y las conviertes a JPG con el clic derecho. Conserva la fecha de captura y no necesita internet ni la extensión HEVC. Las primeras 20 fotos son gratis.
+
+## Preguntas frecuentes
+
+### ¿HEIC es mejor que JPG?
+
+Con el mismo tamaño de archivo, HEIC tiene mejor calidad. Pero el JPG se abre casi en cualquier sitio, así que para compartir o subir fotos es la opción segura.
+
+### ¿Pierdo calidad al convertir HEIC a JPG?
+
+Con calidad alta no notarás la diferencia. Los HEIC originales se quedan como estaban.
+
+### ¿Puedo convertir cientos de fotos a la vez?
+
+El conversor en línea admite 30 por tanda. Para cientos o miles de fotos, la app Offline Photo Converter convierte carpetas enteras de una sola vez.
+
+## Offline Photo Converter (Windows)
+
+Tus primeras 20 fotos son gratis. La versión ilimitada es un pago único, sin suscripción. Windows 10 (1809 o posterior) y 11 de 64 bits.
+https://jpgconverter.app/es/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter: convierte HEIC a JPG en Windows
+
+> Conversor de HEIC a JPG para Windows 10 y 11: clic derecho en el Explorador, carpetas enteras de una vez, conserva la fecha de captura, sin conexión. Primeras 20 fotos gratis.
+
+Language: Español (es) · Canonical page: https://jpgconverter.app/es/windows-app
+English version: https://jpgconverter.app/windows-app
+
+Convierte las fotos del iPhone a JPG con un clic derecho. Carpetas enteras, miles de fotos, con su fecha de captura y sin internet.
+
+## Qué hace
+
+- Selecciona fotos en el Explorador de archivos y conviértelas a JPG con el clic derecho
+- Carpetas y subcarpetas completas de una vez, incluso miles de fotos
+- Conserva la fecha de captura, los datos de la cámara y la orientación correcta
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG o WebP
+- Opción para quitar la ubicación (GPS) antes de compartir
+- Nunca modifica ni borra tus originales
+
+## Cómo funciona
+
+1. Instálala desde Microsoft Store (tarda un minuto).
+2. Arrastra fotos o carpetas a la ventana, o haz clic derecho en el Explorador de archivos.
+3. Pulsa Convertir. Los JPG se guardan junto a los originales o en la carpeta que elijas.
+
+## Precio
+
+Las primeras 20 fotos son gratis. Después puedes comprar la versión ilimitada desde la propia app: un solo pago, sin suscripción. Microsoft Store te muestra el precio en tu moneda.
+
+## En español
+
+La app aparece en español automáticamente si Windows está en español. No tienes que configurar nada. En total, la app habla 13 idiomas.
+
+## Preguntas frecuentes
+
+### ¿Necesito conexión a internet?
+
+No. La conversión ocurre por completo en tu PC. Solo necesitas conectarte una vez para comprar la versión ilimitada.
+
+### ¿Necesito la extensión HEVC?
+
+No. Todo lo necesario para leer HEIC viene dentro de la app; no hace falta instalar extensiones de Microsoft Store.
+
+### ¿Con qué versiones de Windows funciona?
+
+Windows 10 de 64 bits (versión 1809 o posterior) y Windows 11.
+
+### ¿Cómo se paga?
+
+En la versión de Microsoft Store compras la versión ilimitada con tu cuenta Microsoft desde la app (precio en EE. UU.: 9,99 USD). En la descarga directa compras en Gumroad e introduces la clave de licencia (hasta 3 PC).
+
+## Offline Photo Converter (Windows)
+
+Tus primeras 20 fotos son gratis. La versión ilimitada es un pago único, sin suscripción. Windows 10 (1809 o posterior) y 11 de 64 bits.
+https://jpgconverter.app/es/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC in JPG umwandeln – kostenlos und privat
+
+> iPhone-Fotos von HEIC in JPG umwandeln, kostenlos und direkt im Browser. Keine Uploads, keine Anmeldung, kein Wasserzeichen, kein Tageslimit.
+
+Language: Deutsch (de) · Canonical page: https://jpgconverter.app/de/
+English version: https://jpgconverter.app/heic-to-jpg
+
+iPhone-HEIC-Fotos hineinziehen und in Sekunden JPGs erhalten. Die Umwandlung passiert auf Ihrem eigenen Gerät, es wird nichts hochgeladen.
+
+## Ein HEIC-Konverter, der Ihre Fotos nie sieht
+
+Die meisten Online-Konverter laden Ihre Fotos auf einen Server, wandeln sie dort um und schicken sie zurück. Dieser nicht. Wenn Sie ein Foto auf das Feld ziehen, liest Ihr eigener Browser die HEIC-Datei und speichert sie als neues JPG. Es wird nichts hochgeladen, also gibt es nichts zu warten und nichts wird irgendwo gespeichert.
+
+Deshalb gibt es auch kein Konto, kein Wasserzeichen und kein Tageslimit. Die einzige Grenze sind 30 Bilder pro Durchgang, damit Ihrem Browser nicht der Speicher ausgeht. Danach einfach die nächsten hinzufügen.
+
+## Was ist HEIC – und warum öffnet es sich nicht?
+
+HEIC (HEIF) ist das Fotoformat, das das iPhone seit iOS 11 standardmäßig nutzt. Es braucht bei gleicher Qualität etwa halb so viel Speicher wie JPG. Viele Windows-Programme, Upload-Formulare auf Websites und ältere Software können HEIC aber nicht öffnen. JPG dagegen öffnet sich auf jedem Computer, Handy, jeder Website und jedem Drucker. Mehr dazu: [HEIC-Dateien unter Windows öffnen](https://jpgconverter.app/de/open-heic-files-on-windows).
+
+## Ganze Ordner umwandeln und das Aufnahmedatum behalten
+
+Zum Schutz Ihrer Privatsphäre entfernt der Online-Konverter Fotodaten wie Aufnahmedatum und Standort. Für Hunderte Fotos, ganze Ordner oder wenn das Aufnahmedatum erhalten bleiben soll, gibt es unsere Windows-App [Offline Photo Converter](https://jpgconverter.app/de/windows-app): Rechtsklick im Explorer genügt. Die ersten 20 Fotos sind gratis.
+
+## Häufige Fragen
+
+### Ist der Konverter wirklich kostenlos?
+
+Ja. Keine Gebühr, kein Konto, kein Wasserzeichen und kein Tageslimit. Sie können bis zu 30 Bilder pro Durchgang umwandeln, so oft Sie möchten.
+
+### Werden meine Fotos auf einen Server hochgeladen?
+
+Nein. Die Seite lädt einmal, danach erledigt Ihr Browser die ganze Arbeit. Sie können nach dem Laden sogar die Internetverbindung trennen.
+
+### Verliert das Foto beim Umwandeln an Qualität?
+
+Mit der Voreinstellung „Hoch“ sehen Sie praktisch keinen Unterschied. Das JPG ist meist größer als die HEIC-Datei, weil HEIC besser komprimiert.
+
+### Funktioniert das auch auf iPhone, Android und Mac?
+
+Ja, in aktuellen Versionen von Chrome, Edge, Safari und Firefox unter Windows, macOS, Android und iOS.
+
+### Wie speichert mein iPhone Fotos gleich als JPG?
+
+Unter Einstellungen > Kamera > Formate „Maximale Kompatibilität“ wählen. Neue Fotos werden dann als JPG gespeichert, belegen aber mehr Speicher.
+
+## Offline Photo Converter (Windows)
+
+Die ersten 20 Fotos sind gratis. „Unbegrenzt“ ist ein Einmalkauf ohne Abo. 64-Bit-Windows 10 (ab 1809) und 11.
+https://jpgconverter.app/de/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC-Datei unter Windows öffnen: Was HEIC ist und 4 Lösungen
+
+> Was ist eine HEIC-Datei und wie öffnet man sie unter Windows 10 und 11? 4 Wege: kostenloser Online-Konverter, Erweiterungen, iPhone-Einstellung oder Rechtsklick-App.
+
+Language: Deutsch (de) · Canonical page: https://jpgconverter.app/de/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+Fotos vom iPhone kommen als „.HEIC“ an und Windows öffnet sie nicht? Das passiert ständig. Hier erfahren Sie, was HEIC ist und wie Sie die Fotos unter Windows ansehen oder in JPG umwandeln.
+
+**Kurze Antwort:** Für ein paar Fotos geht es am schnellsten mit dem [kostenlosen HEIC-in-JPG-Konverter](https://jpgconverter.app/de/). Damit das iPhone künftig JPGs schickt: Einstellungen > Fotos > Auf Mac oder PC übertragen > Automatisch. Für viele Fotos oder ganze Ordner gibt es eine Windows-App mit Rechtsklick-Umwandlung.
+
+## Was ist eine HEIC-Datei?
+
+HEIC (High Efficiency Image Container) ist eine Datei im Bildformat HEIF. Seit iOS 11 speichert das iPhone Fotos standardmäßig so. Bei gleicher Qualität ist eine HEIC-Datei etwa halb so groß wie ein JPG, das spart Speicherplatz auf dem iPhone. Die Dateiendung ist „.heic“ oder „.heif“.
+
+## Warum Windows HEIC nicht öffnet
+
+HEIC-Fotos sind mit dem Verfahren HEVC komprimiert. Windows 10 und 11 zeigen sie in der Fotos-App oft erst an, wenn Erweiterungen aus dem Microsoft Store installiert sind. Viele Upload-Formulare im Web und ältere Bildprogramme unterstützen HEIC gar nicht.
+
+## 4 Wege, HEIC unter Windows zu öffnen oder umzuwandeln
+
+**1. Kostenloser Online-Konverter (für ein paar Fotos)**
+Fotos einfach auf den [HEIC-in-JPG-Konverter](https://jpgconverter.app/de/) ziehen. Die Umwandlung läuft im Browser, nichts wird hochgeladen.
+
+**2. Erweiterungen für Windows installieren**
+Mit „HEIF-Bilderweiterungen“ (HEIF Image Extensions) und den kostenpflichtigen „HEVC-Videoerweiterungen“ (HEVC Video Extensions) aus dem Microsoft Store zeigt die Fotos-App HEIC an. Die Dateien bleiben aber HEIC – für Websites und Formulare müssen Sie sie trotzdem umwandeln.
+
+**3. Das iPhone JPGs schicken lassen**
+Unter Einstellungen > Fotos > Auf Mac oder PC übertragen „Automatisch“ wählen. Beim Übertragen per Kabel wandelt das iPhone die Fotos dann in JPG um. Für neue Fotos: Einstellungen > Kamera > Formate > „Maximale Kompatibilität“.
+
+**4. Eine App mit Rechtsklick-Umwandlung (für viele Fotos)**
+Mit [Offline Photo Converter](https://jpgconverter.app/de/windows-app) markieren Sie Fotos oder Ordner im Explorer und wandeln sie per Rechtsklick in JPG um. Das Aufnahmedatum bleibt erhalten, und Sie brauchen weder Internet noch HEVC-Erweiterung. Die ersten 20 Fotos sind gratis.
+
+## Häufige Fragen
+
+### Ist HEIC besser als JPG?
+
+Bei gleicher Dateigröße hat HEIC die bessere Qualität. JPG öffnet sich aber fast überall – zum Teilen oder Hochladen ist JPG die sichere Wahl.
+
+### Verliere ich beim Umwandeln von HEIC in JPG Qualität?
+
+Bei hoher Qualitätsstufe sehen Sie praktisch keinen Unterschied. Die HEIC-Originale bleiben unverändert erhalten.
+
+### Kann ich Hunderte Fotos auf einmal umwandeln?
+
+Der Online-Konverter schafft 30 pro Durchgang. Für Hunderte oder Tausende Fotos wandelt die Windows-App Offline Photo Converter ganze Ordner in einem Schritt um.
+
+## Offline Photo Converter (Windows)
+
+Die ersten 20 Fotos sind gratis. „Unbegrenzt“ ist ein Einmalkauf ohne Abo. 64-Bit-Windows 10 (ab 1809) und 11.
+https://jpgconverter.app/de/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter – HEIC in JPG umwandeln unter Windows
+
+> HEIC-in-JPG-Konverter für Windows 10 und 11: Rechtsklick im Explorer, ganze Ordner auf einmal, behält das Aufnahmedatum, komplett offline. Die ersten 20 Fotos gratis.
+
+Language: Deutsch (de) · Canonical page: https://jpgconverter.app/de/windows-app
+English version: https://jpgconverter.app/windows-app
+
+iPhone-Fotos per Rechtsklick in JPG umwandeln. Ganze Ordner, Tausende Fotos, mit Aufnahmedatum – ohne Internet.
+
+## Was die App kann
+
+- Fotos im Explorer markieren und per Rechtsklick in JPG umwandeln
+- Ganze Ordner mit Unterordnern auf einmal, auch Tausende Fotos
+- Behält Aufnahmedatum, Kameradaten und die richtige Ausrichtung
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG oder WebP
+- Optional den Standort (GPS) vor dem Teilen entfernen
+- Ihre Originale werden nie verändert oder gelöscht
+
+## So funktioniert es
+
+1. Aus dem Microsoft Store installieren (etwa eine Minute).
+2. Fotos oder Ordner ins Fenster ziehen – oder im Explorer rechtsklicken.
+3. Auf „Umwandeln“ klicken. Die JPGs landen neben den Originalen oder in einem Ordner Ihrer Wahl.
+
+## Preis
+
+Die ersten 20 Fotos sind gratis. Danach können Sie „Unbegrenzt“ direkt in der App kaufen – einmal zahlen, kein Abo. Im Microsoft Store sehen Sie den Preis in Ihrer Währung.
+
+## Auf Deutsch
+
+Die App erscheint automatisch auf Deutsch, wenn Windows auf Deutsch eingestellt ist. Sie müssen nichts einstellen. Insgesamt spricht die App 13 Sprachen.
+
+## Häufige Fragen
+
+### Brauche ich eine Internetverbindung?
+
+Nein. Die Umwandlung passiert komplett auf Ihrem PC. Nur zum Kauf von „Unbegrenzt“ ist einmal eine Verbindung nötig.
+
+### Brauche ich die HEVC-Erweiterung?
+
+Nein. Alles, was zum Lesen von HEIC nötig ist, steckt in der App. Sie müssen keine Erweiterung aus dem Microsoft Store installieren.
+
+### Welche Windows-Versionen werden unterstützt?
+
+64-Bit-Windows 10 (ab Version 1809) und Windows 11.
+
+### Wie bezahle ich?
+
+In der Microsoft-Store-Version kaufen Sie „Unbegrenzt“ mit Ihrem Microsoft-Konto direkt in der App (US-Preis 9,99 $). Für den direkten Download kaufen Sie bei Gumroad und geben den Lizenzschlüssel ein (bis zu 3 PCs).
+
+## Offline Photo Converter (Windows)
+
+Die ersten 20 Fotos sind gratis. „Unbegrenzt“ ist ein Einmalkauf ohne Abo. 64-Bit-Windows 10 (ab 1809) und 11.
+https://jpgconverter.app/de/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Convertir HEIC en JPG, gratuit et privé
+
+> Convertissez les photos HEIC de l'iPhone en JPG gratuitement, directement dans votre navigateur. Aucun envoi, sans inscription, sans filigrane, sans limite par jour.
+
+Language: Français (fr) · Canonical page: https://jpgconverter.app/fr/
+English version: https://jpgconverter.app/heic-to-jpg
+
+Déposez vos photos HEIC d'iPhone et obtenez des JPG en quelques secondes. La conversion se fait sur votre appareil : rien n'est envoyé.
+
+## Un convertisseur HEIC qui ne voit jamais vos photos
+
+La plupart des convertisseurs en ligne envoient vos photos sur un serveur, les convertissent là-bas puis vous les renvoient. Pas celui-ci. Quand vous déposez une photo dans la zone, c'est votre navigateur qui lit le fichier HEIC et l'enregistre en JPG. Rien n'est envoyé : pas d'attente, et rien n'est stocké nulle part.
+
+Du coup, pas de compte, pas de filigrane et pas de limite par jour. La seule limite est de 30 images par passage, pour que votre navigateur ne manque pas de mémoire. Une fois le passage terminé, ajoutez les suivantes.
+
+## Qu'est-ce que le HEIC, et pourquoi il ne s'ouvre pas ?
+
+Le HEIC (HEIF) est le format photo utilisé par défaut par l'iPhone depuis iOS 11. À qualité égale, il prend environ deux fois moins de place qu'un JPG. Mais beaucoup de logiciels Windows, de formulaires en ligne et de programmes anciens ne savent pas l'ouvrir. Le JPG, lui, s'ouvre sur n'importe quel ordinateur, téléphone, site web ou imprimante. En savoir plus : [ouvrir un fichier HEIC sous Windows](https://jpgconverter.app/fr/open-heic-files-on-windows).
+
+## Des dossiers entiers, avec la date de prise de vue
+
+Pour protéger votre vie privée, le convertisseur en ligne supprime les infos de la photo comme la date de prise de vue et la position. Pour des centaines de photos, des dossiers entiers ou pour garder la date, utilisez notre application Windows [Offline Photo Converter](https://jpgconverter.app/fr/windows-app) : un clic droit dans l'Explorateur de fichiers suffit. Les 20 premières photos sont gratuites.
+
+## Questions fréquentes
+
+### Est-ce vraiment gratuit ?
+
+Oui. Pas de frais, pas de compte, pas de filigrane et pas de limite par jour. Vous pouvez convertir jusqu'à 30 images par passage, autant de fois que vous voulez.
+
+### Mes photos sont-elles envoyées sur un serveur ?
+
+Non. La page se charge une fois, puis votre navigateur fait tout le travail. Vous pouvez même vous déconnecter d'Internet une fois la page chargée.
+
+### La conversion fait-elle perdre de la qualité ?
+
+Avec la qualité Haute, réglée par défaut, la différence ne se voit pas. Le JPG est souvent plus lourd que le HEIC, car le HEIC compresse mieux.
+
+### Ça marche sur iPhone, Android et Mac ?
+
+Oui, dans les versions récentes de Chrome, Edge, Safari et Firefox sous Windows, macOS, Android et iOS.
+
+### Comment faire pour que l'iPhone enregistre en JPG ?
+
+Dans Réglages > Appareil photo > Formats, choisissez « Le plus compatible ». Les nouvelles photos seront en JPG, mais prendront plus de place.
+
+## Offline Photo Converter (Windows)
+
+Vos 20 premières photos sont gratuites. L'illimité s'achète une seule fois, sans abonnement. Windows 10 (1809 ou plus récent) et 11, 64 bits.
+https://jpgconverter.app/fr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Ouvrir un fichier HEIC sous Windows : ce qu'est le HEIC et 4 solutions
+
+> Qu'est-ce qu'un fichier HEIC et comment l'ouvrir sous Windows 10 et 11 ? 4 solutions : convertisseur en ligne gratuit, extensions, réglage de l'iPhone ou application par clic droit.
+
+Language: Français (fr) · Canonical page: https://jpgconverter.app/fr/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+Des photos d'iPhone arrivent en « .HEIC » et Windows ne les ouvre pas ? C'est très courant. Voici ce qu'est le HEIC, et comment voir ces photos ou les convertir en JPG sous Windows.
+
+**Réponse rapide:** Pour quelques photos, le plus rapide est le [convertisseur HEIC en JPG gratuit](https://jpgconverter.app/fr/). Pour que l'iPhone envoie désormais des JPG : Réglages > Photos > Transférer sur Mac ou PC > Automatique. Pour beaucoup de photos ou des dossiers entiers, utilisez une application Windows avec conversion par clic droit.
+
+## Qu'est-ce qu'un fichier HEIC ?
+
+Le HEIC (High Efficiency Image Container) est un fichier au format d'image HEIF. Depuis iOS 11, l'iPhone enregistre ses photos ainsi par défaut. À qualité égale, un HEIC pèse environ deux fois moins qu'un JPG, ce qui libère de la place sur l'iPhone. L'extension est « .heic » ou « .heif ».
+
+## Pourquoi Windows n'ouvre pas les HEIC
+
+Les photos HEIC sont compressées en HEVC. Sous Windows 10 et 11, l'application Photos ne les affiche souvent qu'après l'installation d'extensions depuis le Microsoft Store. Et beaucoup de formulaires en ligne et de logiciels photo anciens ne prennent pas du tout le HEIC en charge.
+
+## 4 façons d'ouvrir ou de convertir un HEIC sous Windows
+
+**1. Le convertisseur en ligne gratuit (pour quelques photos)**
+Déposez les photos sur le [convertisseur HEIC en JPG](https://jpgconverter.app/fr/). La conversion se fait dans votre navigateur, rien n'est envoyé.
+
+**2. Installer des extensions Windows**
+Avec les « Extensions d'image HEIF » (HEIF Image Extensions) et les « Extensions vidéo HEVC » payantes (HEVC Video Extensions) du Microsoft Store, l'application Photos peut afficher les HEIC. Mais les fichiers restent en HEIC : pour un site web ou un formulaire, il faudra quand même les convertir.
+
+**3. Faire envoyer des JPG par l'iPhone**
+Dans Réglages > Photos > Transférer sur Mac ou PC, choisissez « Automatique ». En transférant les photos par câble, l'iPhone les convertira en JPG. Pour les nouvelles photos : Réglages > Appareil photo > Formats > « Le plus compatible ».
+
+**4. Une application avec conversion par clic droit (pour beaucoup de photos)**
+Avec [Offline Photo Converter](https://jpgconverter.app/fr/windows-app), sélectionnez des photos ou des dossiers dans l'Explorateur de fichiers et convertissez-les en JPG par clic droit. La date de prise de vue est conservée, sans Internet ni extension HEVC. Les 20 premières photos sont gratuites.
+
+## Questions fréquentes
+
+### Le HEIC est-il meilleur que le JPG ?
+
+À taille de fichier égale, le HEIC offre une meilleure qualité. Mais le JPG s'ouvre presque partout : pour partager ou mettre en ligne, c'est le choix sûr.
+
+### Perd-on en qualité en convertissant un HEIC en JPG ?
+
+En qualité haute, la différence ne se voit pas. Les HEIC d'origine restent intacts.
+
+### Peut-on convertir des centaines de photos d'un coup ?
+
+Le convertisseur en ligne traite 30 photos par passage. Pour des centaines ou des milliers de photos, l'application Offline Photo Converter convertit des dossiers entiers en une seule fois.
+
+## Offline Photo Converter (Windows)
+
+Vos 20 premières photos sont gratuites. L'illimité s'achète une seule fois, sans abonnement. Windows 10 (1809 ou plus récent) et 11, 64 bits.
+https://jpgconverter.app/fr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter : convertissez HEIC en JPG sous Windows
+
+> Convertisseur HEIC en JPG pour Windows 10 et 11 : clic droit dans l'Explorateur, dossiers entiers d'un coup, garde la date de prise de vue, 100 % hors ligne. 20 premières photos gratuites.
+
+Language: Français (fr) · Canonical page: https://jpgconverter.app/fr/windows-app
+English version: https://jpgconverter.app/windows-app
+
+Convertissez les photos de l'iPhone en JPG d'un clic droit. Des dossiers entiers, des milliers de photos, avec leur date de prise de vue, sans Internet.
+
+## Ce qu'elle fait
+
+- Sélectionnez des photos dans l'Explorateur de fichiers et convertissez-les en JPG par clic droit
+- Des dossiers et sous-dossiers entiers d'un coup, même des milliers de photos
+- Garde la date de prise de vue, les infos de l'appareil et la bonne orientation
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG ou WebP
+- Option pour supprimer la position (GPS) avant de partager
+- Ne modifie et ne supprime jamais vos originaux
+
+## Comment ça marche
+
+1. Installez-la depuis le Microsoft Store (environ une minute).
+2. Déposez des photos ou des dossiers dans la fenêtre, ou faites un clic droit dans l'Explorateur de fichiers.
+3. Cliquez sur Convertir. Les JPG sont enregistrés à côté des originaux ou dans le dossier de votre choix.
+
+## Prix
+
+Les 20 premières photos sont gratuites. Ensuite, vous pouvez acheter l'illimité directement dans l'application : un seul paiement, sans abonnement. Le Microsoft Store affiche le prix dans votre devise.
+
+## En français
+
+L'application s'affiche automatiquement en français si Windows est en français. Rien à régler. Au total, elle parle 13 langues.
+
+## Questions fréquentes
+
+### Faut-il une connexion Internet ?
+
+Non. La conversion se fait entièrement sur votre PC. Une connexion n'est nécessaire qu'une fois, pour acheter l'illimité.
+
+### Faut-il l'extension HEVC ?
+
+Non. Tout ce qu'il faut pour lire le HEIC est inclus dans l'application ; aucune extension du Microsoft Store n'est nécessaire.
+
+### Quelles versions de Windows ?
+
+Windows 10 64 bits (version 1809 ou plus récente) et Windows 11.
+
+### Comment payer ?
+
+Dans la version Microsoft Store, achetez l'illimité avec votre compte Microsoft depuis l'application (prix aux États-Unis : 9,99 $). Pour le téléchargement direct, achetez sur Gumroad et saisissez la clé de licence (jusqu'à 3 PC).
+
+## Offline Photo Converter (Windows)
+
+Vos 20 premières photos sont gratuites. L'illimité s'achète une seule fois, sans abonnement. Windows 10 (1809 ou plus récent) et 11, 64 bits.
+https://jpgconverter.app/fr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC 转 JPG — 免费、私密
+
+> 免费把 iPhone 的 HEIC 照片转换为 JPG，直接在浏览器中完成。无需上传，无需注册，无水印，不限次数。
+
+Language: 简体中文 (zh-Hans) · Canonical page: https://jpgconverter.app/zh-hans/
+English version: https://jpgconverter.app/heic-to-jpg
+
+拖入 iPhone 的 HEIC 照片，几秒钟就能得到 JPG。转换在你自己的设备上完成，不会上传任何文件。
+
+## 一个看不到你照片的 HEIC 转换工具
+
+大多数在线转换工具会先把照片上传到服务器，在那里转换后再发回给你。这个工具不一样：你把照片拖进框里，由你自己的浏览器读取 HEIC 文件并另存为新的 JPG。没有上传，所以不用等待，也不会在任何地方留下照片。
+
+因此，这里没有账号、没有水印，也没有每日次数限制。唯一的限制是每批 30 张，以免浏览器内存不足。完成一批后，再添加下一批即可。
+
+## 什么是 HEIC？为什么打不开？
+
+HEIC（HEIF）是 iPhone 从 iOS 11 开始默认使用的照片格式。同样的画质，文件大小大约只有 JPG 的一半。但很多 Windows 程序、网站上传表单和旧软件都打不开它。JPG 则可以在任何电脑、手机、网站和打印机上打开。了解更多：[如何在 Windows 上打开 HEIC 文件](https://jpgconverter.app/zh-hans/open-heic-files-on-windows)。
+
+## 转换整个文件夹并保留拍摄日期
+
+为了保护隐私，在线转换会删除拍摄日期和位置等照片信息。如果你有几百张照片、需要转换整个文件夹，或想保留拍摄日期，请使用我们的 Windows 应用 [Offline Photo Converter](https://jpgconverter.app/zh-hans/windows-app)：在文件资源管理器中右键单击即可。前 20 张照片免费。
+
+## 常见问题
+
+### 真的免费吗？
+
+是的。不收费、不用注册、没有水印，也不限次数。每批最多 30 张，可以转换任意多批。
+
+### 我的照片会上传到服务器吗？
+
+不会。页面加载一次之后，所有工作都由你的浏览器完成。页面加载后，即使断开网络也能继续转换。
+
+### 转换会降低画质吗？
+
+使用默认的“高”质量，几乎看不出差别。由于 HEIC 的压缩率更高，JPG 文件通常会比 HEIC 大一些。
+
+### iPhone、安卓手机和 Mac 能用吗？
+
+可以。在 Windows、macOS、Android 和 iOS 上的新版 Chrome、Edge、Safari 和 Firefox 中都能使用。
+
+### 怎样让 iPhone 直接拍 JPG？
+
+在 iPhone 的“设置”>“相机”>“格式”中选择“兼容性最佳”。之后拍的照片会存成 JPG，但文件会更大。
+
+## Offline Photo Converter (Windows)
+
+前 20 张照片免费。无限版一次付费，无需订阅。支持 64 位 Windows 10（1809 及以上）和 Windows 11。
+https://jpgconverter.app/zh-hans/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC 文件怎么打开：HEIC 是什么，以及 Windows 上的 4 种方法
+
+> 什么是 HEIC 文件？在 Windows 10 和 11 上打开 HEIC 的 4 种方法：免费在线转换、安装扩展、更改 iPhone 设置，或用右键转换应用。
+
+Language: 简体中文 (zh-Hans) · Canonical page: https://jpgconverter.app/zh-hans/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+iPhone 发来的照片是“.HEIC”，Windows 却打不开？这很常见。下面介绍 HEIC 是什么，以及如何在 Windows 上查看这些照片或把它们转换为 JPG。
+
+**简要回答:** 只有几张照片时，最快的方法是用[免费的 HEIC 转 JPG 工具](https://jpgconverter.app/zh-hans/)。想让 iPhone 以后直接传 JPG：“设置”>“照片”>“传输到 Mac 或 PC”>“自动”。照片很多或要转换整个文件夹时，可以用支持右键转换的 Windows 应用。
+
+## 什么是 HEIC 文件？
+
+HEIC（High Efficiency Image Container）是 HEIF 图像格式的文件。从 iOS 11 开始，iPhone 默认用这种格式保存照片。同样的画质，HEIC 文件大约只有 JPG 的一半大，能节省 iPhone 的存储空间。文件扩展名是“.heic”或“.heif”。
+
+## 为什么 Windows 打不开 HEIC
+
+HEIC 照片使用 HEVC 编码压缩。在 Windows 10 和 11 上，往往要先从 Microsoft Store 安装扩展，“照片”应用才能显示它们。此外，很多网页上传表单和旧的图片软件完全不支持 HEIC。
+
+## 在 Windows 上打开或转换 HEIC 的 4 种方法
+
+**1. 免费在线转换（适合几张照片）**
+把照片拖到 [HEIC 转 JPG 工具](https://jpgconverter.app/zh-hans/)即可。转换在浏览器中完成，不会上传任何文件。
+
+**2. 为 Windows 安装扩展**
+从 Microsoft Store 安装“HEIF 图像扩展”（HEIF Image Extensions）和付费的“HEVC 视频扩展”（HEVC Video Extensions）后，“照片”应用就能显示 HEIC。不过文件仍然是 HEIC，要上传到网站或表单还是需要转换。
+
+**3. 让 iPhone 直接传 JPG**
+在“设置”>“照片”>“传输到 Mac 或 PC”中选择“自动”。用数据线传照片到电脑时，iPhone 会自动转换为 JPG。想让以后拍的照片直接是 JPG：“设置”>“相机”>“格式”>“兼容性最佳”。
+
+**4. 用右键转换应用（适合大量照片）**
+安装 [Offline Photo Converter](https://jpgconverter.app/zh-hans/windows-app) 后，在文件资源管理器中选中照片或文件夹，右键单击即可转换为 JPG。拍摄日期会保留，不需要网络，也不需要 HEVC 扩展。前 20 张照片免费。
+
+## 常见问题
+
+### HEIC 和 JPG 哪个画质更好？
+
+文件大小相同时，HEIC 的画质更好。但 JPG 几乎在任何地方都能打开，分享或上传照片时选择 JPG 更稳妥。
+
+### HEIC 转成 JPG 会损失画质吗？
+
+用高质量转换，几乎看不出差别。原来的 HEIC 文件会原样保留。
+
+### 可以一次转换几百张照片吗？
+
+在线转换每批最多 30 张。如果有几百甚至几千张照片，Windows 应用 Offline Photo Converter 可以一次转换整个文件夹。
+
+## Offline Photo Converter (Windows)
+
+前 20 张照片免费。无限版一次付费，无需订阅。支持 64 位 Windows 10（1809 及以上）和 Windows 11。
+https://jpgconverter.app/zh-hans/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter — 在 Windows 上把 HEIC 转换为 JPG
+
+> 适用于 Windows 10 和 11 的 HEIC 转 JPG 工具：在文件资源管理器中右键转换，一次转换整个文件夹，保留拍摄日期，完全离线。前 20 张照片免费。
+
+Language: 简体中文 (zh-Hans) · Canonical page: https://jpgconverter.app/zh-hans/windows-app
+English version: https://jpgconverter.app/windows-app
+
+右键一点，就把 iPhone 照片转换为 JPG。整个文件夹、几千张照片，保留拍摄日期，无需联网。
+
+## 功能
+
+- 在文件资源管理器中选中照片，右键单击即可转换为 JPG
+- 一次转换整个文件夹和子文件夹，几千张照片也没问题
+- 保留拍摄日期、相机信息和正确的方向
+- HEIC、HEIF、AVIF、WebP、PNG、TIFF、BMP、GIF、JPEG XL → JPG、PNG 或 WebP
+- 分享前可以选择删除位置信息（GPS）
+- 绝不修改或删除你的原始文件
+
+## 使用方法
+
+1. 从 Microsoft Store 安装（大约一分钟）。
+2. 把照片或文件夹拖到窗口中，或在文件资源管理器中右键单击。
+3. 点击“转换”。JPG 会保存在原照片旁边，或你选择的文件夹中。
+
+## 价格
+
+前 20 张照片免费。之后可以在应用内购买无限版：一次付费，无需订阅。Microsoft Store 会以你所在地区的货币显示价格。
+
+## 中文界面
+
+如果 Windows 的显示语言是中文，应用会自动显示中文界面，无需任何设置。应用共支持 13 种语言。
+
+## 常见问题
+
+### 需要联网吗？
+
+不需要。转换完全在你的电脑上完成。只有购买无限版时需要联网一次。
+
+### 需要安装 HEVC 扩展吗？
+
+不需要。读取 HEIC 所需的一切都已包含在应用中，无需从 Microsoft Store 安装任何扩展。
+
+### 支持哪些 Windows 版本？
+
+64 位 Windows 10（版本 1809 及以上）和 Windows 11。
+
+### 怎么付款？
+
+Microsoft Store 版：在应用内用 Microsoft 帐户购买无限版（美国价格 9.99 美元）。直接下载版：在 Gumroad 购买后输入许可证密钥（最多 3 台电脑）。
+
+## Offline Photo Converter (Windows)
+
+前 20 张照片免费。无限版一次付费，无需订阅。支持 64 位 Windows 10（1809 及以上）和 Windows 11。
+https://jpgconverter.app/zh-hans/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC 轉 JPG — 免費又安全
+
+> 免費把 iPhone 的 HEIC 相片轉換為 JPG，直接在瀏覽器中完成。免上傳、免註冊、無浮水印、不限次數。
+
+Language: 繁體中文 (zh-Hant) · Canonical page: https://jpgconverter.app/zh-hant/
+English version: https://jpgconverter.app/heic-to-jpg
+
+拖入 iPhone 的 HEIC 相片，幾秒鐘就能得到 JPG。轉換在你自己的裝置上完成，不會上傳任何檔案。
+
+## 一個看不到你相片的 HEIC 轉換工具
+
+大多數線上轉換工具會先把相片上傳到伺服器，在那裡轉換後再傳回給你。這個工具不一樣：你把相片拖進框內，由你自己的瀏覽器讀取 HEIC 檔案並另存為新的 JPG。沒有上傳，所以不必等待，也不會在任何地方留下相片。
+
+因此，這裡沒有帳號、沒有浮水印，也沒有每日次數限制。唯一的限制是每批 30 張，以免瀏覽器記憶體不足。完成一批後，再新增下一批即可。
+
+## 什麼是 HEIC？為什麼打不開？
+
+HEIC（HEIF）是 iPhone 從 iOS 11 開始預設使用的相片格式。同樣的畫質，檔案大小大約只有 JPG 的一半。但許多 Windows 程式、網站上傳表單和舊軟體都打不開它。JPG 則可以在任何電腦、手機、網站和印表機上開啟。了解更多：[如何在 Windows 上開啟 HEIC 檔案](https://jpgconverter.app/zh-hant/open-heic-files-on-windows)。
+
+## 轉換整個資料夾並保留拍攝日期
+
+為了保護隱私，線上轉換會移除拍攝日期和位置等相片資訊。如果你有數百張相片、需要轉換整個資料夾，或想保留拍攝日期，請使用我們的 Windows 應用程式 [Offline Photo Converter](https://jpgconverter.app/zh-hant/windows-app)：在檔案總管中按右鍵即可。前 20 張相片免費。
+
+## 常見問題
+
+### 真的免費嗎？
+
+是的。不收費、免註冊、沒有浮水印，也不限次數。每批最多 30 張，可以轉換任意多批。
+
+### 我的相片會上傳到伺服器嗎？
+
+不會。網頁載入一次之後，所有工作都由你的瀏覽器完成。網頁載入後，即使中斷網路也能繼續轉換。
+
+### 轉換會降低畫質嗎？
+
+使用預設的「高」品質，幾乎看不出差別。由於 HEIC 的壓縮率較高，JPG 檔案通常會比 HEIC 大一些。
+
+### iPhone、Android 手機和 Mac 能用嗎？
+
+可以。在 Windows、macOS、Android 和 iOS 上的新版 Chrome、Edge、Safari 和 Firefox 中都能使用。
+
+### 怎樣讓 iPhone 直接拍 JPG？
+
+在 iPhone 的「設定」>「相機」>「格式」中選擇「最相容」。之後拍的相片會存成 JPG，但檔案會比較大。
+
+## Offline Photo Converter (Windows)
+
+前 20 張相片免費。無限版一次付費，不必訂閱。支援 64 位元 Windows 10（1809 以上）和 Windows 11。
+https://jpgconverter.app/zh-hant/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC 檔案怎麼開：HEIC 是什麼，以及 Windows 上的 4 種方法
+
+> 什麼是 HEIC 檔案？在 Windows 10 和 11 上開啟 HEIC 的 4 種方法：免費線上轉換、安裝延伸模組、變更 iPhone 設定，或使用右鍵轉換應用程式。
+
+Language: 繁體中文 (zh-Hant) · Canonical page: https://jpgconverter.app/zh-hant/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+iPhone 傳來的相片是「.HEIC」，Windows 卻打不開？這很常見。以下說明 HEIC 是什麼，以及如何在 Windows 上檢視這些相片或把它們轉換為 JPG。
+
+**快速解答:** 只有幾張相片時，最快的方法是使用[免費的 HEIC 轉 JPG 工具](https://jpgconverter.app/zh-hant/)。想讓 iPhone 之後直接傳 JPG：「設定」>「照片」>「傳送到 Mac 或 PC」>「自動」。相片很多或要轉換整個資料夾時，可以使用支援右鍵轉換的 Windows 應用程式。
+
+## 什麼是 HEIC 檔案？
+
+HEIC（High Efficiency Image Container）是 HEIF 影像格式的檔案。從 iOS 11 開始，iPhone 預設用這種格式儲存相片。同樣的畫質，HEIC 檔案大約只有 JPG 的一半大，能節省 iPhone 的儲存空間。副檔名是「.heic」或「.heif」。
+
+## 為什麼 Windows 打不開 HEIC
+
+HEIC 相片使用 HEVC 編碼壓縮。在 Windows 10 和 11 上，常常要先從 Microsoft Store 安裝延伸模組，「相片」應用程式才能顯示它們。此外，許多網頁上傳表單和舊的影像軟體完全不支援 HEIC。
+
+## 在 Windows 上開啟或轉換 HEIC 的 4 種方法
+
+**1. 免費線上轉換（適合幾張相片）**
+把相片拖曳到 [HEIC 轉 JPG 工具](https://jpgconverter.app/zh-hant/)即可。轉換在瀏覽器中完成，不會上傳任何檔案。
+
+**2. 為 Windows 安裝延伸模組**
+從 Microsoft Store 安裝「HEIF 影像延伸模組」（HEIF Image Extensions）和付費的「HEVC 視訊延伸模組」（HEVC Video Extensions）後，「相片」應用程式就能顯示 HEIC。不過檔案仍然是 HEIC，要上傳到網站或表單還是需要轉換。
+
+**3. 讓 iPhone 直接傳 JPG**
+在「設定」>「照片」>「傳送到 Mac 或 PC」中選擇「自動」。用傳輸線把相片傳到電腦時，iPhone 會自動轉換為 JPG。想讓之後拍的相片直接是 JPG：「設定」>「相機」>「格式」>「最相容」。
+
+**4. 使用右鍵轉換應用程式（適合大量相片）**
+安裝 [Offline Photo Converter](https://jpgconverter.app/zh-hant/windows-app) 後，在檔案總管中選取相片或資料夾，按右鍵就能轉換為 JPG。拍攝日期會保留，不需要網路，也不需要 HEVC 延伸模組。前 20 張相片免費。
+
+## 常見問題
+
+### HEIC 和 JPG 哪個畫質比較好？
+
+檔案大小相同時，HEIC 的畫質比較好。但 JPG 幾乎在任何地方都能開啟，分享或上傳相片時選擇 JPG 比較保險。
+
+### HEIC 轉成 JPG 會損失畫質嗎？
+
+用高品質轉換，幾乎看不出差別。原本的 HEIC 檔案會原封不動保留。
+
+### 可以一次轉換數百張相片嗎？
+
+線上轉換每批最多 30 張。如果有數百甚至數千張相片，Windows 應用程式 Offline Photo Converter 可以一次轉換整個資料夾。
+
+## Offline Photo Converter (Windows)
+
+前 20 張相片免費。無限版一次付費，不必訂閱。支援 64 位元 Windows 10（1809 以上）和 Windows 11。
+https://jpgconverter.app/zh-hant/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter — 在 Windows 上把 HEIC 轉換為 JPG
+
+> 適用於 Windows 10 和 11 的 HEIC 轉 JPG 工具：在檔案總管中按右鍵轉換，一次轉換整個資料夾，保留拍攝日期，完全離線。前 20 張相片免費。
+
+Language: 繁體中文 (zh-Hant) · Canonical page: https://jpgconverter.app/zh-hant/windows-app
+English version: https://jpgconverter.app/windows-app
+
+按一下右鍵，就把 iPhone 相片轉換為 JPG。整個資料夾、數千張相片，保留拍攝日期，不必連網。
+
+## 功能
+
+- 在檔案總管中選取相片，按右鍵就能轉換為 JPG
+- 一次轉換整個資料夾和子資料夾，數千張相片也沒問題
+- 保留拍攝日期、相機資訊和正確的方向
+- HEIC、HEIF、AVIF、WebP、PNG、TIFF、BMP、GIF、JPEG XL → JPG、PNG 或 WebP
+- 分享前可以選擇移除位置資訊（GPS）
+- 絕不修改或刪除你的原始檔案
+
+## 使用方式
+
+1. 從 Microsoft Store 安裝（大約一分鐘）。
+2. 把相片或資料夾拖曳到視窗中，或在檔案總管中按右鍵。
+3. 按一下「轉換」。JPG 會儲存在原相片旁邊，或你選擇的資料夾中。
+
+## 價格
+
+前 20 張相片免費。之後可以在應用程式內購買無限版：一次付費，不必訂閱。Microsoft Store 會以你所在地區的貨幣顯示價格。
+
+## 中文介面
+
+如果 Windows 的顯示語言是繁體中文，應用程式會自動顯示繁體中文介面，不需要任何設定。應用程式共支援 13 種語言。
+
+## 常見問題
+
+### 需要連上網路嗎？
+
+不需要。轉換完全在你的電腦上完成。只有購買無限版時需要連網一次。
+
+### 需要安裝 HEVC 延伸模組嗎？
+
+不需要。讀取 HEIC 所需的一切都已包含在應用程式中，不必從 Microsoft Store 安裝任何延伸模組。
+
+### 支援哪些 Windows 版本？
+
+64 位元 Windows 10（版本 1809 以上）和 Windows 11。
+
+### 怎麼付款？
+
+Microsoft Store 版：在應用程式內用 Microsoft 帳戶購買無限版（美國售價 9.99 美元）。直接下載版：在 Gumroad 購買後輸入授權金鑰（最多 3 台電腦）。
+
+## Offline Photo Converter (Windows)
+
+前 20 張相片免費。無限版一次付費，不必訂閱。支援 64 位元 Windows 10（1809 以上）和 Windows 11。
+https://jpgconverter.app/zh-hant/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Converter HEIC para JPG, grátis e com privacidade
+
+> Converta fotos HEIC do iPhone para JPG grátis, direto no navegador. Sem upload, sem cadastro, sem marca d'água e sem limite diário.
+
+Language: Português (Brasil) (pt-BR) · Canonical page: https://jpgconverter.app/pt-br/
+English version: https://jpgconverter.app/heic-to-jpg
+
+Solte as fotos HEIC do iPhone e receba JPG em segundos. A conversão acontece no seu próprio aparelho, então nada é enviado.
+
+## Um conversor de HEIC que nunca vê suas fotos
+
+A maioria dos conversores on-line envia suas fotos para um servidor, converte lá e devolve para você. Este não. Quando você solta uma foto na caixa, o seu próprio navegador lê o arquivo HEIC e salva como um novo JPG. Nada é enviado, então não tem espera e nada fica guardado em lugar nenhum.
+
+Por isso também não tem conta, marca d'água nem limite diário. O único limite é de 30 imagens por rodada, para o navegador não ficar sem memória. Quando terminar, é só adicionar as próximas.
+
+## O que é HEIC e por que não abre?
+
+HEIC (HEIF) é o formato de foto que o iPhone usa por padrão desde o iOS 11. Com a mesma qualidade, ocupa mais ou menos metade do espaço de um JPG. Só que muitos programas do Windows, formulários de sites e softwares antigos não abrem HEIC. Já o JPG abre em qualquer computador, celular, site ou impressora. Saiba mais: [como abrir arquivos HEIC no Windows](https://jpgconverter.app/pt-br/open-heic-files-on-windows).
+
+## Pastas inteiras e a data da foto
+
+Para proteger sua privacidade, o conversor on-line remove dados da foto como a data e a localização. Se você tem centenas de fotos, pastas inteiras ou quer manter a data, use o nosso app para Windows [Offline Photo Converter](https://jpgconverter.app/pt-br/windows-app): basta clicar com o botão direito no Explorador de Arquivos. As primeiras 20 fotos são grátis.
+
+## Perguntas frequentes
+
+### É grátis mesmo?
+
+Sim. Sem pagamento, sem conta, sem marca d'água e sem limite diário. Você pode converter até 30 imagens por rodada, quantas vezes quiser.
+
+### Minhas fotos são enviadas para um servidor?
+
+Não. A página carrega uma vez e depois o seu navegador faz todo o trabalho. Dá até para desligar a internet depois que a página carregar.
+
+### A conversão perde qualidade?
+
+Com a qualidade Alta, que já vem selecionada, não dá para ver diferença. O JPG costuma ficar maior que o HEIC porque o HEIC comprime melhor.
+
+### Funciona no iPhone, no Android e no Mac?
+
+Sim, nas versões atuais do Chrome, Edge, Safari e Firefox no Windows, macOS, Android e iOS.
+
+### Como faço o iPhone salvar fotos em JPG?
+
+Em Ajustes > Câmera > Formatos, escolha "Mais Compatível". As fotos novas serão salvas em JPG, mas vão ocupar mais espaço.
+
+## Offline Photo Converter (Windows)
+
+As primeiras 20 fotos são grátis. O ilimitado é um pagamento único, sem assinatura. Windows 10 (1809 ou mais recente) e 11 de 64 bits.
+https://jpgconverter.app/pt-br/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Como abrir arquivo HEIC no Windows: o que é HEIC e 4 soluções
+
+> O que é um arquivo HEIC e como abrir no Windows 10 e 11. Quatro jeitos: conversor on-line grátis, extensões, um ajuste no iPhone ou um app com botão direito.
+
+Language: Português (Brasil) (pt-BR) · Canonical page: https://jpgconverter.app/pt-br/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+Chegaram fotos do iPhone como ".HEIC" e o Windows não abre? Isso é muito comum. Veja o que é HEIC e como ver essas fotos ou convertê-las para JPG no Windows.
+
+**Resposta rápida:** Para poucas fotos, o mais rápido é o [conversor grátis de HEIC para JPG](https://jpgconverter.app/pt-br/). Para o iPhone mandar JPG daqui para a frente: Ajustes > Fotos > Transferir para Mac ou PC > Automático. Para muitas fotos ou pastas inteiras, use um app para Windows com conversão pelo botão direito.
+
+## O que é um arquivo HEIC?
+
+HEIC (High Efficiency Image Container) é um arquivo no formato de imagem HEIF. Desde o iOS 11, o iPhone salva as fotos assim por padrão. Com a mesma qualidade, um HEIC ocupa mais ou menos metade de um JPG, o que economiza espaço no iPhone. A extensão é ".heic" ou ".heif".
+
+## Por que o Windows não abre HEIC
+
+As fotos HEIC são compactadas com HEVC. No Windows 10 e 11, o app Fotos muitas vezes só mostra essas fotos depois que você instala extensões da Microsoft Store. E muitos formulários de sites e programas de imagem antigos simplesmente não aceitam HEIC.
+
+## 4 jeitos de abrir ou converter HEIC no Windows
+
+**1. Conversor on-line grátis (para poucas fotos)**
+Solte as fotos no [conversor de HEIC para JPG](https://jpgconverter.app/pt-br/). A conversão acontece no navegador e nada é enviado.
+
+**2. Instalar extensões no Windows**
+Com as "Extensões de Imagem HEIF" (HEIF Image Extensions) e as "Extensões de Vídeo HEVC" pagas (HEVC Video Extensions) da Microsoft Store, o app Fotos consegue mostrar HEIC. Mas os arquivos continuam sendo HEIC: para sites e formulários, você ainda vai precisar converter.
+
+**3. Fazer o iPhone mandar JPG**
+Em Ajustes > Fotos > Transferir para Mac ou PC, escolha "Automático". Ao passar as fotos pelo cabo, o iPhone converte para JPG. Para as fotos novas: Ajustes > Câmera > Formatos > "Mais Compatível".
+
+**4. Um app com conversão pelo botão direito (para muitas fotos)**
+Com o [Offline Photo Converter](https://jpgconverter.app/pt-br/windows-app), você seleciona fotos ou pastas no Explorador de Arquivos e converte para JPG pelo botão direito. A data da foto é mantida, sem internet e sem extensão HEVC. As primeiras 20 fotos são grátis.
+
+## Perguntas frequentes
+
+### HEIC é melhor que JPG?
+
+Com o mesmo tamanho de arquivo, o HEIC tem mais qualidade. Mas o JPG abre em quase todo lugar, então para compartilhar ou enviar fotos ele é a escolha segura.
+
+### Converter HEIC para JPG perde qualidade?
+
+Na qualidade alta, não dá para ver diferença. Os HEIC originais continuam como estavam.
+
+### Dá para converter centenas de fotos de uma vez?
+
+O conversor on-line aceita 30 por rodada. Para centenas ou milhares de fotos, o app Offline Photo Converter converte pastas inteiras de uma vez só.
+
+## Offline Photo Converter (Windows)
+
+As primeiras 20 fotos são grátis. O ilimitado é um pagamento único, sem assinatura. Windows 10 (1809 ou mais recente) e 11 de 64 bits.
+https://jpgconverter.app/pt-br/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter: converta HEIC para JPG no Windows
+
+> Conversor de HEIC para JPG para Windows 10 e 11: botão direito no Explorador, pastas inteiras de uma vez, mantém a data da foto, 100% offline. 20 primeiras fotos grátis.
+
+Language: Português (Brasil) (pt-BR) · Canonical page: https://jpgconverter.app/pt-br/windows-app
+English version: https://jpgconverter.app/windows-app
+
+Converta as fotos do iPhone para JPG com o botão direito. Pastas inteiras, milhares de fotos, com a data original e sem internet.
+
+## O que ele faz
+
+- Selecione fotos no Explorador de Arquivos e converta para JPG pelo botão direito
+- Pastas e subpastas inteiras de uma vez, até milhares de fotos
+- Mantém a data da foto, os dados da câmera e a orientação correta
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG ou WebP
+- Opção para remover a localização (GPS) antes de compartilhar
+- Nunca altera nem apaga seus originais
+
+## Como funciona
+
+1. Instale pela Microsoft Store (leva um minuto).
+2. Solte fotos ou pastas na janela, ou clique com o botão direito no Explorador de Arquivos.
+3. Clique em Converter. Os JPG são salvos ao lado dos originais ou na pasta que você escolher.
+
+## Preço
+
+As primeiras 20 fotos são grátis. Depois, você pode comprar o ilimitado dentro do próprio app: um pagamento único, sem assinatura. A Microsoft Store mostra o preço na sua moeda.
+
+## Em português
+
+O app aparece em português automaticamente se o Windows estiver em português. Não precisa configurar nada. No total, o app fala 13 idiomas.
+
+## Perguntas frequentes
+
+### Preciso de internet?
+
+Não. A conversão acontece toda no seu PC. Você só precisa se conectar uma vez para comprar o ilimitado.
+
+### Preciso da extensão HEVC?
+
+Não. Tudo o que é preciso para ler HEIC já vem no app; não precisa instalar extensões da Microsoft Store.
+
+### Quais versões do Windows?
+
+Windows 10 de 64 bits (versão 1809 ou mais recente) e Windows 11.
+
+### Como eu pago?
+
+Na versão da Microsoft Store, você compra o ilimitado com sua conta Microsoft dentro do app (preço nos EUA: US$ 9,99). No download direto, você compra no Gumroad e digita a chave de licença (até 3 PCs).
+
+## Offline Photo Converter (Windows)
+
+As primeiras 20 fotos são grátis. O ilimitado é um pagamento único, sem assinatura. Windows 10 (1809 ou mais recente) e 11 de 64 bits.
+https://jpgconverter.app/pt-br/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Convertire HEIC in JPG, gratis e in privato
+
+> Converti le foto HEIC dell'iPhone in JPG gratis, direttamente nel browser. Nessun caricamento, nessuna registrazione, nessuna filigrana e nessun limite giornaliero.
+
+Language: Italiano (it) · Canonical page: https://jpgconverter.app/it/
+English version: https://jpgconverter.app/heic-to-jpg
+
+Trascina le foto HEIC dell'iPhone e ottieni i JPG in pochi secondi. La conversione avviene sul tuo dispositivo, quindi non viene caricato nulla.
+
+## Un convertitore HEIC che non vede mai le tue foto
+
+La maggior parte dei convertitori online carica le foto su un server, le converte lì e poi te le rimanda. Questo no. Quando trascini una foto nel riquadro, è il tuo browser a leggere il file HEIC e a salvarlo come nuovo JPG. Non viene caricato nulla: niente attese e nessuna copia salvata da qualche parte.
+
+Per questo non servono account, non ci sono filigrane né limiti giornalieri. L'unico limite è di 30 immagini per giro, perché il browser non resti senza memoria. Finito un giro, aggiungi le successive.
+
+## Che cos'è l'HEIC e perché non si apre?
+
+L'HEIC (HEIF) è il formato che l'iPhone usa per le foto da iOS 11. A parità di qualità occupa circa la metà di un JPG. Però molti programmi Windows, moduli dei siti web e software meno recenti non lo aprono. Il JPG invece si apre su qualsiasi computer, telefono, sito o stampante. Per saperne di più: [come aprire i file HEIC su Windows](https://jpgconverter.app/it/open-heic-files-on-windows).
+
+## Intere cartelle, con la data di scatto
+
+Per proteggere la tua privacy, il convertitore online rimuove dati come la data di scatto e la posizione. Se hai centinaia di foto, intere cartelle o vuoi conservare la data, usa la nostra app per Windows [Offline Photo Converter](https://jpgconverter.app/it/windows-app): basta un clic destro in Esplora file. Le prime 20 foto sono gratis.
+
+## Domande frequenti
+
+### È davvero gratis?
+
+Sì. Niente costi, account, filigrane o limiti giornalieri. Puoi convertire fino a 30 immagini per giro, tutte le volte che vuoi.
+
+### Le mie foto vengono caricate su un server?
+
+No. La pagina si carica una volta, poi fa tutto il tuo browser. Puoi persino scollegarti da Internet dopo il caricamento.
+
+### La conversione fa perdere qualità?
+
+Con la qualità Alta, impostata di default, la differenza non si vede. Il JPG di solito pesa più dell'HEIC, perché l'HEIC comprime meglio.
+
+### Funziona su iPhone, Android e Mac?
+
+Sì, nelle versioni recenti di Chrome, Edge, Safari e Firefox su Windows, macOS, Android e iOS.
+
+### Come faccio a far salvare all'iPhone le foto in JPG?
+
+In Impostazioni > Fotocamera > Formati, scegli "Più compatibile". Le nuove foto verranno salvate in JPG, ma occuperanno più spazio.
+
+## Offline Photo Converter (Windows)
+
+Le prime 20 foto sono gratis. La versione illimitata si acquista una sola volta, senza abbonamento. Windows 10 (1809 o successivo) e 11 a 64 bit.
+https://jpgconverter.app/it/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Come aprire i file HEIC su Windows: cos'è l'HEIC e 4 soluzioni
+
+> Che cos'è un file HEIC e come aprirlo su Windows 10 e 11. Quattro soluzioni: convertitore online gratuito, estensioni, un'impostazione dell'iPhone o un'app con clic destro.
+
+Language: Italiano (it) · Canonical page: https://jpgconverter.app/it/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+Ti sono arrivate foto dall'iPhone in formato ".HEIC" e Windows non le apre? Succede spessissimo. Ecco che cos'è l'HEIC e come vedere queste foto o convertirle in JPG su Windows.
+
+**Risposta rapida:** Per poche foto, la via più rapida è il [convertitore gratuito da HEIC a JPG](https://jpgconverter.app/it/). Perché l'iPhone invii JPG d'ora in poi: Impostazioni > Foto > Trasferisci su Mac o PC > Automatico. Per tante foto o intere cartelle, usa un'app per Windows con conversione dal clic destro.
+
+## Che cos'è un file HEIC?
+
+L'HEIC (High Efficiency Image Container) è un file nel formato immagine HEIF. Da iOS 11, l'iPhone salva le foto così per impostazione predefinita. A parità di qualità, un file HEIC occupa circa la metà di un JPG, e questo fa risparmiare spazio sull'iPhone. L'estensione è ".heic" o ".heif".
+
+## Perché Windows non apre i file HEIC
+
+Le foto HEIC sono compresse con HEVC. Su Windows 10 e 11, l'app Foto spesso le mostra solo dopo aver installato delle estensioni dal Microsoft Store. Inoltre, molti moduli web e programmi di grafica meno recenti non supportano affatto l'HEIC.
+
+## 4 modi per aprire o convertire HEIC su Windows
+
+**1. Convertitore online gratuito (per poche foto)**
+Trascina le foto nel [convertitore da HEIC a JPG](https://jpgconverter.app/it/). La conversione avviene nel browser e non viene caricato nulla.
+
+**2. Installare le estensioni di Windows**
+Con le "Estensioni immagini HEIF" (HEIF Image Extensions) e le "Estensioni video HEVC" a pagamento (HEVC Video Extensions) del Microsoft Store, l'app Foto può mostrare i file HEIC. I file però restano HEIC: per siti web e moduli dovrai comunque convertirli.
+
+**3. Far inviare JPG dall'iPhone**
+In Impostazioni > Foto > Trasferisci su Mac o PC, scegli "Automatico". Quando trasferisci le foto con il cavo, l'iPhone le converte in JPG. Per le nuove foto: Impostazioni > Fotocamera > Formati > "Più compatibile".
+
+**4. Un'app con conversione dal clic destro (per tante foto)**
+Con [Offline Photo Converter](https://jpgconverter.app/it/windows-app) selezioni foto o cartelle in Esplora file e le converti in JPG con il clic destro. La data di scatto resta, e non servono né Internet né l'estensione HEVC. Le prime 20 foto sono gratis.
+
+## Domande frequenti
+
+### L'HEIC è meglio del JPG?
+
+A parità di dimensione del file, l'HEIC ha una qualità migliore. Il JPG però si apre quasi ovunque: per condividere o caricare foto è la scelta sicura.
+
+### Convertendo da HEIC a JPG si perde qualità?
+
+Con la qualità alta non si nota differenza. I file HEIC originali restano come sono.
+
+### Posso convertire centinaia di foto in una volta?
+
+Il convertitore online gestisce 30 foto per giro. Per centinaia o migliaia di foto, l'app Offline Photo Converter converte intere cartelle in un colpo solo.
+
+## Offline Photo Converter (Windows)
+
+Le prime 20 foto sono gratis. La versione illimitata si acquista una sola volta, senza abbonamento. Windows 10 (1809 o successivo) e 11 a 64 bit.
+https://jpgconverter.app/it/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter: converti HEIC in JPG su Windows
+
+> Convertitore da HEIC a JPG per Windows 10 e 11: clic destro in Esplora file, intere cartelle in una volta, conserva la data di scatto, 100% offline. Prime 20 foto gratis.
+
+Language: Italiano (it) · Canonical page: https://jpgconverter.app/it/windows-app
+English version: https://jpgconverter.app/windows-app
+
+Converti in JPG le foto dell'iPhone con un clic destro. Intere cartelle, migliaia di foto, con la data di scatto e senza Internet.
+
+## Che cosa fa
+
+- Seleziona le foto in Esplora file e convertile in JPG con il clic destro
+- Intere cartelle e sottocartelle in una volta, anche migliaia di foto
+- Conserva la data di scatto, i dati della fotocamera e l'orientamento corretto
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG o WebP
+- Opzione per rimuovere la posizione (GPS) prima di condividere
+- Non modifica né elimina mai i tuoi originali
+
+## Come funziona
+
+1. Installala dal Microsoft Store (ci vuole circa un minuto).
+2. Trascina foto o cartelle nella finestra, oppure fai clic destro in Esplora file.
+3. Fai clic su Converti. I JPG vengono salvati accanto agli originali o nella cartella che scegli.
+
+## Prezzo
+
+Le prime 20 foto sono gratis. Dopo puoi acquistare la versione illimitata direttamente nell'app: un solo pagamento, senza abbonamento. Il Microsoft Store mostra il prezzo nella tua valuta.
+
+## In italiano
+
+L'app si apre in italiano automaticamente se Windows è in italiano. Non devi impostare nulla. In tutto, l'app parla 13 lingue.
+
+## Domande frequenti
+
+### Serve una connessione a Internet?
+
+No. La conversione avviene interamente sul tuo PC. Serve connettersi una sola volta per acquistare la versione illimitata.
+
+### Serve l'estensione HEVC?
+
+No. Tutto ciò che serve per leggere l'HEIC è già incluso nell'app; non devi installare estensioni dal Microsoft Store.
+
+### Quali versioni di Windows sono supportate?
+
+Windows 10 a 64 bit (versione 1809 o successiva) e Windows 11.
+
+### Come si paga?
+
+Nella versione del Microsoft Store acquisti la versione illimitata con il tuo account Microsoft direttamente dall'app (prezzo negli USA: 9,99 $). Con il download diretto acquisti su Gumroad e inserisci il codice di licenza (fino a 3 PC).
+
+## Offline Photo Converter (Windows)
+
+Le prime 20 foto sono gratis. La versione illimitata si acquista una sola volta, senza abbonamento. Windows 10 (1809 o successivo) e 11 a 64 bit.
+https://jpgconverter.app/it/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC를 JPG로 변환 — 무료, 업로드 없이
+
+> iPhone HEIC 사진을 JPG로 무료 변환하세요. 브라우저에서 바로 처리하므로 업로드가 없습니다. 가입 불필요, 워터마크 없음, 횟수 제한 없음.
+
+Language: 한국어 (ko) · Canonical page: https://jpgconverter.app/ko/
+English version: https://jpgconverter.app/heic-to-jpg
+
+iPhone의 HEIC 사진을 끌어다 놓으면 몇 초 만에 JPG가 됩니다. 변환은 내 기기에서 이루어지므로 아무것도 업로드되지 않습니다.
+
+## 사진을 보지 않는 HEIC 변환기
+
+대부분의 온라인 변환기는 사진을 서버에 올려서 변환한 뒤 돌려줍니다. 이 변환기는 다릅니다. 상자에 사진을 놓으면 내 브라우저가 HEIC 파일을 읽어 새 JPG로 저장합니다. 업로드가 없으니 기다릴 필요도 없고, 어디에도 사진이 남지 않습니다.
+
+그래서 계정도, 워터마크도, 하루 횟수 제한도 없습니다. 브라우저 메모리를 위해 한 번에 30장까지만 처리합니다. 끝나면 다음 사진을 추가하세요.
+
+## HEIC란? 왜 안 열릴까?
+
+HEIC(HEIF)는 iPhone이 iOS 11부터 기본으로 쓰는 사진 형식입니다. 같은 화질의 JPG보다 용량이 절반쯤입니다. 하지만 많은 Windows 프로그램, 웹사이트 업로드 양식, 오래된 소프트웨어는 HEIC를 열지 못합니다. JPG는 어떤 컴퓨터, 휴대폰, 웹사이트, 프린터에서도 열립니다. 자세히 보기: [Windows에서 HEIC 파일 여는 방법](https://jpgconverter.app/ko/open-heic-files-on-windows).
+
+## 폴더째 변환하고 촬영 날짜도 지키려면
+
+개인정보 보호를 위해 온라인 변환기는 촬영 날짜와 위치 같은 사진 정보를 지웁니다. 사진이 수백 장이거나, 폴더째 변환하거나, 촬영 날짜를 남기고 싶다면 Windows 앱 [Offline Photo Converter](https://jpgconverter.app/ko/windows-app)를 사용하세요. 파일 탐색기에서 마우스 오른쪽 버튼만 누르면 됩니다. 처음 20장은 무료입니다.
+
+## 자주 묻는 질문
+
+### 정말 무료인가요?
+
+네. 요금, 계정, 워터마크, 하루 제한이 없습니다. 한 번에 30장씩, 원하는 만큼 변환할 수 있습니다.
+
+### 사진이 서버에 업로드되나요?
+
+아니요. 페이지를 한 번 불러온 뒤에는 모든 작업을 브라우저가 합니다. 페이지를 연 다음 인터넷을 끊어도 변환됩니다.
+
+### 변환하면 화질이 떨어지나요?
+
+기본값인 '높음' 품질이면 차이를 거의 느낄 수 없습니다. HEIC가 압축률이 더 높아서 JPG 파일이 보통 더 큽니다.
+
+### iPhone, Android, Mac에서도 되나요?
+
+네. Windows, macOS, Android, iOS의 최신 Chrome, Edge, Safari, Firefox에서 작동합니다.
+
+### iPhone에서 처음부터 JPG로 찍으려면?
+
+iPhone의 설정 > 카메라 > 포맷에서 '높은 호환성'을 선택하세요. 앞으로 찍는 사진이 JPG로 저장되지만 용량은 커집니다.
+
+## Offline Photo Converter (Windows)
+
+처음 20장은 무료입니다. 무제한은 한 번만 결제하며 구독이 없습니다. 64비트 Windows 10(1809 이상) 및 11.
+https://jpgconverter.app/ko/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC 파일 여는 법: HEIC란 무엇이고 Windows에서 여는 4가지 방법
+
+> HEIC 파일이란 무엇이고 Windows 10·11에서 어떻게 열까요? 무료 온라인 변환, 확장 설치, iPhone 설정, 오른쪽 클릭 변환 앱까지 4가지 방법.
+
+Language: 한국어 (ko) · Canonical page: https://jpgconverter.app/ko/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+iPhone에서 받은 사진이 '.HEIC'인데 Windows에서 안 열리나요? 아주 흔한 일입니다. HEIC가 무엇인지, 그리고 Windows에서 이 사진을 보거나 JPG로 바꾸는 방법을 알려 드립니다.
+
+**핵심 답변:** 사진이 몇 장이면 [무료 HEIC JPG 변환기](https://jpgconverter.app/ko/)가 가장 빠릅니다. 앞으로 iPhone에서 JPG로 보내려면 설정 > 사진 > Mac 또는 PC로 전송 > 자동을 선택하세요. 사진이 많거나 폴더째 변환하려면 오른쪽 클릭으로 변환하는 Windows 앱을 쓰세요.
+
+## HEIC 파일이란?
+
+HEIC(High Efficiency Image Container)는 HEIF 이미지 형식의 파일입니다. iOS 11부터 iPhone은 사진을 기본적으로 이 형식으로 저장합니다. 같은 화질이면 JPG보다 용량이 절반쯤이라 iPhone 저장 공간을 아낄 수 있습니다. 확장자는 '.heic' 또는 '.heif'입니다.
+
+## Windows에서 HEIC가 안 열리는 이유
+
+HEIC 사진은 HEVC 방식으로 압축되어 있습니다. Windows 10·11에서는 Microsoft Store에서 확장을 설치해야 사진 앱에서 보이는 경우가 많습니다. 또 많은 웹 업로드 양식과 오래된 이미지 프로그램은 HEIC를 아예 지원하지 않습니다.
+
+## Windows에서 HEIC를 열거나 변환하는 4가지 방법
+
+**1. 무료 온라인 변환기(몇 장일 때)**
+[HEIC JPG 변환기](https://jpgconverter.app/ko/)에 사진을 끌어다 놓기만 하면 됩니다. 변환은 브라우저에서 이루어지고 아무것도 업로드되지 않습니다.
+
+**2. Windows에 확장 설치하기**
+Microsoft Store의 'HEIF 이미지 확장'(HEIF Image Extensions)과 유료 'HEVC 비디오 확장'(HEVC Video Extensions)을 설치하면 사진 앱에서 HEIC를 볼 수 있습니다. 하지만 파일은 여전히 HEIC라서 웹사이트나 양식에 올리려면 결국 변환해야 합니다.
+
+**3. iPhone에서 JPG로 보내게 하기**
+설정 > 사진 > Mac 또는 PC로 전송에서 '자동'을 선택하세요. 케이블로 PC에 옮길 때 JPG로 변환됩니다. 앞으로 찍을 사진은 설정 > 카메라 > 포맷 > '높은 호환성'을 선택하세요.
+
+**4. 오른쪽 클릭 변환 앱(많을 때)**
+[Offline Photo Converter](https://jpgconverter.app/ko/windows-app)를 설치하면 파일 탐색기에서 사진이나 폴더를 선택하고 마우스 오른쪽 버튼으로 JPG로 변환할 수 있습니다. 촬영 날짜는 그대로이고, 인터넷도 HEVC 확장도 필요 없습니다. 처음 20장은 무료입니다.
+
+## 자주 묻는 질문
+
+### HEIC와 JPG 중 어느 쪽이 화질이 좋나요?
+
+같은 용량이면 HEIC가 화질이 더 좋습니다. 하지만 JPG는 거의 모든 곳에서 열리므로, 공유하거나 업로드할 때는 JPG가 안전합니다.
+
+### HEIC를 JPG로 바꾸면 화질이 떨어지나요?
+
+높은 품질로 변환하면 차이를 거의 느낄 수 없습니다. 원본 HEIC 파일은 그대로 남습니다.
+
+### 수백 장을 한 번에 변환할 수 있나요?
+
+온라인 변환기는 한 번에 30장까지입니다. 수백, 수천 장이라면 Windows 앱 Offline Photo Converter가 폴더 전체를 한 번에 변환합니다.
+
+## Offline Photo Converter (Windows)
+
+처음 20장은 무료입니다. 무제한은 한 번만 결제하며 구독이 없습니다. 64비트 Windows 10(1809 이상) 및 11.
+https://jpgconverter.app/ko/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter — Windows에서 HEIC를 JPG로 변환
+
+> Windows 10·11용 HEIC JPG 변환 앱: 파일 탐색기에서 오른쪽 클릭으로 변환, 폴더째 일괄 변환, 촬영 날짜 유지, 완전 오프라인. 처음 20장 무료.
+
+Language: 한국어 (ko) · Canonical page: https://jpgconverter.app/ko/windows-app
+English version: https://jpgconverter.app/windows-app
+
+마우스 오른쪽 버튼 한 번으로 iPhone 사진을 JPG로. 폴더째, 수천 장도, 촬영 날짜를 그대로 두고 인터넷 없이 변환합니다.
+
+## 할 수 있는 일
+
+- 파일 탐색기에서 사진을 선택하고 마우스 오른쪽 버튼으로 JPG로 변환
+- 폴더와 하위 폴더를 한 번에, 수천 장도 일괄 변환
+- 촬영 날짜, 카메라 정보, 올바른 방향 유지
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG, WebP
+- 공유하기 전에 위치(GPS)를 지우는 옵션
+- 원본 파일은 절대 바꾸거나 지우지 않음
+
+## 사용 방법
+
+1. Microsoft Store에서 설치합니다(약 1분).
+2. 사진이나 폴더를 창에 끌어다 놓거나, 파일 탐색기에서 마우스 오른쪽 버튼을 클릭합니다.
+3. [변환]을 누르면 끝. JPG는 원본 옆이나 선택한 폴더에 저장됩니다.
+
+## 가격
+
+처음 20장은 무료입니다. 그 후에는 앱 안에서 무제한을 구매할 수 있습니다. 한 번만 결제하며 구독은 없습니다. Microsoft Store에 현지 통화로 가격이 표시됩니다.
+
+## 한국어 지원
+
+Windows 표시 언어가 한국어이면 앱이 자동으로 한국어로 나옵니다. 따로 설정할 필요가 없습니다. 앱은 모두 13개 언어를 지원합니다.
+
+## 자주 묻는 질문
+
+### 인터넷 연결이 필요한가요?
+
+아니요. 변환은 모두 PC 안에서 이루어집니다. 무제한을 구매할 때만 한 번 연결하면 됩니다.
+
+### HEVC 확장이 필요한가요?
+
+아니요. HEIC를 읽는 데 필요한 모든 것이 앱에 들어 있어서 Microsoft Store 확장을 설치할 필요가 없습니다.
+
+### 어떤 Windows에서 되나요?
+
+64비트 Windows 10(버전 1809 이상)과 Windows 11입니다.
+
+### 결제는 어떻게 하나요?
+
+Microsoft Store 버전은 앱 안에서 Microsoft 계정으로 무제한을 구매합니다(미국 가격 9.99달러). 직접 다운로드 버전은 Gumroad에서 구매하고 라이선스 키를 입력합니다(최대 PC 3대).
+
+## Offline Photo Converter (Windows)
+
+처음 20장은 무료입니다. 무제한은 한 번만 결제하며 구독이 없습니다. 64비트 Windows 10(1809 이상) 및 11.
+https://jpgconverter.app/ko/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC naar JPG omzetten, gratis en privé
+
+> Zet iPhone-foto's in HEIC gratis om naar JPG, rechtstreeks in je browser. Geen upload, geen account, geen watermerk en geen daglimiet.
+
+Language: Nederlands (nl) · Canonical page: https://jpgconverter.app/nl/
+English version: https://jpgconverter.app/heic-to-jpg
+
+Sleep je HEIC-foto's van de iPhone hierheen en krijg binnen enkele seconden JPG's. Het omzetten gebeurt op je eigen apparaat, dus er wordt niets geüpload.
+
+## Een HEIC-converter die je foto's nooit ziet
+
+De meeste online converters uploaden je foto's naar een server, zetten ze daar om en sturen ze terug. Deze niet. Als je een foto in het vak sleept, leest je eigen browser het HEIC-bestand en slaat het op als nieuwe JPG. Er wordt niets geüpload, dus je hoeft niet te wachten en er blijft nergens iets bewaard.
+
+Daarom is er ook geen account, geen watermerk en geen daglimiet. De enige grens is 30 afbeeldingen per ronde, zodat je browser niet zonder geheugen komt te zitten. Klaar? Voeg dan de volgende toe.
+
+## Wat is HEIC, en waarom gaat het niet open?
+
+HEIC (HEIF) is het fotoformaat dat de iPhone sinds iOS 11 standaard gebruikt. Bij dezelfde kwaliteit neemt het ongeveer de helft van de ruimte van een JPG in. Maar veel Windows-programma's, uploadformulieren op websites en oudere software kunnen HEIC niet openen. Een JPG gaat juist overal open: op elke computer, telefoon, website en printer. Meer weten: [HEIC-bestanden openen in Windows](https://jpgconverter.app/nl/open-heic-files-on-windows).
+
+## Hele mappen, met de opnamedatum
+
+Om je privacy te beschermen verwijdert de online converter fotogegevens zoals de opnamedatum en de locatie. Heb je honderden foto's, hele mappen of wil je de datum houden? Gebruik dan onze Windows-app [Offline Photo Converter](https://jpgconverter.app/nl/windows-app): klik met de rechtermuisknop in Verkenner en klaar. De eerste 20 foto's zijn gratis.
+
+## Veelgestelde vragen
+
+### Is het echt gratis?
+
+Ja. Geen kosten, geen account, geen watermerk en geen daglimiet. Je kunt tot 30 afbeeldingen per ronde omzetten, zo vaak als je wilt.
+
+### Worden mijn foto's naar een server geüpload?
+
+Nee. De pagina laadt één keer en daarna doet je browser al het werk. Je kunt zelfs de internetverbinding verbreken als de pagina geladen is.
+
+### Gaat de kwaliteit achteruit?
+
+Met de standaardkwaliteit Hoog zie je geen verschil. De JPG is meestal groter dan de HEIC, omdat HEIC beter comprimeert.
+
+### Werkt het op iPhone, Android en Mac?
+
+Ja, in recente versies van Chrome, Edge, Safari en Firefox op Windows, macOS, Android en iOS.
+
+### Hoe laat ik mijn iPhone meteen in JPG fotograferen?
+
+Kies bij Instellingen > Camera > Formaten voor 'Meest compatibel'. Nieuwe foto's worden dan als JPG bewaard, maar nemen meer ruimte in.
+
+## Offline Photo Converter (Windows)
+
+Je eerste 20 foto's zijn gratis. Onbeperkt koop je één keer, zonder abonnement. 64-bits Windows 10 (1809 of nieuwer) en 11.
+https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC-bestand openen in Windows: wat HEIC is en 4 oplossingen
+
+> Wat is een HEIC-bestand en hoe open je het in Windows 10 en 11? Vier manieren: gratis online converter, extensies, een iPhone-instelling of een app met de rechtermuisknop.
+
+Language: Nederlands (nl) · Canonical page: https://jpgconverter.app/nl/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+Komen foto's van een iPhone binnen als '.HEIC' en opent Windows ze niet? Dat gebeurt heel vaak. Hier lees je wat HEIC is en hoe je deze foto's in Windows bekijkt of omzet naar JPG.
+
+**Kort antwoord:** Voor een paar foto's is de [gratis HEIC-naar-JPG-converter](https://jpgconverter.app/nl/) het snelst. Wil je dat de iPhone voortaan JPG's stuurt: Instellingen > Foto's > Zet over naar Mac of pc > Automatisch. Voor veel foto's of hele mappen gebruik je een Windows-app die via de rechtermuisknop omzet.
+
+## Wat is een HEIC-bestand?
+
+HEIC (High Efficiency Image Container) is een bestand in het afbeeldingsformaat HEIF. Sinds iOS 11 bewaart de iPhone foto's standaard zo. Bij dezelfde kwaliteit is een HEIC-bestand ongeveer half zo groot als een JPG, wat ruimte op de iPhone bespaart. De extensie is '.heic' of '.heif'.
+
+## Waarom Windows HEIC niet opent
+
+HEIC-foto's zijn gecomprimeerd met HEVC. In Windows 10 en 11 toont de app Foto's ze vaak pas nadat je extensies uit de Microsoft Store hebt geïnstalleerd. Bovendien ondersteunen veel uploadformulieren op websites en oudere fotoprogramma's HEIC helemaal niet.
+
+## 4 manieren om HEIC te openen of om te zetten in Windows
+
+**1. Gratis online converter (voor een paar foto's)**
+Sleep de foto's naar de [HEIC-naar-JPG-converter](https://jpgconverter.app/nl/). Het omzetten gebeurt in je browser en er wordt niets geüpload.
+
+**2. Extensies voor Windows installeren**
+Met 'HEIF-afbeeldingsextensies' (HEIF Image Extensions) en de betaalde 'HEVC-video-extensies' (HEVC Video Extensions) uit de Microsoft Store kan de app Foto's HEIC tonen. De bestanden blijven wel HEIC: voor websites en formulieren moet je ze alsnog omzetten.
+
+**3. De iPhone JPG's laten sturen**
+Kies bij Instellingen > Foto's > Zet over naar Mac of pc voor 'Automatisch'. Als je de foto's met een kabel overzet, maakt de iPhone er JPG's van. Voor nieuwe foto's: Instellingen > Camera > Formaten > 'Meest compatibel'.
+
+**4. Een app die via de rechtermuisknop omzet (voor veel foto's)**
+Met [Offline Photo Converter](https://jpgconverter.app/nl/windows-app) selecteer je foto's of mappen in Verkenner en zet je ze met de rechtermuisknop om naar JPG. De opnamedatum blijft behouden en je hebt geen internet of HEVC-extensie nodig. De eerste 20 foto's zijn gratis.
+
+## Veelgestelde vragen
+
+### Is HEIC beter dan JPG?
+
+Bij dezelfde bestandsgrootte heeft HEIC een betere kwaliteit. Maar een JPG gaat bijna overal open, dus om te delen of te uploaden is JPG de veilige keuze.
+
+### Verlies ik kwaliteit als ik HEIC naar JPG omzet?
+
+Met een hoge kwaliteit zie je geen verschil. De originele HEIC-bestanden blijven gewoon bestaan.
+
+### Kan ik honderden foto's tegelijk omzetten?
+
+De online converter doet 30 per ronde. Voor honderden of duizenden foto's zet de app Offline Photo Converter hele mappen in één keer om.
+
+## Offline Photo Converter (Windows)
+
+Je eerste 20 foto's zijn gratis. Onbeperkt koop je één keer, zonder abonnement. 64-bits Windows 10 (1809 of nieuwer) en 11.
+https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter: zet HEIC om naar JPG in Windows
+
+> HEIC-naar-JPG-converter voor Windows 10 en 11: rechtermuisknop in Verkenner, hele mappen tegelijk, behoudt de opnamedatum, volledig offline. Eerste 20 foto's gratis.
+
+Language: Nederlands (nl) · Canonical page: https://jpgconverter.app/nl/windows-app
+English version: https://jpgconverter.app/windows-app
+
+Zet iPhone-foto's om naar JPG met de rechtermuisknop. Hele mappen, duizenden foto's, met de opnamedatum en zonder internet.
+
+## Wat de app doet
+
+- Selecteer foto's in Verkenner en zet ze om naar JPG met de rechtermuisknop
+- Hele mappen en submappen tegelijk, ook duizenden foto's
+- Behoudt opnamedatum, camera-info en de juiste stand
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG of WebP
+- Optie om de locatie (gps) te verwijderen voordat je deelt
+- Wijzigt of verwijdert nooit je originelen
+
+## Zo werkt het
+
+1. Installeer hem via de Microsoft Store (duurt ongeveer een minuut).
+2. Sleep foto's of mappen naar het venster, of klik met de rechtermuisknop in Verkenner.
+3. Klik op Omzetten. De JPG's komen naast de originelen of in een map naar keuze.
+
+## Prijs
+
+De eerste 20 foto's zijn gratis. Daarna kun je onbeperkt kopen in de app zelf: één keer betalen, geen abonnement. De Microsoft Store toont de prijs in jouw valuta.
+
+## In het Nederlands
+
+De app verschijnt automatisch in het Nederlands als Windows in het Nederlands staat. Je hoeft niets in te stellen. In totaal spreekt de app 13 talen.
+
+## Veelgestelde vragen
+
+### Heb ik internet nodig?
+
+Nee. Het omzetten gebeurt helemaal op je pc. Alleen om onbeperkt te kopen heb je één keer verbinding nodig.
+
+### Heb ik de HEVC-extensie nodig?
+
+Nee. Alles wat nodig is om HEIC te lezen zit in de app; je hoeft geen extensies uit de Microsoft Store te installeren.
+
+### Welke Windows-versies?
+
+64-bits Windows 10 (versie 1809 of nieuwer) en Windows 11.
+
+### Hoe betaal ik?
+
+In de Microsoft Store-versie koop je onbeperkt met je Microsoft-account in de app (prijs in de VS: $ 9,99). Bij de directe download koop je via Gumroad en vul je de licentiesleutel in (tot 3 pc's).
+
+## Offline Photo Converter (Windows)
+
+Je eerste 20 foto's zijn gratis. Onbeperkt koop je één keer, zonder abonnement. 64-bits Windows 10 (1809 of nieuwer) en 11.
+https://jpgconverter.app/nl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Konwertuj HEIC na JPG za darmo i prywatnie
+
+> Konwertuj zdjęcia HEIC z iPhone'a na JPG za darmo, bezpośrednio w przeglądarce. Bez wysyłania plików, bez rejestracji, bez znaku wodnego i bez dziennego limitu.
+
+Language: Polski (pl) · Canonical page: https://jpgconverter.app/pl/
+English version: https://jpgconverter.app/heic-to-jpg
+
+Upuść zdjęcia HEIC z iPhone'a i w kilka sekund otrzymaj pliki JPG. Konwersja odbywa się na Twoim urządzeniu, więc nic nie jest wysyłane.
+
+## Konwerter HEIC, który nigdy nie widzi Twoich zdjęć
+
+Większość konwerterów online wysyła zdjęcia na serwer, tam je konwertuje i odsyła. Ten działa inaczej. Gdy upuszczasz zdjęcie w polu, to Twoja przeglądarka odczytuje plik HEIC i zapisuje go jako nowy JPG. Nic nie jest wysyłane, więc nie ma czekania i nigdzie nie zostaje żadna kopia.
+
+Dlatego nie ma też konta, znaku wodnego ani dziennego limitu. Jedynym ograniczeniem jest 30 obrazów w jednej partii, żeby przeglądarce nie zabrakło pamięci. Po zakończeniu po prostu dodaj kolejne.
+
+## Czym jest HEIC i dlaczego się nie otwiera?
+
+HEIC (HEIF) to format zdjęć, którego iPhone używa domyślnie od iOS 11. Przy tej samej jakości zajmuje mniej więcej o połowę mniej miejsca niż JPG. Jednak wiele programów w Windows, formularzy na stronach internetowych i starszych aplikacji nie otwiera plików HEIC. JPG otworzysz za to na każdym komputerze, telefonie, stronie i drukarce. Więcej: [jak otworzyć plik HEIC w Windows](https://jpgconverter.app/pl/open-heic-files-on-windows).
+
+## Całe foldery i zachowana data wykonania
+
+Aby chronić Twoją prywatność, konwerter online usuwa dane zdjęcia, takie jak data wykonania i lokalizacja. Jeśli masz setki zdjęć, całe foldery albo chcesz zachować datę, użyj naszej aplikacji na Windows [Offline Photo Converter](https://jpgconverter.app/pl/windows-app): wystarczy kliknąć prawym przyciskiem w Eksploratorze plików. Pierwsze 20 zdjęć jest za darmo.
+
+## Najczęstsze pytania
+
+### Czy to naprawdę za darmo?
+
+Tak. Bez opłat, bez konta, bez znaku wodnego i bez dziennego limitu. Możesz konwertować do 30 obrazów w partii, ile razy chcesz.
+
+### Czy moje zdjęcia są wysyłane na serwer?
+
+Nie. Strona wczytuje się raz, a potem całą pracę wykonuje Twoja przeglądarka. Po wczytaniu strony możesz nawet odłączyć internet.
+
+### Czy konwersja obniża jakość?
+
+Przy domyślnej jakości Wysoka nie widać różnicy. Plik JPG jest zwykle większy niż HEIC, bo HEIC lepiej kompresuje.
+
+### Czy działa na iPhonie, Androidzie i Macu?
+
+Tak, w aktualnych wersjach Chrome, Edge, Safari i Firefox w systemach Windows, macOS, Android i iOS.
+
+### Jak sprawić, by iPhone od razu zapisywał JPG?
+
+W Ustawienia > Aparat > Formaty wybierz „Najbardziej zgodne”. Nowe zdjęcia będą zapisywane jako JPG, ale zajmą więcej miejsca.
+
+## Offline Photo Converter (Windows)
+
+Pierwsze 20 zdjęć jest za darmo. Wersję bez limitu kupujesz raz, bez subskrypcji. 64-bitowy Windows 10 (1809 lub nowszy) i 11.
+https://jpgconverter.app/pl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Jak otworzyć plik HEIC w Windows: czym jest HEIC i 4 rozwiązania
+
+> Czym jest plik HEIC i jak go otworzyć w Windows 10 i 11? Cztery sposoby: darmowy konwerter online, rozszerzenia, ustawienie w iPhonie albo aplikacja z menu prawego przycisku.
+
+Language: Polski (pl) · Canonical page: https://jpgconverter.app/pl/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+Zdjęcia z iPhone'a przychodzą jako „.HEIC”, a Windows ich nie otwiera? To bardzo częsty problem. Wyjaśniamy, czym jest HEIC i jak w Windows obejrzeć takie zdjęcia albo przekonwertować je do JPG.
+
+**Krótka odpowiedź:** Przy kilku zdjęciach najszybszy jest [darmowy konwerter HEIC na JPG](https://jpgconverter.app/pl/). Aby iPhone od teraz wysyłał JPG: Ustawienia > Zdjęcia > Przenoszenie na Maca lub PC > Automatycznie. Przy wielu zdjęciach lub całych folderach użyj aplikacji na Windows z konwersją z menu prawego przycisku.
+
+## Czym jest plik HEIC?
+
+HEIC (High Efficiency Image Container) to plik w formacie obrazu HEIF. Od iOS 11 iPhone domyślnie zapisuje w nim zdjęcia. Przy tej samej jakości plik HEIC jest mniej więcej o połowę mniejszy niż JPG, co oszczędza miejsce w iPhonie. Rozszerzenie to „.heic” lub „.heif”.
+
+## Dlaczego Windows nie otwiera plików HEIC
+
+Zdjęcia HEIC są skompresowane kodekiem HEVC. W Windows 10 i 11 aplikacja Zdjęcia często pokazuje je dopiero po zainstalowaniu rozszerzeń z Microsoft Store. Do tego wiele formularzy na stronach i starszych programów graficznych w ogóle nie obsługuje HEIC.
+
+## 4 sposoby na otwarcie lub konwersję HEIC w Windows
+
+**1. Darmowy konwerter online (do kilku zdjęć)**
+Upuść zdjęcia w [konwerterze HEIC na JPG](https://jpgconverter.app/pl/). Konwersja odbywa się w przeglądarce i nic nie jest wysyłane.
+
+**2. Instalacja rozszerzeń w Windows**
+Po zainstalowaniu z Microsoft Store „Rozszerzeń obrazów HEIF” (HEIF Image Extensions) oraz płatnych „Rozszerzeń wideo HEVC” (HEVC Video Extensions) aplikacja Zdjęcia wyświetli pliki HEIC. Pliki nadal pozostaną jednak w formacie HEIC, więc na strony i do formularzy i tak trzeba je przekonwertować.
+
+**3. Ustawienie iPhone'a tak, by wysyłał JPG**
+W Ustawienia > Zdjęcia > Przenoszenie na Maca lub PC wybierz „Automatycznie”. Przy przenoszeniu zdjęć przez kabel iPhone zamieni je na JPG. Dla nowych zdjęć: Ustawienia > Aparat > Formaty > „Najbardziej zgodne”.
+
+**4. Aplikacja z konwersją z menu prawego przycisku (do wielu zdjęć)**
+W [Offline Photo Converter](https://jpgconverter.app/pl/windows-app) zaznaczasz zdjęcia lub foldery w Eksploratorze plików i konwertujesz je do JPG prawym przyciskiem myszy. Data wykonania zostaje zachowana, a internet ani rozszerzenie HEVC nie są potrzebne. Pierwsze 20 zdjęć jest za darmo.
+
+## Najczęstsze pytania
+
+### Czy HEIC jest lepszy niż JPG?
+
+Przy tym samym rozmiarze pliku HEIC ma lepszą jakość. JPG otwiera się jednak niemal wszędzie, więc do udostępniania i wysyłania to bezpieczny wybór.
+
+### Czy konwersja HEIC do JPG obniża jakość?
+
+Przy wysokiej jakości różnicy nie widać. Oryginalne pliki HEIC pozostają bez zmian.
+
+### Czy mogę przekonwertować setki zdjęć naraz?
+
+Konwerter online obsługuje 30 zdjęć w partii. Przy setkach lub tysiącach zdjęć aplikacja Offline Photo Converter przekonwertuje całe foldery za jednym razem.
+
+## Offline Photo Converter (Windows)
+
+Pierwsze 20 zdjęć jest za darmo. Wersję bez limitu kupujesz raz, bez subskrypcji. 64-bitowy Windows 10 (1809 lub nowszy) i 11.
+https://jpgconverter.app/pl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter: konwertuj HEIC na JPG w Windows
+
+> Konwerter HEIC na JPG dla Windows 10 i 11: prawy przycisk w Eksploratorze, całe foldery naraz, zachowuje datę wykonania, w 100% offline. Pierwsze 20 zdjęć za darmo.
+
+Language: Polski (pl) · Canonical page: https://jpgconverter.app/pl/windows-app
+English version: https://jpgconverter.app/windows-app
+
+Konwertuj zdjęcia z iPhone'a do JPG prawym przyciskiem myszy. Całe foldery, tysiące zdjęć, z zachowaną datą wykonania i bez internetu.
+
+## Co potrafi
+
+- Zaznacz zdjęcia w Eksploratorze plików i przekonwertuj je do JPG prawym przyciskiem myszy
+- Całe foldery i podfoldery naraz, nawet tysiące zdjęć
+- Zachowuje datę wykonania, dane aparatu i właściwą orientację
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG lub WebP
+- Możliwość usunięcia lokalizacji (GPS) przed udostępnieniem
+- Nigdy nie zmienia ani nie usuwa oryginałów
+
+## Jak to działa
+
+1. Zainstaluj ją z Microsoft Store (zajmuje to około minuty).
+2. Upuść zdjęcia lub foldery w oknie albo kliknij prawym przyciskiem w Eksploratorze plików.
+3. Kliknij Konwertuj. Pliki JPG zapiszą się obok oryginałów albo w wybranym folderze.
+
+## Cena
+
+Pierwsze 20 zdjęć jest za darmo. Potem możesz kupić wersję bez limitu w samej aplikacji: jedna płatność, bez subskrypcji. Microsoft Store pokazuje cenę w Twojej walucie.
+
+## Po polsku
+
+Aplikacja automatycznie wyświetla się po polsku, jeśli Windows jest w języku polskim. Nie trzeba nic ustawiać. W sumie aplikacja obsługuje 13 języków.
+
+## Najczęstsze pytania
+
+### Czy potrzebuję internetu?
+
+Nie. Konwersja odbywa się w całości na Twoim komputerze. Połączenie jest potrzebne tylko raz, przy zakupie wersji bez limitu.
+
+### Czy potrzebne jest rozszerzenie HEVC?
+
+Nie. Wszystko, co potrzebne do odczytu HEIC, jest wbudowane w aplikację; nie trzeba instalować rozszerzeń z Microsoft Store.
+
+### Jakie wersje Windows są obsługiwane?
+
+64-bitowy Windows 10 (wersja 1809 lub nowsza) i Windows 11.
+
+### Jak zapłacić?
+
+W wersji z Microsoft Store kupujesz wersję bez limitu kontem Microsoft bezpośrednio w aplikacji (cena w USA: 9,99 USD). Przy pobieraniu bezpośrednim kupujesz w Gumroad i wpisujesz klucz licencyjny (do 3 komputerów).
+
+## Offline Photo Converter (Windows)
+
+Pierwsze 20 zdjęć jest za darmo. Wersję bez limitu kupujesz raz, bez subskrypcji. 64-bitowy Windows 10 (1809 lub nowszy) i 11.
+https://jpgconverter.app/pl/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC'ten JPG'ye dönüştürme — ücretsiz ve gizli
+
+> iPhone HEIC fotoğraflarını ücretsiz olarak JPG'ye dönüştürün, doğrudan tarayıcınızda. Yükleme yok, kayıt yok, filigran yok, günlük sınır yok.
+
+Language: Türkçe (tr) · Canonical page: https://jpgconverter.app/tr/
+English version: https://jpgconverter.app/heic-to-jpg
+
+iPhone HEIC fotoğraflarınızı bırakın, saniyeler içinde JPG'leri alın. Dönüştürme kendi cihazınızda yapılır, yani hiçbir şey yüklenmez.
+
+## Fotoğraflarınızı hiç görmeyen bir HEIC dönüştürücü
+
+Çoğu çevrimiçi dönüştürücü fotoğraflarınızı bir sunucuya yükler, orada dönüştürür ve size geri gönderir. Bu öyle değil. Bir fotoğrafı kutuya bıraktığınızda HEIC dosyasını kendi tarayıcınız okur ve yeni bir JPG olarak kaydeder. Hiçbir şey yüklenmediği için beklemek yok ve hiçbir yerde kopya kalmıyor.
+
+Bu yüzden hesap, filigran ya da günlük sınır da yok. Tek sınır, tarayıcınızın belleği yetsin diye tur başına 30 görüntü. Bir tur bitince sıradakileri ekleyin.
+
+## HEIC nedir, neden açılmıyor?
+
+HEIC (HEIF), iPhone'un iOS 11'den beri varsayılan olarak kullandığı fotoğraf biçimidir. Aynı kalitede JPG'nin yaklaşık yarısı kadar yer kaplar. Ancak birçok Windows programı, web sitelerindeki yükleme formları ve eski yazılımlar HEIC'i açamaz. JPG ise her bilgisayarda, telefonda, web sitesinde ve yazıcıda açılır. Ayrıntılar: [Windows'ta HEIC dosyası nasıl açılır](https://jpgconverter.app/tr/open-heic-files-on-windows).
+
+## Tüm klasörler, çekim tarihiyle birlikte
+
+Gizliliğinizi korumak için çevrimiçi dönüştürücü, çekim tarihi ve konum gibi fotoğraf bilgilerini siler. Yüzlerce fotoğrafınız, tüm klasörleriniz varsa ya da tarihi korumak istiyorsanız Windows uygulamamız [Offline Photo Converter](https://jpgconverter.app/tr/windows-app)'ı kullanın: Dosya Gezgini'nde sağ tıklamanız yeterli. İlk 20 fotoğraf ücretsizdir.
+
+## Sık sorulan sorular
+
+### Gerçekten ücretsiz mi?
+
+Evet. Ücret, hesap, filigran ya da günlük sınır yok. Tur başına 30 görüntüye kadar, istediğiniz kadar dönüştürebilirsiniz.
+
+### Fotoğraflarım bir sunucuya yükleniyor mu?
+
+Hayır. Sayfa bir kez yüklenir, sonra tüm işi tarayıcınız yapar. Sayfa yüklendikten sonra internet bağlantısını kesseniz bile çalışmaya devam eder.
+
+### Dönüştürünce kalite düşer mi?
+
+Varsayılan Yüksek kalitede farkı göremezsiniz. HEIC daha iyi sıkıştırdığı için JPG dosyası genellikle daha büyük olur.
+
+### iPhone, Android ve Mac'te çalışır mı?
+
+Evet. Windows, macOS, Android ve iOS'taki güncel Chrome, Edge, Safari ve Firefox sürümlerinde çalışır.
+
+### iPhone'un fotoğrafları baştan JPG olarak kaydetmesi için ne yapmalıyım?
+
+Ayarlar > Kamera > Biçimler bölümünde "En Uyumlu"yu seçin. Yeni fotoğraflar JPG olarak kaydedilir ama daha fazla yer kaplar.
+
+## Offline Photo Converter (Windows)
+
+İlk 20 fotoğraf ücretsizdir. Sınırsız sürüm tek seferlik bir satın almadır, abonelik yoktur. 64 bit Windows 10 (1809 veya üstü) ve 11.
+https://jpgconverter.app/tr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# HEIC dosyası nasıl açılır: HEIC nedir ve Windows'ta 4 çözüm
+
+> HEIC dosyası nedir ve Windows 10 ile 11'de nasıl açılır? Dört yol: ücretsiz çevrimiçi dönüştürücü, uzantılar, bir iPhone ayarı veya sağ tıkla dönüştüren bir uygulama.
+
+Language: Türkçe (tr) · Canonical page: https://jpgconverter.app/tr/open-heic-files-on-windows
+English version: https://jpgconverter.app/open-heic-files-on-windows
+
+iPhone'dan gelen fotoğraflar ".HEIC" uzantılı ve Windows açmıyor mu? Bu çok yaygın. HEIC'in ne olduğunu ve bu fotoğrafları Windows'ta nasıl görüntüleyip JPG'ye dönüştürebileceğinizi anlatıyoruz.
+
+**Kısa cevap:** Birkaç fotoğraf için en hızlı yol [ücretsiz HEIC'ten JPG'ye dönüştürücü](https://jpgconverter.app/tr/). iPhone'un bundan sonra JPG göndermesi için: Ayarlar > Fotoğraflar > Mac'e veya PC'ye Aktar > Otomatik. Çok sayıda fotoğraf veya tüm klasörler için sağ tıkla dönüştüren bir Windows uygulaması kullanın.
+
+## HEIC dosyası nedir?
+
+HEIC (High Efficiency Image Container), HEIF görüntü biçimindeki bir dosyadır. iPhone, iOS 11'den beri fotoğrafları varsayılan olarak bu biçimde kaydeder. Aynı kalitede bir HEIC dosyası, JPG'nin yaklaşık yarısı kadardır; bu da iPhone'da yer kazandırır. Uzantısı ".heic" veya ".heif"tir.
+
+## Windows neden HEIC'i açmıyor?
+
+HEIC fotoğraflar HEVC ile sıkıştırılır. Windows 10 ve 11'de Fotoğraflar uygulaması bunları çoğu zaman ancak Microsoft Store'dan uzantı yükledikten sonra gösterir. Ayrıca birçok web formu ve eski görüntü programı HEIC'i hiç desteklemez.
+
+## Windows'ta HEIC'i açmanın veya dönüştürmenin 4 yolu
+
+**1. Ücretsiz çevrimiçi dönüştürücü (birkaç fotoğraf için)**
+Fotoğrafları [HEIC'ten JPG'ye dönüştürücüye](https://jpgconverter.app/tr/) bırakın. Dönüştürme tarayıcınızda yapılır ve hiçbir şey yüklenmez.
+
+**2. Windows'a uzantı yüklemek**
+Microsoft Store'dan "HEIF Görüntü Uzantıları" (HEIF Image Extensions) ve ücretli "HEVC Video Uzantıları"nı (HEVC Video Extensions) yüklediğinizde Fotoğraflar uygulaması HEIC'i gösterebilir. Ancak dosyalar yine HEIC olarak kalır; web siteleri ve formlar için yine de dönüştürmeniz gerekir.
+
+**3. iPhone'un JPG göndermesini sağlamak**
+Ayarlar > Fotoğraflar > Mac'e veya PC'ye Aktar bölümünde "Otomatik"i seçin. Fotoğrafları kabloyla aktarırken iPhone onları JPG'ye dönüştürür. Yeni fotoğraflar için: Ayarlar > Kamera > Biçimler > "En Uyumlu".
+
+**4. Sağ tıkla dönüştüren bir uygulama (çok sayıda fotoğraf için)**
+[Offline Photo Converter](https://jpgconverter.app/tr/windows-app) ile Dosya Gezgini'nde fotoğrafları veya klasörleri seçip sağ tıklayarak JPG'ye dönüştürürsünüz. Çekim tarihi korunur; internete veya HEVC uzantısına gerek yoktur. İlk 20 fotoğraf ücretsizdir.
+
+## Sık sorulan sorular
+
+### HEIC, JPG'den daha mı iyi?
+
+Aynı dosya boyutunda HEIC daha yüksek kalite sunar. Ama JPG neredeyse her yerde açılır; paylaşmak veya yüklemek için güvenli seçim JPG'dir.
+
+### HEIC'i JPG'ye dönüştürünce kalite kaybolur mu?
+
+Yüksek kalitede farkı göremezsiniz. Orijinal HEIC dosyaları olduğu gibi kalır.
+
+### Yüzlerce fotoğrafı bir seferde dönüştürebilir miyim?
+
+Çevrimiçi dönüştürücü tur başına 30 fotoğraf işler. Yüzlerce veya binlerce fotoğraf için Offline Photo Converter uygulaması tüm klasörleri tek seferde dönüştürür.
+
+## Offline Photo Converter (Windows)
+
+İlk 20 fotoğraf ücretsizdir. Sınırsız sürüm tek seferlik bir satın almadır, abonelik yoktur. 64 bit Windows 10 (1809 veya üstü) ve 11.
+https://jpgconverter.app/tr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14
+
+
+# Offline Photo Converter: Windows'ta HEIC'i JPG'ye dönüştürün
+
+> Windows 10 ve 11 için HEIC'ten JPG'ye dönüştürücü: Dosya Gezgini'nde sağ tık, tüm klasörler bir seferde, çekim tarihini korur, tamamen çevrimdışı. İlk 20 fotoğraf ücretsiz.
+
+Language: Türkçe (tr) · Canonical page: https://jpgconverter.app/tr/windows-app
+English version: https://jpgconverter.app/windows-app
+
+iPhone fotoğraflarını sağ tıkla JPG'ye dönüştürün. Tüm klasörler, binlerce fotoğraf, çekim tarihiyle ve internetsiz.
+
+## Neler yapar?
+
+- Dosya Gezgini'nde fotoğrafları seçin ve sağ tıklayarak JPG'ye dönüştürün
+- Tüm klasörleri ve alt klasörleri bir seferde, binlerce fotoğrafı bile
+- Çekim tarihini, kamera bilgilerini ve doğru yönü korur
+- HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF, JPEG XL → JPG, PNG veya WebP
+- Paylaşmadan önce konumu (GPS) silme seçeneği
+- Orijinallerinizi asla değiştirmez veya silmez
+
+## Nasıl çalışır?
+
+1. Microsoft Store'dan yükleyin (yaklaşık bir dakika sürer).
+2. Fotoğrafları veya klasörleri pencereye bırakın ya da Dosya Gezgini'nde sağ tıklayın.
+3. Dönüştür'e tıklayın. JPG'ler orijinallerin yanına veya seçtiğiniz klasöre kaydedilir.
+
+## Fiyat
+
+İlk 20 fotoğraf ücretsizdir. Sonrasında sınırsız sürümü uygulamanın içinden satın alabilirsiniz: tek seferlik ödeme, abonelik yok. Microsoft Store fiyatı kendi para biriminizde gösterir.
+
+## Türkçe
+
+Windows Türkçe ise uygulama otomatik olarak Türkçe açılır. Hiçbir ayar yapmanız gerekmez. Uygulama toplam 13 dili destekler.
+
+## Sık sorulan sorular
+
+### İnternet bağlantısı gerekir mi?
+
+Hayır. Dönüştürme tamamen bilgisayarınızda yapılır. Yalnızca sınırsız sürümü satın alırken bir kez bağlanmanız gerekir.
+
+### HEVC uzantısı gerekir mi?
+
+Hayır. HEIC'i okumak için gereken her şey uygulamanın içindedir; Microsoft Store'dan uzantı yüklemeniz gerekmez.
+
+### Hangi Windows sürümleri desteklenir?
+
+64 bit Windows 10 (sürüm 1809 veya üstü) ve Windows 11.
+
+### Nasıl ödeme yapılır?
+
+Microsoft Store sürümünde sınırsız sürümü uygulama içinden Microsoft hesabınızla satın alırsınız (ABD fiyatı: 9,99 $). Doğrudan indirilen sürümde Gumroad'dan satın alıp lisans anahtarını girersiniz (en fazla 3 bilgisayar).
+
+## Offline Photo Converter (Windows)
+
+İlk 20 fotoğraf ücretsizdir. Sınırsız sürüm tek seferlik bir satın almadır, abonelik yoktur. 64 bit Windows 10 (1809 veya üstü) ve 11.
+https://jpgconverter.app/tr/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.3.exe
+
+---
+jpgconverter.app · Alchemforge Inc. · 2026-12-14

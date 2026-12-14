@@ -42,6 +42,10 @@ The [browser converter](/heic-to-jpg) on this site is perfect for a handful of p
 The easiest way is the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct): it installs and updates the app automatically, with no security warnings. You can also download the installer directly. Because the app is new, Windows SmartScreen may show *Windows protected your PC* for the direct download; click **More info → Run anyway**. The app is made by Alchemforge Inc.
 
 **Requirements:** 64-bit Windows 10 (version 1809 or later) or Windows 11.
+
+## In your language
+
+The app speaks 13 languages and picks the one Windows uses, with nothing to set up: English, 日本語 (Japanese), Español (Spanish), Deutsch (German), Français (French), 简体中文 (Simplified Chinese), 繁體中文 (Traditional Chinese), Português (Brazilian Portuguese), Italiano (Italian), 한국어 (Korean), Nederlands (Dutch), Polski (Polish) and Türkçe (Turkish). The Microsoft Store listing and this website are translated too: see the language list at the bottom of the page.
 """,
     faq=[
         ("Is Offline Photo Converter free?", "Yes, for your first 20 photos, with every feature. Unlimited conversions are a one-time $9.99, with no subscription."),
