@@ -110,7 +110,7 @@ main{padding-bottom:30px}
 .lede{font-size:19px;color:#30344f}
 .crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}
 .crumbs a{color:var(--muted)}
-.page-head{padding:38px 0 6px}
+.page-head{padding-top:38px;padding-bottom:6px}
 .page-head h1{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:4px 0 12px;letter-spacing:-.02em}
 .meta-line{color:var(--muted);font-size:14.5px}
 table{border-collapse:collapse;width:100%;margin:18px 0;background:#fff;border-radius:12px;overflow:hidden;font-size:15.5px}

@@ -18,6 +18,11 @@ VERSION = "1.0.4"
 EXE = "https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-" + VERSION + ".exe"
 BUY = "https://alchemforge.gumroad.com/l/offline-photo-converter"
 STORE_GO = "https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct"
+YT = "-eOaPk16AII"
+VIDEO_SLUG = "heic-to-jpg-windows-video"
+VIDEO = {"name": "HEIC to JPG on Windows 11 – Convert iPhone Photos in One Click (Offline)",
+         "upload": "2026-12-14T14:46:25-08:00", "duration": "PT57S", "seconds": 57,
+         "watch": "https://www.youtube.com/watch?v=" + YT, "embed": "https://www.youtube.com/embed/" + YT}
 
 def app_cta(kind="section"):
     """App buttons. Windows visitors get the Microsoft Store first (trusted install, no SmartScreen
@@ -76,7 +81,7 @@ def header():
 def footer(p=None):
     def col(title, pages):
         return f"<div><h4>{title}</h4>" + "".join(f'<a href="{path(p["slug"])}">{esc(p["nav"])}</a>' for p in pages) + "</div>"
-    company = [BY["windows-app"], BY["about"], BY["privacy"]]
+    company = [BY["windows-app"], BY[VIDEO_SLUG], BY["about"], BY["privacy"]]
     return f'''<footer><div class="wrap">
 <div class="cols">{col("Converters", TOOLS)}{col("Guides", GUIDES)}{col("Compare", COMPARE)}
 <div><h4>Company</h4>{"".join(f'<a href="{path(c["slug"])}">{esc(c["nav"])}</a>' for c in company)}<a href="/llms.txt">llms.txt (for AI assistants)</a><a href="mailto:mendy@alchemforge.com">Contact</a></div></div>
@@ -98,7 +103,7 @@ def app_section(compact=False):
 <li>Works <b>offline</b>. No Microsoft HEVC extension needed</li>
 </ul>
 {app_cta()}
-<small>Your first 20 photos are free. Unlimited is a one-time $9.99, unlocked inside the app, no subscription. 64-bit Windows 10 (1809+) and 11. <a href="/windows-app" style="color:#b9bdf5">More about the app</a></small>
+<small>Your first 20 photos are free. Unlimited is a one-time $9.99, unlocked inside the app, no subscription. 64-bit Windows 10 (1809+) and 11. <a href="/windows-app" style="color:#b9bdf5">More about the app</a> · <a href="/{VIDEO_SLUG}" style="color:#b9bdf5">&#9654; Watch the 1-minute video</a></small>
 </div>
 <img class="shot" src="/img/offline-photo-converter.jpg" width="1200" height="675" loading="lazy" alt="Offline Photo Converter for Windows showing 12 iPhone HEIC photos converted to JPG">
 </section>'''
@@ -208,6 +213,11 @@ def jsonld(p):
                   "description": p["desc"], "publisher": ORG,
                   "offers": [{"@type": "Offer", "name": "Free (first 20 photos)", "price": "0", "priceCurrency": "USD"},
                              {"@type": "Offer", "name": "Unlimited (one-time)", "price": "9.99", "priceCurrency": "USD", "url": BUY}]})
+    if p.get("video"):
+        g.append({"@type": "VideoObject", "name": VIDEO["name"], "description": p["desc"],
+                  "thumbnailUrl": [SITE + "/img/video-thumb.jpg", f"https://i.ytimg.com/vi/{YT}/maxresdefault.jpg"],
+                  "uploadDate": VIDEO["upload"], "duration": VIDEO["duration"], "embedUrl": VIDEO["embed"],
+                  "inLanguage": "en", "publisher": ORG, "url": u, "sameAs": VIDEO["watch"]})
     if p["slug"] == "":
         g.append({"@type": "WebSite", "name": "jpgconverter.app", "url": SITE + "/", "publisher": ORG,
                   "description": "Free image converter that runs in your browser."})
@@ -234,13 +244,12 @@ def head(p):
 <link rel="canonical" href="{u}">
 {gen_i18n.hreflang_links(SITE, gen_i18n.EN_SLUG_TO_KIND[p["slug"]]) if p["slug"] in gen_i18n.EN_SLUG_TO_KIND else ""}<link rel="alternate" type="text/markdown" href="{mdu}" title="Markdown version">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="{"article" if p["kind"] in ("guide", "compare") else "website"}">
+<meta property="og:type" content="{"video.other" if p.get("video") else "article" if p["kind"] in ("guide", "compare") else "website"}">
 <meta property="og:site_name" content="jpgconverter.app">
 <meta property="og:title" content="{esc(p["title"])}">
 <meta property="og:description" content="{esc(p["desc"])}">
 <meta property="og:url" content="{u}">
-<meta property="og:image" content="{SITE}/img/og.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+{f'<meta property="og:image" content="{SITE}/img/video-thumb.jpg">{chr(10)}<meta property="og:image:width" content="1280"><meta property="og:image:height" content="720">{chr(10)}<meta property="og:video" content="{VIDEO["embed"]}">' if p.get("video") else f'<meta property="og:image" content="{SITE}/img/og.jpg">{chr(10)}<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#4b67ff">
 <meta name="msvalidate.01" content="229A3EC290E80C4C48C98F09AC54B7F2">
@@ -298,6 +307,8 @@ def article_page(p):
 def info_page(p):
     if p["slug"] == "windows-app":
         return windows_app_page(p)
+    if p.get("video"):
+        return video_page(p)
     extra = ""
     if p["kind"] == "hub":
         pool = GUIDES if p["slug"] == "guides" else COMPARE
@@ -310,13 +321,30 @@ def info_page(p):
 </main>
 ''' + footer(p) + "\n</body>\n</html>\n"
 
+def video_link():
+    """Thumbnail that links to the video page (no YouTube code loads on the page itself)."""
+    return (f'<a href="/{VIDEO_SLUG}" style="display:block;position:relative;max-width:640px;margin:8px auto 30px;border-radius:14px;overflow:hidden;box-shadow:0 10px 36px rgba(30,30,80,.2)">'
+            f'<img src="/img/video-thumb.jpg" width="1280" height="720" loading="lazy" alt="Video: HEIC to JPG on Windows 11 in one click" style="display:block;width:100%;height:auto">'
+            f'<span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.72);color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;font-size:17px;white-space:nowrap">&#9654; Watch the 1-minute video</span></a>')
+
+def video_page(p):
+    player = (f'<div style="position:relative;max-width:960px;margin:0 auto;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 18px 60px rgba(30,30,80,.25)">'
+              f'<iframe src="https://www.youtube-nocookie.com/embed/{YT}?rel=0" title="{esc(VIDEO["name"])}" style="position:absolute;inset:0;width:100%;height:100%;border:0" '
+              f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>')
+    return head(p) + header() + f'''<main>
+<div class="narrow page-head">{crumbs_html(p)}<h1>{esc(p["h1"])}</h1><p class="lede">{esc(p["lede"])}</p></div>
+<div class="wrap">{player}</div>
+<div class="narrow content" style="margin-top:26px">{app_cta()}{md(p["body"])}</div>
+</main>
+''' + footer(p) + "\n</body>\n</html>\n"
+
 def windows_app_page(p):
     return head(p) + header() + f'''<main>
 <div class="hero"><div class="wrap"><h1>{esc(p["h1"])}</h1><p class="sub">{esc(p["lede"])}</p>
 {app_cta("hero")}
 <p style="margin-top:12px;opacity:.9;font-size:14.5px">First 20 photos free, then $9.99 once · Windows 10 (1809+) &amp; 11, 64-bit · Version {VERSION}</p></div></div>
 <div class="wrap"><img class="hero-shot" src="/img/offline-photo-converter.jpg" width="1200" height="675" alt="Offline Photo Converter converting a folder of iPhone HEIC photos to JPG on Windows"></div>
-<div class="narrow content">{md(p["body"])}{faq_html(p["faq"])}</div>
+<div class="narrow content" style="margin-top:34px">{video_link()}{md(p["body"])}{faq_html(p["faq"])}</div>
 </main>
 ''' + footer(p) + "\n</body>\n</html>\n"
 
@@ -376,10 +404,16 @@ def build():
     urls = ""
     for p in ALL:
         kind = gen_i18n.EN_SLUG_TO_KIND.get(p["slug"])
-        urls += f"<url><loc>{url(p['slug'])}</loc><lastmod>{DATE}</lastmod>{alts(kind) if kind else ''}</url>\n"
+        vid = ""
+        if p.get("video"):
+            vid = (f"<video:video><video:thumbnail_loc>{SITE}/img/video-thumb.jpg</video:thumbnail_loc>"
+                   f"<video:title>{esc(VIDEO['name'])}</video:title><video:description>{esc(p['desc'])}</video:description>"
+                   f"<video:player_loc>{VIDEO['embed']}</video:player_loc><video:duration>{VIDEO['seconds']}</video:duration>"
+                   f"<video:publication_date>{VIDEO['upload']}</video:publication_date></video:video>")
+        urls += f"<url><loc>{url(p['slug'])}</loc><lastmod>{DATE}</lastmod>{alts(kind) if kind else ''}{vid}</url>\n"
     for loc, kind in loc_entries:
         urls += f"<url><loc>{loc}</loc><lastmod>2026-12-14</lastmod>{alts(kind)}</url>\n"
-    open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + urls + '</urlset>\n')
+    open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' + urls + '</urlset>\n')
     # llms.txt
     def lst(pages):
         return "\n".join(f"- [{p['h1']}]({SITE}/{p['slug'] or 'index'}.md): {p['desc']}" for p in pages)
@@ -407,6 +441,9 @@ Key facts:
 
 ## Windows app
 - [Offline Photo Converter for Windows]({SITE}/windows-app.md): {BY['windows-app']['desc']}
+
+## Video
+- [HEIC to JPG on Windows 11 in one click (video)]({SITE}/{VIDEO_SLUG}.md): 57-second video of Offline Photo Converter. YouTube: {VIDEO["watch"]}
 
 ## Other languages
 {chr(10).join(loc_llms)}

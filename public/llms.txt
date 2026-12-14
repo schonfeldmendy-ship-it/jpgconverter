@@ -41,6 +41,9 @@ Key facts:
 ## Windows app
 - [Offline Photo Converter for Windows](https://jpgconverter.app/windows-app.md): Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for your first 20 photos; unlimited $9.99 once.
 
+## Video
+- [HEIC to JPG on Windows 11 in one click (video)](https://jpgconverter.app/heic-to-jpg-windows-video.md): 57-second video of Offline Photo Converter. YouTube: https://www.youtube.com/watch?v=-eOaPk16AII
+
 ## Other languages
 - [日本語: HEIC を JPG に変換 — 無料・アップロード不要](https://jpgconverter.app/ja/index.md) · [HEIC ファイルとは？ Windows で開けないときの対処法](https://jpgconverter.app/ja/open-heic-files-on-windows.md) · [Offline Photo Converter — Windows 用 HEIC → JPG 変換アプリ](https://jpgconverter.app/ja/windows-app.md)
 - [Español: Convertir HEIC a JPG gratis y en privado](https://jpgconverter.app/es/index.md) · [Cómo abrir archivos HEIC en Windows: qué son y 4 soluciones](https://jpgconverter.app/es/open-heic-files-on-windows.md) · [Offline Photo Converter: convierte HEIC a JPG en Windows](https://jpgconverter.app/es/windows-app.md)
