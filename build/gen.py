@@ -226,7 +226,7 @@ def jsonld(p):
     if p["slug"] == "":
         g.append({"@type": "WebSite", "name": "jpgconverter.app", "url": SITE + "/", "publisher": ORG,
                   "description": "Free image converter that runs in your browser."})
-        g.append(dict(ORG, **{"@type": "Organization", "email": "mendy@alchemforge.com",
+        g.append(dict(ORG, **{"@type": "Organization", "email": "mendy@alchemforge.com", "founder": {"@type": "Person", "name": "Mendy Schonfeld"},
                               "sameAs": ["https://software.alchemforge.com/", "https://alchemforge.gumroad.com/"]}))
     if p.get("faq"):
         g.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q,

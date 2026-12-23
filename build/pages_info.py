@@ -142,6 +142,8 @@ dict(
     body="""
 jpgconverter.app is made by **Alchemforge Inc.**, a small software company in New York that also makes [Offline Photo Converter](/windows-app) for Windows and other tools at [software.alchemforge.com](https://software.alchemforge.com/).
 
+Alchemforge was founded by **Mendy Schonfeld**, who builds and maintains this site and the app himself. He started both after running into the same problem many people have: iPhone photos that won't open on a Windows PC, and online converters that want you to upload your private photos first.
+
 ## How it works
 
 When you open a converter page, your browser downloads the page and a small conversion engine once. After that, every image you add is decoded and re-encoded **on your device**:
