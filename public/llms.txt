@@ -39,7 +39,7 @@ Key facts:
 - [CopyTrans HEIC alternative for Windows](https://jpgconverter.app/copytrans-heic-alternative.md): CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing vs converting, right-click support, folders, formats, dates and price. Which HEIC tool for Windows fits you?
 
 ## Windows app
-- [Offline Photo Converter for Windows](https://jpgconverter.app/windows-app.md): Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for your first 20 photos; unlimited $9.99 once.
+- [Offline Photo Converter for Windows](https://jpgconverter.app/windows-app.md): Free download: Offline Photo Converter turns iPhone HEIC photos into JPG on Windows 11 and 10. Batch convert whole folders, right-click Convert to JPG, keeps the date taken, works offline. First 20 photos free.
 
 ## Video
 - [HEIC to JPG on Windows 11 in one click (video)](https://jpgconverter.app/heic-to-jpg-windows-video.md): 57-second video of Offline Photo Converter. YouTube: https://www.youtube.com/watch?v=-eOaPk16AII

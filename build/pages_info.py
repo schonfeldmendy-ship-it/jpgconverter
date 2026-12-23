@@ -1,9 +1,9 @@
 INFO = [
 dict(
     slug="windows-app", nav="Windows app", kind="info",
-    title="Offline Photo Converter: HEIC to JPG App for Windows 11 & 10",
-    desc="Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for your first 20 photos; unlimited $9.99 once.",
-    h1="Offline Photo Converter for Windows",
+    title="HEIC to JPG Converter for Windows 11 & 10: Free Download, Works Offline",
+    desc="Free download: Offline Photo Converter turns iPhone HEIC photos into JPG on Windows 11 and 10. Batch convert whole folders, right-click Convert to JPG, keeps the date taken, works offline. First 20 photos free.",
+    h1="HEIC to JPG converter for Windows: Offline Photo Converter",
     lede="Turn iPhone HEIC photos, and AVIF, WebP or PNG, into JPGs right inside Windows. One photo or a whole folder, without uploading anything.",
     body="""
 ## Why a desktop app?

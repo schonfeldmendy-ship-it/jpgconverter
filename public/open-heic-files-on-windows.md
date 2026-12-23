@@ -63,6 +63,10 @@ Windows found the HEIC photo but has no HEVC decoder to unpack it. Install HEVC 
 
 The PC that opens them most likely has the HEVC extension, often pre-installed by the manufacturer.
 
+### Is there a free HEIC viewer for Windows?
+
+Yes. CopyTrans HEIC for Windows (free for personal use) lets the old Windows Photo Viewer show HEIC photos. The built-in Photos app also works as a HEIC viewer once you add HEIF Image Extensions (free) and HEVC Video Extensions ($0.99 in the US). If you would rather not install anything, convert the photos to JPG with the [free browser converter](https://jpgconverter.app/heic-to-jpg) or [Offline Photo Converter](https://jpgconverter.app/windows-app), and any viewer on any PC can open them.
+
 ### Can I open HEIC files in Photoshop on Windows?
 
 Recent Photoshop versions can open HEIC when the HEVC decoder is installed on the PC. Otherwise, convert to JPG or PNG first.

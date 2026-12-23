@@ -175,6 +175,7 @@ On the iPhone, go to **Settings → Photos → Transfer to Mac or PC** and choos
         ("Is there a free way to open HEIC on Windows?", "Yes. Convert the photos to JPG with a free tool, such as jpgconverter.app in your browser, iMazing Converter, or CopyTrans HEIC for personal use. The JPGs open on any PC."),
         ("What does 'The HEVC Video Extension is required to display this file' mean?", "Windows found the HEIC photo but has no HEVC decoder to unpack it. Install HEVC Video Extensions from the Microsoft Store, or convert the photo to JPG."),
         ("Why do my iPhone photos open on one PC but not another?", "The PC that opens them most likely has the HEVC extension, often pre-installed by the manufacturer."),
+        ("Is there a free HEIC viewer for Windows?", "Yes. CopyTrans HEIC for Windows (free for personal use) lets the old Windows Photo Viewer show HEIC photos. The built-in Photos app also works as a HEIC viewer once you add HEIF Image Extensions (free) and HEVC Video Extensions ($0.99 in the US). If you would rather not install anything, convert the photos to JPG with the [free browser converter](/heic-to-jpg) or [Offline Photo Converter](/windows-app), and any viewer on any PC can open them."),
         ("Can I open HEIC files in Photoshop on Windows?", "Recent Photoshop versions can open HEIC when the HEVC decoder is installed on the PC. Otherwise, convert to JPG or PNG first."),
     ],
 ),

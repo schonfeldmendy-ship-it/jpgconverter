@@ -1,6 +1,6 @@
-# Offline Photo Converter for Windows
+# HEIC to JPG converter for Windows: Offline Photo Converter
 
-> Convert HEIC, AVIF, WebP and PNG to JPG on Windows: whole folders, right-click Convert to JPG, keeps date taken, works offline. Free for your first 20 photos; unlimited $9.99 once.
+> Free download: Offline Photo Converter turns iPhone HEIC photos into JPG on Windows 11 and 10. Batch convert whole folders, right-click Convert to JPG, keeps the date taken, works offline. First 20 photos free.
 
 Canonical page: https://jpgconverter.app/windows-app
 
