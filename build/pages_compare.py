@@ -2,7 +2,7 @@ COMPARE = [
 dict(
     slug="best-heic-to-jpg-converter", nav="Best HEIC converters", kind="compare",
     title="Best HEIC to JPG Converters in 2026: 8 Free Options Compared",
-    desc="The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, which keep dates, and which handle whole folders.",
+    desc="The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, and which handle whole folders.",
     h1="The best HEIC to JPG converters in 2026",
     lede="Dozens of tools promise to turn iPhone HEIC photos into JPGs. They differ in the things that matter: whether your photos are uploaded, how many you can convert for free, whether dates are kept, and whether they handle whole folders. Here's an honest comparison, including our own tools.",
     answer="**For a few photos on any device:** a browser converter that doesn't upload, such as [jpgconverter.app](/heic-to-jpg). **For whole folders on Windows:** [Offline Photo Converter](#windows-app) (keeps dates, right-click convert, $9.99 once for unlimited) or the free **iMazing Converter**. **On a Mac:** Finder's built-in *Convert Image*. **Avoid** uploading private photos to server-based converters when a local option works.",
@@ -72,8 +72,8 @@ A friendly suite of online image tools. HEIC to JPG works through its *Convert t
 ),
 dict(
     slug="cloudconvert-alternative", nav="vs CloudConvert", kind="compare", rival="CloudConvert",
-    title="CloudConvert Alternative for Images: Free, No Upload, No Daily Cap",
-    desc="Looking for a CloudConvert alternative for HEIC, PNG and WebP to JPG? jpgconverter.app converts in your browser with no upload and no daily credit limit. Honest comparison.",
+    title="CloudConvert Alternative for Images: Free, No Upload",
+    desc="A CloudConvert alternative for HEIC, PNG and WebP to JPG: converts in your browser, no upload, no daily credit limit. Honest comparison.",
     h1="CloudConvert alternative for image conversion",
     lede="CloudConvert is an excellent all-round converter, but for converting photos to JPG its free plan runs out quickly and every file is uploaded to a server. If that's why you're looking for an alternative, here's how jpgconverter.app compares.",
     answer="For **images**, jpgconverter.app is a free CloudConvert alternative that converts **in your browser**: photos are never uploaded, there's **no daily credit limit** (30 images per batch), and no account is needed. CloudConvert is the better choice for **documents, video, audio, archives and automation (API)**.",
@@ -119,8 +119,8 @@ If you regularly convert hundreds of iPhone photos on Windows, a desktop app bea
 ),
 dict(
     slug="freeconvert-alternative", nav="vs FreeConvert", kind="compare", rival="FreeConvert",
-    title="FreeConvert Alternative for Images: No Upload, No Ads, No Daily Limit",
-    desc="A FreeConvert alternative for HEIC, PNG, WebP and AVIF to JPG that runs in your browser: no upload, no ads, no conversion-minute limit. Honest side-by-side comparison.",
+    title="FreeConvert Alternative for Images: No Upload, No Ads",
+    desc="A FreeConvert alternative for HEIC, PNG, WebP and AVIF to JPG that runs in your browser: no upload, no ads, no minute limit. Honest comparison.",
     h1="FreeConvert alternative for converting images",
     lede="FreeConvert handles a huge range of formats, but its free plan meters usage in conversion minutes, shows ads, and uploads every file. For images, there's a simpler way.",
     answer="jpgconverter.app is a FreeConvert alternative for **images** that runs **entirely in your browser**: no upload, no ads, no sign-up and **no daily limit** (30 images per batch). FreeConvert is the better pick for **video, audio and document** conversions.",
@@ -163,7 +163,7 @@ For hundreds of HEIC photos on Windows, use a desktop app. [Offline Photo Conver
 dict(
     slug="iloveimg-alternative", nav="vs iLoveIMG", kind="compare", rival="iLoveIMG",
     title="iLoveIMG Alternative: Convert to JPG Without Uploading",
-    desc="An iLoveIMG alternative for converting HEIC, PNG and WebP to JPG that runs in your browser. No upload, no sign-up, no per-task limits. Honest comparison of both tools.",
+    desc="An iLoveIMG alternative for converting HEIC, PNG and WebP to JPG in your browser. No upload, no sign-up, no per-task limits. Honest comparison.",
     h1="iLoveIMG alternative for converting images to JPG",
     lede="iLoveIMG is a popular, easy suite of image tools. Its Convert to JPG tool uploads your images to its servers, and the free plan caps files per task. If you want conversion that stays on your device, here's how jpgconverter.app compares.",
     answer="jpgconverter.app converts HEIC, PNG, WebP and AVIF to JPG **inside your browser**, with **no upload**, no sign-up and no daily limit (30 images per batch). iLoveIMG offers **more editing tools** (compress, resize, crop, remove background, watermark) but processes files on its servers.",
@@ -205,8 +205,8 @@ dict(
 ),
 dict(
     slug="imazing-converter-alternative", nav="vs iMazing Converter", kind="compare", rival="iMazing Converter",
-    title="iMazing HEIC Converter Alternative for Windows (Folders, Right-Click)",
-    desc="Comparing iMazing Converter with Offline Photo Converter and jpgconverter.app for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.",
+    title="iMazing HEIC Converter Alternative for Windows",
+    desc="iMazing HEIC Converter vs Offline Photo Converter for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.",
     h1="iMazing Converter alternative for HEIC to JPG",
     lede="iMazing Converter is a well-known free HEIC converter for Windows and Mac, and it's a good tool. Here's when it's the right choice, and when Offline Photo Converter or our browser converter fits better.",
     answer="**iMazing Converter** is free and solid for dragging in HEIC photos and folders. **[Offline Photo Converter](#windows-app)** adds **Convert to JPG in the File Explorer right-click menu**, subfolder-aware batch conversion, GPS removal, resizing and more input formats (AVIF, WebP, PNG, JPEG XL). Your first 20 photos are free, and unlimited is $9.99 once. For a few photos on any device, the [browser converter](/heic-to-jpg) needs no install.",
@@ -254,7 +254,7 @@ You only have a few photos, or you're on a computer where you can't install soft
 dict(
     slug="copytrans-heic-alternative", nav="vs CopyTrans HEIC", kind="compare", rival="CopyTrans HEIC",
     title="CopyTrans HEIC Alternative: Convert HEIC to JPG on Windows",
-    desc="CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing vs converting, right-click support, folders, formats, dates and price. Which HEIC tool for Windows fits you?",
+    desc="CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing or converting, right-click, folders, dates and price. Which fits you?",
     h1="CopyTrans HEIC alternative for Windows",
     lede="CopyTrans HEIC for Windows is mainly a viewer: it lets Windows show HEIC thumbnails and open HEIC photos, with a right-click option to convert. If your goal is converting, especially lots of photos or mixed formats, here's how the alternatives compare.",
     answer="Pick **CopyTrans HEIC** if you mainly want to **view** HEIC photos in Windows (thumbnails, Photo Viewer, Office). Pick **[Offline Photo Converter](#windows-app)** if you mainly want to **convert**: whole folders, AVIF/WebP/PNG too, dates kept, GPS removal, and right-click conversion. For a few photos without installing anything, use the [browser converter](/heic-to-jpg).",

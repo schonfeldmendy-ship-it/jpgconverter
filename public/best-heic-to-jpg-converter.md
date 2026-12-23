@@ -1,6 +1,6 @@
 # The best HEIC to JPG converters in 2026
 
-> The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, which keep dates, and which handle whole folders.
+> The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, and which handle whole folders.
 
 Canonical page: https://jpgconverter.app/best-heic-to-jpg-converter
 

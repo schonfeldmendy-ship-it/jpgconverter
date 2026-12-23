@@ -71,7 +71,7 @@ Yes. Open this page in Safari, tap the box, choose photos and download the JPGs.
 
 ### What is the difference between HEIC and HEIF?
 
-HEIF is the file format standard; HEIC is HEIF with HEVC-compressed images, which is what iPhones produce. Both .heic and .heif files work here.
+HEIF is the file format standard; HEIC is HEIF with HEVC-compressed images, which is what iPhones produce. Both .heic and .heif files work here, and there is a [HEIF to JPG converter](https://jpgconverter.app/heif-to-jpg) page with tips for camera .hif files.
 
 ## Offline Photo Converter for Windows
 

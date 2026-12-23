@@ -1,6 +1,6 @@
 # How to open HEIC files on Windows 11 and 10
 
-> HEIC photos won't open on Windows, or you see 'HEVC Video Extension is required'? Why it happens and four ways to fix it, including free options with no extensions.
+> HEIC photos won't open on Windows, or it says 'HEVC Video Extension is required'? Why, and four free ways to open HEIC files, no extension needed.
 
 Canonical page: https://jpgconverter.app/open-heic-files-on-windows
 

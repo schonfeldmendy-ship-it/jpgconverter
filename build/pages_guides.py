@@ -72,7 +72,7 @@ Most recent Android phones can show HEIC photos in Google Photos or the gallery 
 dict(
     slug="what-is-heic", nav="What is HEIC?", kind="guide",
     title="What Is a HEIC File? How to Open and Convert It",
-    desc="HEIC is the photo format iPhones use by default. What it is, why it exists, why Windows and websites struggle with it, and how to open or convert HEIC files for free.",
+    desc="HEIC is the photo format iPhones use by default. What it is, why Windows and websites struggle with it, and how to open or convert HEIC files for free.",
     h1="What is a HEIC file?",
     lede="If you've copied photos off an iPhone and found files ending in .HEIC, you're not alone. Here's what the format is, why Apple uses it, and the simplest ways to open or convert it.",
     answer="A **HEIC file** is a photo saved in the **High Efficiency Image Container** format, the default on iPhones and iPads since iOS 11 (2017). It stores the picture with modern HEVC compression, so it takes about **half the space of a JPG** with the same quality. The downside is compatibility: many Windows PCs, websites and apps can't open HEIC without help. To use one anywhere, [convert it to JPG](/heic-to-jpg).",
@@ -127,7 +127,7 @@ If your photos mostly stay on Apple devices, HEIC is a great default: smaller fi
 dict(
     slug="open-heic-files-on-windows", nav="Open HEIC on Windows", kind="guide",
     title="How to Open HEIC Files on Windows 11 & 10 (Free Fixes)",
-    desc="HEIC photos won't open on Windows, or you see 'HEVC Video Extension is required'? Why it happens and four ways to fix it, including free options with no extensions.",
+    desc="HEIC photos won't open on Windows, or it says 'HEVC Video Extension is required'? Why, and four free ways to open HEIC files, no extension needed.",
     h1="How to open HEIC files on Windows 11 and 10",
     lede="You double-click a photo from an iPhone and Windows shows a blank window, a 'can't open this file' error, or a message that the HEVC Video Extension is required. Here's why, and four ways to fix it.",
     answer="Windows needs two Microsoft Store add-ons to show HEIC photos: **HEIF Image Extensions** (free) and **HEVC Video Extensions** ($0.99 in the US). Install both and HEIC opens in Photos and Paint. Or skip them: [convert the photos to JPG](/heic-to-jpg) for free in your browser, or use [Offline Photo Converter](#windows-app), which has its own HEIC decoder.",
@@ -182,7 +182,7 @@ On the iPhone, go to **Settings → Photos → Transfer to Mac or PC** and choos
 dict(
     slug="iphone-save-photos-as-jpg", nav="iPhone: save as JPG", kind="guide",
     title="How to Make Your iPhone Save Photos as JPG (Not HEIC)",
-    desc="Two iPhone settings stop HEIC headaches: shoot JPG with Camera → Formats → Most Compatible, or convert to JPG when copying to a PC. What each setting changes, step by step.",
+    desc="Two iPhone settings stop HEIC headaches: shoot JPG with Camera → Formats → Most Compatible, or convert to JPG when copying to a PC. Step by step.",
     h1="How to make your iPhone save photos as JPG instead of HEIC",
     lede="Your iPhone saves photos as HEIC to save space. If you're tired of converting them, two settings fix it: one makes the camera shoot JPG, the other converts photos to JPG when you copy them to a computer.",
     answer="To shoot JPG, go to **Settings → Camera → Formats** and choose **Most Compatible**. To keep shooting HEIC but get JPGs on your computer, go to **Settings → Photos → Transfer to Mac or PC** and choose **Automatic**. Photos you already took stay HEIC; [convert them here](/heic-to-jpg).",

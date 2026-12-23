@@ -1,6 +1,6 @@
 # iLoveIMG alternative for converting images to JPG
 
-> An iLoveIMG alternative for converting HEIC, PNG and WebP to JPG that runs in your browser. No upload, no sign-up, no per-task limits. Honest comparison of both tools.
+> An iLoveIMG alternative for converting HEIC, PNG and WebP to JPG in your browser. No upload, no sign-up, no per-task limits. Honest comparison.
 
 Canonical page: https://jpgconverter.app/iloveimg-alternative
 

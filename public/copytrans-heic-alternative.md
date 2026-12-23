@@ -1,6 +1,6 @@
 # CopyTrans HEIC alternative for Windows
 
-> CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing vs converting, right-click support, folders, formats, dates and price. Which HEIC tool for Windows fits you?
+> CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing or converting, right-click, folders, dates and price. Which fits you?
 
 Canonical page: https://jpgconverter.app/copytrans-heic-alternative
 

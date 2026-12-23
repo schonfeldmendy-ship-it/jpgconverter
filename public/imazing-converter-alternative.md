@@ -1,6 +1,6 @@
 # iMazing Converter alternative for HEIC to JPG
 
-> Comparing iMazing Converter with Offline Photo Converter and jpgconverter.app for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.
+> iMazing HEIC Converter vs Offline Photo Converter for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.
 
 Canonical page: https://jpgconverter.app/imazing-converter-alternative
 

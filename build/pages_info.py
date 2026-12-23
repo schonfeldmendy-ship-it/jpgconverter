@@ -1,8 +1,8 @@
 INFO = [
 dict(
     slug="windows-app", nav="Windows app", kind="info",
-    title="HEIC to JPG Converter for Windows 11 & 10: Free Download, Works Offline",
-    desc="Free download: Offline Photo Converter turns iPhone HEIC photos into JPG on Windows 11 and 10. Batch convert whole folders, right-click Convert to JPG, keeps the date taken, works offline. First 20 photos free.",
+    title="HEIC to JPG Converter for Windows 11 & 10 (Free Download)",
+    desc="Free download for Windows 11 and 10: convert iPhone HEIC photos to JPG in bulk, offline. Right-click Convert to JPG, keeps the date taken. First 20 photos free.",
     h1="HEIC to JPG converter for Windows: Offline Photo Converter",
     lede="Turn iPhone HEIC photos, and AVIF, WebP or PNG, into JPGs right inside Windows. One photo or a whole folder, without uploading anything.",
     body="""
@@ -60,7 +60,7 @@ The app speaks 13 languages and picks the one Windows uses, with nothing to set 
 ),
 dict(
     slug="heic-to-jpg-windows-video", nav="Video", kind="info", video=True,
-    title="HEIC to JPG on Windows 11 in One Click (Video) | Offline Photo Converter",
+    title="HEIC to JPG on Windows 11 in One Click (1-Minute Video)",
     desc="Watch a 57-second video of Offline Photo Converter turning iPhone HEIC photos into JPGs on Windows 11 and 10: one photo or a whole folder, offline, in one click.",
     h1="HEIC to JPG on Windows 11 in one click (video)",
     lede="A 57-second look at Offline Photo Converter: drop in iPhone photos or a whole folder and get JPGs, without uploading anything.",
@@ -123,7 +123,7 @@ dict(
 ),
 dict(
     slug="about", nav="About", kind="info",
-    title="About jpgconverter.app",
+    title="About jpgconverter.app and Alchemforge Inc.",
     desc="jpgconverter.app is a free, private image converter by Alchemforge Inc. Images are converted in your browser and never uploaded.",
     h1="About jpgconverter.app",
     lede="A free image converter built on one idea: your photos shouldn't have to leave your device to change format.",

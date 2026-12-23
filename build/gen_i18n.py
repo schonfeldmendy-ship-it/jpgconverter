@@ -90,6 +90,23 @@ def js_text(d):
     return "<script>window.JC_T=" + json.dumps(t, ensure_ascii=False).replace("</", "<\\/") + ";</script>\n"
 
 
+def _width(t):
+    """Rough display width: CJK characters take about two Latin characters of space in a search result."""
+    import unicodedata
+    return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in t)
+
+def seo_title(t):
+    """Search-result title: keyword first, brand last, and no site-name suffix when it would push the title
+    past about 60 characters (Google shows the site name on its own line anyway)."""
+    import re as _re
+    m = _re.match(r"^Offline Photo Converter\s*(?:—|–|:)\s*(.+?)(\s*\|\s*jpgconverter\.app)?$", t)
+    if m:
+        rest = m.group(1)
+        t = rest[:1].upper() + rest[1:] + " – Offline Photo Converter" + (m.group(2) or "")
+    if t.endswith(" | jpgconverter.app") and _width(t) > 62:
+        t = t[: -len(" | jpgconverter.app")]
+    return t
+
 def head(S, d, kind, p):
     u = S.SITE + loc_path(d, kind)
     md_url = u + ("index.md" if kind == "home" else ".md")
@@ -100,7 +117,7 @@ def head(S, d, kind, p):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(p["title"])}</title>
+<title>{esc(seo_title(p["title"]))}</title>
 <meta name="description" content="{esc(p["desc"])}">
 <link rel="canonical" href="{u}">
 {hreflang_links(S.SITE, kind)}<link rel="alternate" type="text/markdown" href="{md_url}" title="Markdown">
@@ -108,7 +125,7 @@ def head(S, d, kind, p):
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="jpgconverter.app">
 <meta property="og:locale" content="{d["og"]}"><meta property="og:locale:alternate" content="en_US">{others}
-<meta property="og:title" content="{esc(p["title"])}">
+<meta property="og:title" content="{esc(seo_title(p["title"]))}">
 <meta property="og:description" content="{esc(p["desc"])}">
 <meta property="og:url" content="{u}">
 <meta property="og:image" content="{S.SITE}/img/og.jpg">

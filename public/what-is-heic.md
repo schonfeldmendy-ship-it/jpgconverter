@@ -1,6 +1,6 @@
 # What is a HEIC file?
 
-> HEIC is the photo format iPhones use by default. What it is, why it exists, why Windows and websites struggle with it, and how to open or convert HEIC files for free.
+> HEIC is the photo format iPhones use by default. What it is, why Windows and websites struggle with it, and how to open or convert HEIC files for free.
 
 Canonical page: https://jpgconverter.app/what-is-heic
 

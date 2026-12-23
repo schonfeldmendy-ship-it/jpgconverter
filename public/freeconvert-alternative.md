@@ -1,6 +1,6 @@
 # FreeConvert alternative for converting images
 
-> A FreeConvert alternative for HEIC, PNG, WebP and AVIF to JPG that runs in your browser: no upload, no ads, no conversion-minute limit. Honest side-by-side comparison.
+> A FreeConvert alternative for HEIC, PNG, WebP and AVIF to JPG that runs in your browser: no upload, no ads, no minute limit. Honest comparison.
 
 Canonical page: https://jpgconverter.app/freeconvert-alternative
 

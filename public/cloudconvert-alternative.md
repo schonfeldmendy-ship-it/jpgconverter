@@ -1,6 +1,6 @@
 # CloudConvert alternative for image conversion
 
-> Looking for a CloudConvert alternative for HEIC, PNG and WebP to JPG? jpgconverter.app converts in your browser with no upload and no daily credit limit. Honest comparison.
+> A CloudConvert alternative for HEIC, PNG and WebP to JPG: converts in your browser, no upload, no daily credit limit. Honest comparison.
 
 Canonical page: https://jpgconverter.app/cloudconvert-alternative
 

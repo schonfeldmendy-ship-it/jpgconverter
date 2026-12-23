@@ -1,6 +1,6 @@
 # How to make your iPhone save photos as JPG instead of HEIC
 
-> Two iPhone settings stop HEIC headaches: shoot JPG with Camera → Formats → Most Compatible, or convert to JPG when copying to a PC. What each setting changes, step by step.
+> Two iPhone settings stop HEIC headaches: shoot JPG with Camera → Formats → Most Compatible, or convert to JPG when copying to a PC. Step by step.
 
 Canonical page: https://jpgconverter.app/iphone-save-photos-as-jpg
 

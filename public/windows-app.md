@@ -1,6 +1,6 @@
 # HEIC to JPG converter for Windows: Offline Photo Converter
 
-> Free download: Offline Photo Converter turns iPhone HEIC photos into JPG on Windows 11 and 10. Batch convert whole folders, right-click Convert to JPG, keeps the date taken, works offline. First 20 photos free.
+> Free download for Windows 11 and 10: convert iPhone HEIC photos to JPG in bulk, offline. Right-click Convert to JPG, keeps the date taken. First 20 photos free.
 
 Canonical page: https://jpgconverter.app/windows-app
 

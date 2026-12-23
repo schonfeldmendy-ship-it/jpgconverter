@@ -14,6 +14,7 @@ Key facts:
 ## Converters
 - [Convert any image to JPG, free and private](https://jpgconverter.app/index.md): Free JPG converter that runs in your browser. Convert HEIC, PNG, WebP, AVIF, GIF and BMP images to JPG, PNG or PDF. No upload, no sign-up, no watermark.
 - [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg.md): Convert iPhone HEIC photos to JPG in your browser. Free, unlimited, no sign-up and nothing is uploaded. Batch convert up to 30 photos at once and download a ZIP.
+- [HEIF to JPG converter](https://jpgconverter.app/heif-to-jpg.md): Convert HEIF images to JPG in your browser: .heif and .heic photos from phones, and .hif files from cameras. Free, no sign-up, nothing uploaded, up to 30 at a time.
 - [PNG to JPG converter](https://jpgconverter.app/png-to-jpg.md): Convert PNG to JPG free in your browser. Make screenshots and images up to 10x smaller. Transparent areas become white. No upload, no sign-up, batch up to 30 files.
 - [WebP to JPG converter](https://jpgconverter.app/webp-to-jpg.md): Convert WebP images to JPG in your browser so they open in any app or upload form. Free, unlimited, no sign-up, nothing uploaded. Batch convert and download as ZIP.
 - [JPG to PNG converter](https://jpgconverter.app/jpg-to-png.md): Convert JPG to PNG free in your browser. Lossless PNG output for editing, design and apps that need PNG. No upload, no sign-up, batch convert up to 30 images.
@@ -24,22 +25,22 @@ Key facts:
 
 ## Guides
 - [How to convert HEIC to JPG (Windows, Mac, iPhone, Android)](https://jpgconverter.app/how-to-convert-heic-to-jpg.md): Every free way to convert HEIC to JPG: in your browser, on Windows 11 and 10, on a Mac, on iPhone and Android. Step by step, plus how to stop getting HEIC files.
-- [What is a HEIC file?](https://jpgconverter.app/what-is-heic.md): HEIC is the photo format iPhones use by default. What it is, why it exists, why Windows and websites struggle with it, and how to open or convert HEIC files for free.
-- [How to open HEIC files on Windows 11 and 10](https://jpgconverter.app/open-heic-files-on-windows.md): HEIC photos won't open on Windows, or you see 'HEVC Video Extension is required'? Why it happens and four ways to fix it, including free options with no extensions.
-- [How to make your iPhone save photos as JPG instead of HEIC](https://jpgconverter.app/iphone-save-photos-as-jpg.md): Two iPhone settings stop HEIC headaches: shoot JPG with Camera → Formats → Most Compatible, or convert to JPG when copying to a PC. What each setting changes, step by step.
+- [What is a HEIC file?](https://jpgconverter.app/what-is-heic.md): HEIC is the photo format iPhones use by default. What it is, why Windows and websites struggle with it, and how to open or convert HEIC files for free.
+- [How to open HEIC files on Windows 11 and 10](https://jpgconverter.app/open-heic-files-on-windows.md): HEIC photos won't open on Windows, or it says 'HEVC Video Extension is required'? Why, and four free ways to open HEIC files, no extension needed.
+- [How to make your iPhone save photos as JPG instead of HEIC](https://jpgconverter.app/iphone-save-photos-as-jpg.md): Two iPhone settings stop HEIC headaches: shoot JPG with Camera → Formats → Most Compatible, or convert to JPG when copying to a PC. Step by step.
 - [How to batch convert HEIC to JPG](https://jpgconverter.app/batch-convert-heic-to-jpg.md): How to bulk convert hundreds of HEIC photos to JPG at once on Windows, Mac and online, free and without uploading. Keep dates and folder structure intact.
 - [HEIC vs JPG: which photo format should you use?](https://jpgconverter.app/heic-vs-jpg.md): HEIC vs JPG compared: file size, image quality, colour depth, editing and compatibility. When to keep HEIC, when to use JPG, and how to switch between them.
 
 ## Comparisons
-- [The best HEIC to JPG converters in 2026](https://jpgconverter.app/best-heic-to-jpg-converter.md): The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, which keep dates, and which handle whole folders.
-- [CloudConvert alternative for image conversion](https://jpgconverter.app/cloudconvert-alternative.md): Looking for a CloudConvert alternative for HEIC, PNG and WebP to JPG? jpgconverter.app converts in your browser with no upload and no daily credit limit. Honest comparison.
-- [FreeConvert alternative for converting images](https://jpgconverter.app/freeconvert-alternative.md): A FreeConvert alternative for HEIC, PNG, WebP and AVIF to JPG that runs in your browser: no upload, no ads, no conversion-minute limit. Honest side-by-side comparison.
-- [iLoveIMG alternative for converting images to JPG](https://jpgconverter.app/iloveimg-alternative.md): An iLoveIMG alternative for converting HEIC, PNG and WebP to JPG that runs in your browser. No upload, no sign-up, no per-task limits. Honest comparison of both tools.
-- [iMazing Converter alternative for HEIC to JPG](https://jpgconverter.app/imazing-converter-alternative.md): Comparing iMazing Converter with Offline Photo Converter and jpgconverter.app for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.
-- [CopyTrans HEIC alternative for Windows](https://jpgconverter.app/copytrans-heic-alternative.md): CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing vs converting, right-click support, folders, formats, dates and price. Which HEIC tool for Windows fits you?
+- [The best HEIC to JPG converters in 2026](https://jpgconverter.app/best-heic-to-jpg-converter.md): The best HEIC to JPG converters compared: online, Windows and Mac. Which are really free, which upload your photos, and which handle whole folders.
+- [CloudConvert alternative for image conversion](https://jpgconverter.app/cloudconvert-alternative.md): A CloudConvert alternative for HEIC, PNG and WebP to JPG: converts in your browser, no upload, no daily credit limit. Honest comparison.
+- [FreeConvert alternative for converting images](https://jpgconverter.app/freeconvert-alternative.md): A FreeConvert alternative for HEIC, PNG, WebP and AVIF to JPG that runs in your browser: no upload, no ads, no minute limit. Honest comparison.
+- [iLoveIMG alternative for converting images to JPG](https://jpgconverter.app/iloveimg-alternative.md): An iLoveIMG alternative for converting HEIC, PNG and WebP to JPG in your browser. No upload, no sign-up, no per-task limits. Honest comparison.
+- [iMazing Converter alternative for HEIC to JPG](https://jpgconverter.app/imazing-converter-alternative.md): iMazing HEIC Converter vs Offline Photo Converter for HEIC to JPG on Windows: right-click conversion, subfolders, dates, GPS removal and price.
+- [CopyTrans HEIC alternative for Windows](https://jpgconverter.app/copytrans-heic-alternative.md): CopyTrans HEIC vs Offline Photo Converter vs a browser converter: viewing or converting, right-click, folders, dates and price. Which fits you?
 
 ## Windows app
-- [Offline Photo Converter for Windows](https://jpgconverter.app/windows-app.md): Free download: Offline Photo Converter turns iPhone HEIC photos into JPG on Windows 11 and 10. Batch convert whole folders, right-click Convert to JPG, keeps the date taken, works offline. First 20 photos free.
+- [Offline Photo Converter for Windows](https://jpgconverter.app/windows-app.md): Free download for Windows 11 and 10: convert iPhone HEIC photos to JPG in bulk, offline. Right-click Convert to JPG, keeps the date taken. First 20 photos free.
 
 ## Video
 - [HEIC to JPG on Windows 11 in one click (video)](https://jpgconverter.app/heic-to-jpg-windows-video.md): 57-second video of Offline Photo Converter. YouTube: https://www.youtube.com/watch?v=-eOaPk16AII
