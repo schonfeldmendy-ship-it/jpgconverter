@@ -43,6 +43,11 @@ ACCEPT = ".heic,.heif,.hif,.avif,.webp,.png,.jpg,.jpeg,.jfif,.gif,.bmp,image/*"
 ALL = TOOLS + GUIDES + COMPARE + INFO
 BY = {p["slug"]: p for p in ALL}
 
+def nice_date(iso):
+    import datetime
+    d = datetime.date.fromisoformat(iso)
+    return d.strftime("%B ") + str(d.day) + d.strftime(", %Y")
+
 def url(slug):
     return SITE + ("/" + slug if slug else "/")
 
@@ -204,7 +209,7 @@ def jsonld(p):
                   "publisher": ORG, "image": SITE + "/img/og.jpg"})
     elif p["kind"] in ("guide", "compare"):
         g.append({"@type": "Article", "headline": p["h1"], "description": p["desc"], "url": u,
-                  "datePublished": DATE, "dateModified": DATE, "image": SITE + "/img/og.jpg",
+                  "datePublished": "2026-12-11", "dateModified": p.get("updated", "2026-12-11"), "image": SITE + "/img/og.jpg",
                   "author": ORG, "publisher": ORG, "mainEntityOfPage": u})
     elif p["slug"] == "windows-app":
         g.append({"@type": "SoftwareApplication", "name": "Offline Photo Converter", "url": u,
@@ -295,7 +300,7 @@ def article_page(p):
     cta = f'''<div class="cta-inline"><img src="/img/icon-192.png" width="56" height="56" alt=""><div><b>Convert your photos now, free</b><span>Runs in your browser. Nothing is uploaded.</span></div><a class="btn primary" href="/heic-to-jpg">Open HEIC to JPG converter</a></div>'''
     return head(p) + header() + f'''<main>
 <div class="narrow page-head">{crumbs_html(p)}<h1>{esc(p["h1"])}</h1>
-<p class="meta-line">By Alchemforge Inc. · Updated December 11, 2026</p>
+<p class="meta-line">By Alchemforge Inc. · Updated {nice_date(p.get("updated", "2026-12-11"))}</p>
 <p class="lede">{esc(p["lede"])}</p>
 <div class="answer"><p><b>Quick answer</b></p>{md(p["answer"])}</div>{disc}</div>
 <div class="narrow content">{img}{md(p["body"])}{cta}</div>
@@ -380,12 +385,39 @@ def page_md(p):
         out += ["## Offline Photo Converter for Windows", "",
                 "Desktop app by the same team for large jobs: right-click Convert to JPG in File Explorer, whole folders and subfolders, keeps date taken and camera details, optional GPS removal, works offline, no HEVC extension needed. Free for your first 20 photos; unlimited is a one-time $9.99.",
                 f"Details: {SITE}/windows-app · Microsoft Store: {STORE} · Direct download: {EXE}", ""]
-    out += ["---", "jpgconverter.app by Alchemforge Inc. Updated 2026-12-11."]
+    out += ["---", "jpgconverter.app by Alchemforge Inc. Updated " + p.get("updated", "2026-12-11") + "."]
     return "\n".join(out) + "\n"
 
 def no_obfuscate(html):
     """Keep Cloudflare from rewriting mailto links into /cdn-cgi/l/email-protection (a URL Google reports as 404)."""
     return re.sub(r'(<a href="mailto:[^"]+">.*?</a>)', r'<!--email_off-->\1<!--/email_off-->', html)
+
+_PREV_LASTMOD = None
+def lastmod_for(rel_html):
+    """Honest <lastmod>: today if the page's title, description or main content (not the shared header and footer)
+    differs from the last commit (or LASTMOD_BASE); otherwise the date already recorded in the committed sitemap."""
+    import subprocess, datetime
+    global _PREV_LASTMOD
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    loc = SITE + "/" + (rel_html[:-len("index.html")] if rel_html.endswith("index.html") else rel_html[:-5])
+    if loc == SITE + "/": loc = SITE + "/"
+    try:
+        if _PREV_LASTMOD is None:
+            base = os.environ.get("LASTMOD_BASE", "HEAD")
+            old = subprocess.run(["git", "show", base + ":public/sitemap.xml"], cwd=root, capture_output=True, text=True).stdout
+            _PREV_LASTMOD = dict(re.findall(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", old))
+        def main_of(txt):
+            m = re.search(r"<main>(.*)</main>", txt, re.S)
+            t = re.search(r"<title>(.*?)</title>", txt, re.S)
+            d = re.search(r'<meta name="description" content="([^"]*)"', txt)
+            return (m.group(1) if m else txt) + (t.group(1) if t else "") + (d.group(1) if d else "")
+        new_html = open(os.path.join(root, "public", rel_html), encoding="utf-8").read()
+        old_html = subprocess.run(["git", "show", os.environ.get("LASTMOD_BASE", "HEAD") + ":public/" + rel_html], cwd=root, capture_output=True, text=True).stdout
+        if not old_html or main_of(new_html) != main_of(old_html) or loc not in _PREV_LASTMOD:
+            return datetime.date.today().isoformat()
+        return _PREV_LASTMOD[loc]
+    except Exception:
+        return DATE
 
 def build():
     for p in ALL:
@@ -410,9 +442,9 @@ def build():
                    f"<video:title>{esc(VIDEO['name'])}</video:title><video:description>{esc(p['desc'])}</video:description>"
                    f"<video:player_loc>{VIDEO['embed']}</video:player_loc><video:duration>{VIDEO['seconds']}</video:duration>"
                    f"<video:publication_date>{VIDEO['upload']}</video:publication_date></video:video>")
-        urls += f"<url><loc>{url(p['slug'])}</loc><lastmod>{DATE}</lastmod>{alts(kind) if kind else ''}{vid}</url>\n"
+        urls += f"<url><loc>{url(p['slug'])}</loc><lastmod>{lastmod_for((p['slug'] or 'index') + '.html')}</lastmod>{alts(kind) if kind else ''}{vid}</url>\n"
     for loc, kind in loc_entries:
-        urls += f"<url><loc>{loc}</loc><lastmod>2026-12-14</lastmod>{alts(kind)}</url>\n"
+        urls += f"<url><loc>{loc}</loc><lastmod>{lastmod_for(loc.replace(SITE + '/', '').rstrip('/') + ('/index.html' if loc.endswith('/') else '.html'))}</lastmod>{alts(kind)}</url>\n"
     open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n' + urls + '</urlset>\n')
     # llms.txt
     def lst(pages):

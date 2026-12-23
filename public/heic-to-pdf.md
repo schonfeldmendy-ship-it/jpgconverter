@@ -22,6 +22,8 @@ By default, photos are scaled to 2560 pixels on the longest side at 85% quality.
 - **Upload forms that only accept PDF**, such as insurance claims, visa applications and job portals.
 - **Sending several photos as one file** by email instead of a pile of attachments.
 
+Already have JPG or PNG photos? Use [JPG to PDF](https://jpgconverter.app/jpg-to-pdf) instead; it works the same way.
+
 ## Tips
 
 - **Page order** follows the order you add the photos. Add them one at a time, or name them so they sort correctly.

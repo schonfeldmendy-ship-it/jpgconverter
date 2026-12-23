@@ -21,6 +21,8 @@ HEIC photos are compressed with **HEVC (H.265)**, a codec covered by patents and
 
 After that, HEIC photos open in Photos and Paint, and File Explorer shows thumbnails. Other apps may still refuse them.
 
+**What about the free "HEVC Video Extensions from Device Manufacturer"?** Older guides link to this free version of the codec. Microsoft has since restricted it, so on many PCs the Store now says it won't work on your device, and the copies offered on download sites aren't from Microsoft. If you'd rather not pay or install codecs from unofficial sites, convert the photos to JPG instead (Fix 2 or 3).
+
 ## Fix 2: Convert the photos to JPG in your browser (free)
 
 Drop the photos on the [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) and download the JPGs. It decodes HEIC inside the browser, so it works on any Windows PC without any extension, and nothing is uploaded. Up to 30 photos per batch.
@@ -29,7 +31,7 @@ Drop the photos on the [HEIC to JPG converter](https://jpgconverter.app/heic-to-
 
 If you get HEIC photos regularly, a desktop converter saves time:
 
-- **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for your first 20 photos; unlimited is $9.99 once.
+- **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for your first 20 photos; unlimited is $9.99 once. [Watch the 1-minute video](https://jpgconverter.app/heic-to-jpg-windows-video).
 - **iMazing Converter:** free, converts HEIC to JPG or PNG.
 - **CopyTrans HEIC for Windows:** free for personal use; lets Windows Photo Viewer show HEIC and adds a right-click convert option.
 
@@ -77,4 +79,4 @@ Desktop app by the same team for large jobs: right-click Convert to JPG in File 
 Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
-jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-23.

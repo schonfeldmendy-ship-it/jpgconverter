@@ -616,6 +616,8 @@ By default, photos are scaled to 2560 pixels on the longest side at 85% quality.
 - **Upload forms that only accept PDF**, such as insurance claims, visa applications and job portals.
 - **Sending several photos as one file** by email instead of a pile of attachments.
 
+Already have JPG or PNG photos? Use [JPG to PDF](https://jpgconverter.app/jpg-to-pdf) instead; it works the same way.
+
 ## Tips
 
 - **Page order** follows the order you add the photos. Add them one at a time, or name them so they sort correctly.
@@ -923,6 +925,8 @@ HEIC photos are compressed with **HEVC (H.265)**, a codec covered by patents and
 
 After that, HEIC photos open in Photos and Paint, and File Explorer shows thumbnails. Other apps may still refuse them.
 
+**What about the free "HEVC Video Extensions from Device Manufacturer"?** Older guides link to this free version of the codec. Microsoft has since restricted it, so on many PCs the Store now says it won't work on your device, and the copies offered on download sites aren't from Microsoft. If you'd rather not pay or install codecs from unofficial sites, convert the photos to JPG instead (Fix 2 or 3).
+
 ## Fix 2: Convert the photos to JPG in your browser (free)
 
 Drop the photos on the [HEIC to JPG converter](https://jpgconverter.app/heic-to-jpg) and download the JPGs. It decodes HEIC inside the browser, so it works on any Windows PC without any extension, and nothing is uploaded. Up to 30 photos per batch.
@@ -931,7 +935,7 @@ Drop the photos on the [HEIC to JPG converter](https://jpgconverter.app/heic-to-
 
 If you get HEIC photos regularly, a desktop converter saves time:
 
-- **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for your first 20 photos; unlimited is $9.99 once.
+- **[Offline Photo Converter](https://jpgconverter.app/windows-app)** (ours): converts whole folders, adds **Convert to JPG** to the right-click menu, keeps the date taken, and works offline. Free for your first 20 photos; unlimited is $9.99 once. [Watch the 1-minute video](https://jpgconverter.app/heic-to-jpg-windows-video).
 - **iMazing Converter:** free, converts HEIC to JPG or PNG.
 - **CopyTrans HEIC for Windows:** free for personal use; lets Windows Photo Viewer show HEIC and adds a right-click convert option.
 
@@ -979,7 +983,7 @@ Desktop app by the same team for large jobs: right-click Convert to JPG in File 
 Details: https://jpgconverter.app/windows-app · Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N · Direct download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.4.exe
 
 ---
-jpgconverter.app by Alchemforge Inc. Updated 2026-12-11.
+jpgconverter.app by Alchemforge Inc. Updated 2026-12-23.
 
 
 # How to make your iPhone save photos as JPG instead of HEIC
@@ -1676,6 +1680,18 @@ The [browser converter](https://jpgconverter.app/heic-to-jpg) on this site is pe
 - **Resize for email and the web**: 2560, 1920 or 1280 pixels.
 - **Choose where copies go**: next to the originals, in a *Converted* subfolder, or any folder. Originals are never changed or deleted.
 - **Works offline**, with its own HEIC and AVIF decoders, so you don't need Microsoft's $0.99 HEVC extension.
+
+## How to convert HEIC to JPG on Windows with the app
+
+1. **Install** Offline Photo Converter from the [Microsoft Store](https://apps.microsoft.com/detail/9MSS1XK1V06N?mode=direct) and open it.
+2. **Add photos:** drag in iPhone photos or a whole folder, or select photos in File Explorer, right-click and choose **Convert to JPG**.
+3. **Convert:** the JPGs appear next to the originals (or in a folder you choose), with the date taken kept. Your original HEIC files stay untouched.
+
+See it in action in the [1-minute video](https://jpgconverter.app/heic-to-jpg-windows-video), or read the full guide to [batch converting HEIC to JPG](https://jpgconverter.app/batch-convert-heic-to-jpg).
+
+## How it compares
+
+Free tools such as iMazing HEIC Converter and CopyTrans HEIC are good for occasional photos. Offline Photo Converter is built for people who get iPhone photos on their PC regularly: whole folders and subfolders in one go, the right-click menu, the date taken kept, GPS removal, resizing, 13 languages and no HEVC extension needed. Honest side-by-side details: [Best HEIC to JPG converters](https://jpgconverter.app/best-heic-to-jpg-converter), [vs iMazing](https://jpgconverter.app/imazing-converter-alternative) and [vs CopyTrans HEIC](https://jpgconverter.app/copytrans-heic-alternative).
 
 ## Formats
 
